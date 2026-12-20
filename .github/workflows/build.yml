@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - 'data/words.json'
+      - 'data/plan.json'
   schedule:
     - cron: '0 3 * * 0'   # Sundays 03:00 UTC
   workflow_dispatch:

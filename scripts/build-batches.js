@@ -22,6 +22,34 @@ function rng(seedStr) {
 }
 
 const words = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/words.json'), 'utf8'));
+const planPath = path.join(ROOT, 'data/plan.json');
+const withAudio = w => {
+  const o = Object.assign({}, w);
+  if (fs.existsSync(path.join(ROOT, 'audio', w.id + '.mp3'))) o.audio = true;
+  if (fs.existsSync(path.join(ROOT, 'audio', w.id + '-ex.mp3'))) o.audioEx = true;
+  return o;
+};
+
+// Tutor mode: data/plan.json lists the sets in order (written by the tutor agent).
+if (fs.existsSync(planPath)) {
+  const plan = JSON.parse(fs.readFileSync(planPath, 'utf8'));
+  const byId = {}; for (const w of words) byId[w.id] = w;
+  const dir = path.join(ROOT, 'data/batches');
+  fs.mkdirSync(dir, { recursive: true });
+  for (const f of fs.readdirSync(dir)) if (f.endsWith('.json')) fs.unlinkSync(path.join(dir, f));
+  plan.sets.forEach((s, i) => {
+    const missing = s.ids.filter(id => !byId[id]);
+    if (missing.length) console.warn('Set ' + (i + 1) + ': unknown ids ' + missing.join(', '));
+    const list = s.ids.filter(id => byId[id]).map(id => withAudio(byId[id]));
+    fs.writeFileSync(path.join(dir, String(i + 1).padStart(4, '0') + '.json'),
+      JSON.stringify({ batch: i + 1, theme: s.theme || '', exam: !!s.exam, words: list }));
+  });
+  fs.writeFileSync(path.join(ROOT, 'data/index.json'), JSON.stringify({ count: plan.sets.length, mode: 'plan',
+    words: words.length, built: new Date().toISOString() }, null, 1));
+  console.log('Built ' + plan.sets.length + ' planned sets from ' + words.length + ' words.');
+  process.exit(0);
+}
+
 const rand = rng(seed);
 const list = words.slice();
 for (let i = list.length - 1; i > 0; i--) {

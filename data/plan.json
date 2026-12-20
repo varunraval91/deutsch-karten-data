@@ -1,0 +1,41 @@
+{
+ "note": "Written by the tutor agent. Set n = data/batches/000n.json. Keep >= 6 sets ahead of data/today.json.",
+ "sets": [
+  {
+   "theme": "Start-Mix",
+   "exam": false,
+   "ids": [
+    "bahnhof",
+    "wohnung",
+    "fruehstueck",
+    "schluessel",
+    "rechnung",
+    "fahrrad",
+    "einkaufen",
+    "anrufen",
+    "muede",
+    "haltestelle",
+    "termin",
+    "krankenhaus",
+    "bezahlen",
+    "strassenbahn",
+    "guenstig",
+    "versicherung",
+    "vertrag",
+    "gehalt",
+    "sich-bewerben",
+    "herunterladen",
+    "erfahrung",
+    "umzug",
+    "angebot",
+    "sich-erinnern",
+    "puenktlich",
+    "ausbildung",
+    "feierabend",
+    "gewitter",
+    "vorschlagen",
+    "ehrlich"
+   ]
+  }
+ ]
+}

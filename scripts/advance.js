@@ -26,7 +26,11 @@ if (!force && (today.date === berlinDate || berlinHour < 6)) {
 
 let index = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/index.json'), 'utf8'));
 let next = today.batch + 1;
-if (next > index.count) {
+if (next > index.count && index.mode === 'plan') {
+  // Tutor mode: never reshuffle; stay on the last set until the tutor plans more.
+  console.warn('Tutor plan has no set left; keeping set ' + index.count + '.');
+  next = index.count;
+} else if (next > index.count) {
   execFileSync('node', [path.join(__dirname, 'build-batches.js'), berlinDate], { stdio: 'inherit' });
   index = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/index.json'), 'utf8'));
   next = 1;
