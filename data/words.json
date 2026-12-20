@@ -1,0 +1,306 @@
+[
+ {
+  "id": "bahnhof",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Bahnhof",
+  "extra": "die Bahnhöfe",
+  "en": "the train station",
+  "exDe": "Der Bahnhof ist nicht weit.",
+  "exEn": "The station is not far."
+ },
+ {
+  "id": "wohnung",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Wohnung",
+  "extra": "die Wohnungen",
+  "en": "the apartment",
+  "exDe": "Meine Wohnung hat drei Zimmer.",
+  "exEn": "My apartment has three rooms."
+ },
+ {
+  "id": "fruehstueck",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Frühstück",
+  "extra": "",
+  "en": "the breakfast",
+  "exDe": "Das Frühstück ist um acht Uhr.",
+  "exEn": "Breakfast is at eight o'clock."
+ },
+ {
+  "id": "schluessel",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Schlüssel",
+  "extra": "die Schlüssel",
+  "en": "the key",
+  "exDe": "Ich finde meinen Schlüssel nicht.",
+  "exEn": "I can't find my key."
+ },
+ {
+  "id": "rechnung",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Rechnung",
+  "extra": "die Rechnungen",
+  "en": "the bill",
+  "exDe": "Die Rechnung, bitte!",
+  "exEn": "The bill, please!"
+ },
+ {
+  "id": "fahrrad",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Fahrrad",
+  "extra": "die Fahrräder",
+  "en": "the bicycle",
+  "exDe": "Ich fahre mit dem Fahrrad zur Arbeit.",
+  "exEn": "I ride my bike to work."
+ },
+ {
+  "id": "einkaufen",
+  "lvl": "A1",
+  "art": "",
+  "de": "einkaufen",
+  "extra": "kauft ein, hat eingekauft",
+  "en": "to go shopping",
+  "exDe": "Am Samstag kaufe ich ein.",
+  "exEn": "I go shopping on Saturday."
+ },
+ {
+  "id": "anrufen",
+  "lvl": "A1",
+  "art": "",
+  "de": "anrufen",
+  "extra": "ruft an, hat angerufen",
+  "en": "to call (on the phone)",
+  "exDe": "Ruf mich morgen an!",
+  "exEn": "Call me tomorrow!",
+  "irr": true
+ },
+ {
+  "id": "muede",
+  "lvl": "A1",
+  "art": "",
+  "de": "müde",
+  "extra": "",
+  "en": "tired",
+  "exDe": "Ich bin heute sehr müde.",
+  "exEn": "I am very tired today."
+ },
+ {
+  "id": "haltestelle",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Haltestelle",
+  "extra": "die Haltestellen",
+  "en": "the (bus/tram) stop",
+  "exDe": "Die Haltestelle ist gleich da vorne.",
+  "exEn": "The stop is just up ahead."
+ },
+ {
+  "id": "termin",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Termin",
+  "extra": "die Termine",
+  "en": "the appointment",
+  "exDe": "Ich habe morgen einen Termin beim Arzt.",
+  "exEn": "I have a doctor's appointment tomorrow."
+ },
+ {
+  "id": "krankenhaus",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Krankenhaus",
+  "extra": "die Krankenhäuser",
+  "en": "the hospital",
+  "exDe": "Sie arbeitet im Krankenhaus.",
+  "exEn": "She works at the hospital."
+ },
+ {
+  "id": "bezahlen",
+  "lvl": "A1",
+  "art": "",
+  "de": "bezahlen",
+  "extra": "bezahlt, hat bezahlt",
+  "en": "to pay",
+  "exDe": "Kann ich mit Karte bezahlen?",
+  "exEn": "Can I pay by card?"
+ },
+ {
+  "id": "strassenbahn",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Straßenbahn",
+  "extra": "die Straßenbahnen",
+  "en": "the tram",
+  "exDe": "Die Straßenbahn kommt in fünf Minuten.",
+  "exEn": "The tram comes in five minutes."
+ },
+ {
+  "id": "guenstig",
+  "lvl": "A1",
+  "art": "",
+  "de": "günstig",
+  "extra": "",
+  "en": "cheap, good value",
+  "exDe": "Das Hotel ist sehr günstig.",
+  "exEn": "The hotel is very cheap."
+ },
+ {
+  "id": "versicherung",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Versicherung",
+  "extra": "die Versicherungen",
+  "en": "the insurance",
+  "exDe": "Brauchst du eine Versicherung für das Auto?",
+  "exEn": "Do you need insurance for the car?"
+ },
+ {
+  "id": "vertrag",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Vertrag",
+  "extra": "die Verträge",
+  "en": "the contract",
+  "exDe": "Ich muss den Vertrag noch unterschreiben.",
+  "exEn": "I still have to sign the contract."
+ },
+ {
+  "id": "gehalt",
+  "lvl": "A2",
+  "art": "das",
+  "de": "Gehalt",
+  "extra": "die Gehälter",
+  "en": "the salary",
+  "exDe": "Das Gehalt kommt am Monatsende.",
+  "exEn": "The salary comes at the end of the month."
+ },
+ {
+  "id": "sich-bewerben",
+  "lvl": "A2",
+  "art": "",
+  "de": "sich bewerben",
+  "extra": "bewirbt sich, hat sich beworben",
+  "en": "to apply (for a job)",
+  "exDe": "Ich bewerbe mich bei einer Firma in Berlin.",
+  "exEn": "I am applying to a company in Berlin.",
+  "irr": true
+ },
+ {
+  "id": "herunterladen",
+  "lvl": "A2",
+  "art": "",
+  "de": "herunterladen",
+  "extra": "lädt herunter, hat heruntergeladen",
+  "en": "to download",
+  "exDe": "Du kannst die App kostenlos herunterladen.",
+  "exEn": "You can download the app for free.",
+  "irr": true
+ },
+ {
+  "id": "erfahrung",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Erfahrung",
+  "extra": "die Erfahrungen",
+  "en": "the experience",
+  "exDe": "Er hat viel Erfahrung im Verkauf.",
+  "exEn": "He has a lot of experience in sales."
+ },
+ {
+  "id": "umzug",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Umzug",
+  "extra": "die Umzüge",
+  "en": "the move (house)",
+  "exDe": "Nach dem Umzug war ich total müde.",
+  "exEn": "After the move I was totally tired."
+ },
+ {
+  "id": "angebot",
+  "lvl": "A2",
+  "art": "das",
+  "de": "Angebot",
+  "extra": "die Angebote",
+  "en": "the offer",
+  "exDe": "Im Supermarkt gibt es heute ein gutes Angebot.",
+  "exEn": "There's a good offer at the supermarket today."
+ },
+ {
+  "id": "sich-erinnern",
+  "lvl": "A2",
+  "art": "",
+  "de": "sich erinnern",
+  "extra": "erinnert sich, hat sich erinnert",
+  "en": "to remember",
+  "exDe": "Ich erinnere mich gern an den Urlaub.",
+  "exEn": "I like remembering the holiday."
+ },
+ {
+  "id": "puenktlich",
+  "lvl": "A2",
+  "art": "",
+  "de": "pünktlich",
+  "extra": "",
+  "en": "on time, punctual",
+  "exDe": "Der Zug ist heute pünktlich.",
+  "exEn": "The train is on time today."
+ },
+ {
+  "id": "ausbildung",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Ausbildung",
+  "extra": "die Ausbildungen",
+  "en": "the vocational training",
+  "exDe": "Sie macht eine Ausbildung als Köchin.",
+  "exEn": "She is training to be a cook."
+ },
+ {
+  "id": "feierabend",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Feierabend",
+  "extra": "",
+  "en": "the end of the workday",
+  "exDe": "Um fünf Uhr habe ich Feierabend.",
+  "exEn": "I finish work at five."
+ },
+ {
+  "id": "gewitter",
+  "lvl": "A2",
+  "art": "das",
+  "de": "Gewitter",
+  "extra": "die Gewitter",
+  "en": "the thunderstorm",
+  "exDe": "Heute Abend gibt es ein Gewitter.",
+  "exEn": "There will be a thunderstorm tonight."
+ },
+ {
+  "id": "vorschlagen",
+  "lvl": "A2",
+  "art": "",
+  "de": "vorschlagen",
+  "extra": "schlägt vor, hat vorgeschlagen",
+  "en": "to suggest",
+  "exDe": "Ich schlage vor, wir gehen ins Kino.",
+  "exEn": "I suggest we go to the cinema.",
+  "irr": true
+ },
+ {
+  "id": "ehrlich",
+  "lvl": "A2",
+  "art": "",
+  "de": "ehrlich",
+  "extra": "",
+  "en": "honest",
+  "exDe": "Sei bitte ehrlich zu mir.",
+  "exEn": "Please be honest with me."
+ }
+]

@@ -1,0 +1,57 @@
+name: Build sets + audio
+
+# Runs when the word list changes (e.g. the weekly Claude agent adds words), weekly, or by hand.
+# Makes missing pronunciation MP3s with Piper, then rebuilds the ready-made sets.
+on:
+  push:
+    paths:
+      - 'data/words.json'
+  schedule:
+    - cron: '0 3 * * 0'   # Sundays 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Piper + ffmpeg
+        run: |
+          pip install --quiet piper-tts
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Cache voice model
+        uses: actions/cache@v4
+        with:
+          path: .piper
+          key: piper-de_DE-thorsten-medium
+      - name: Make missing audio
+        run: bash scripts/tts.sh
+      - name: Build sets
+        run: node scripts/build-batches.js "$(date -u +%F)"
+      - name: Keep today's set valid
+        run: |
+          node -e '
+          const fs=require("fs");const i=JSON.parse(fs.readFileSync("data/index.json"));
+          let t={batch:1,count:i.count,date:""};
+          try{t=JSON.parse(fs.readFileSync("data/today.json"));}catch(e){}
+          if(t.batch>i.count||t.batch<1)t.batch=1; t.count=i.count;
+          fs.writeFileSync("data/today.json",JSON.stringify(t,null,1));'
+      - name: Commit
+        run: |
+          git config user.name "daily-words-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data audio
+          git diff --cached --quiet || (git commit -m "Build sets + audio $(date -u +%F)" && git push)

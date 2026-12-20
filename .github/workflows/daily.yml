@@ -1,0 +1,34 @@
+name: Daily words (06:00 Berlin)
+
+on:
+  schedule:
+    # GitHub cron is UTC. 04:00 UTC = 06:00 Berlin in summer, 05:00 UTC = 06:00 in winter.
+    # advance.js only moves on once per Berlin day, after 06:00.
+    - cron: '0 4 * * *'
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Move to the next set now'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  advance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Move to next set
+        run: node scripts/advance.js ${{ inputs.force && '--force' || '' }}
+      - name: Commit
+        run: |
+          git config user.name "daily-words-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Daily set $(date -u +%F)" && git push)
