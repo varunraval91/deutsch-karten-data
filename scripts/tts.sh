@@ -29,7 +29,8 @@ made=0
 while IFS=$'\t' read -r id kind text; do
   out="audio/$id.mp3"; [ "$kind" = "ex" ] && out="audio/$id-ex.mp3"
   echo "$text" | piper --model "$MODEL_DIR/$VOICE.onnx" --output_file /tmp/tts.wav >/dev/null 2>&1
-  ffmpeg -loglevel error -y -i /tmp/tts.wav -ac 1 -ar 22050 -b:a 48k "$out"
+  # 44.1 kHz stereo MPEG-1 (same as the Wikimedia files): the 2015 TV cannot play 22 kHz MPEG-2 MP3s.
+  ffmpeg -loglevel error -y -i /tmp/tts.wav -ac 2 -ar 44100 -b:a 64k "$out"
   made=$((made+1))
 done < /tmp/todo.tsv
 echo "Piper made $made new audio files."
