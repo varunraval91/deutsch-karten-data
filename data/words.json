@@ -842,5 +842,2813 @@
     "voice": "eva"
    }
   ]
+ },
+ {
+  "id": "tisch",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Tisch",
+  "extra": "die Tische",
+  "en": "the table",
+  "exDe": "Der Tisch ist groß.",
+  "exEn": "The table is big.",
+  "ex": [
+   {
+    "de": "Der Tisch ist groß.",
+    "en": "The table is big.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Wir brauchen noch zwei Tische.",
+    "en": "We still need two tables.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Das Buch liegt auf dem Tisch.",
+    "en": "The book is lying on the table.",
+    "tag": "wo? Dativ: auf dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "stuhl",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Stuhl",
+  "extra": "die Stühle",
+  "en": "the chair",
+  "exDe": "Der Stuhl ist bequem.",
+  "exEn": "The chair is comfortable.",
+  "ex": [
+   {
+    "de": "Der Stuhl ist bequem.",
+    "en": "The chair is comfortable.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Wo sind die Stühle?",
+    "en": "Where are the chairs?",
+    "tag": "Plural · W-Frage"
+   },
+   {
+    "de": "Ich stelle den Stuhl an den Tisch.",
+    "en": "I put the chair at the table.",
+    "tag": "wohin? Akkusativ: an den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "bett",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Bett",
+  "extra": "die Betten",
+  "en": "the bed",
+  "exDe": "Das Bett ist zu klein.",
+  "exEn": "The bed is too small.",
+  "ex": [
+   {
+    "de": "Das Bett ist zu klein.",
+    "en": "The bed is too small.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Hotelzimmer stehen zwei Betten.",
+    "en": "There are two beds in the hotel room.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Die Katze schläft auf dem Bett.",
+    "en": "The cat is sleeping on the bed.",
+    "tag": "wo? Dativ: auf dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schrank",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Schrank",
+  "extra": "die Schränke",
+  "en": "the cupboard, the wardrobe",
+  "exDe": "Der Schrank ist neu.",
+  "exEn": "The wardrobe is new.",
+  "ex": [
+   {
+    "de": "Der Schrank ist neu.",
+    "en": "The wardrobe is new.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Schränke in der Küche sind voll.",
+    "en": "The cupboards in the kitchen are full.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Die Jacke hängt im Schrank.",
+    "en": "The jacket is hanging in the wardrobe.",
+    "tag": "wo? Dativ: in + dem = im",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "sofa",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Sofa",
+  "extra": "die Sofas",
+  "en": "the sofa",
+  "exDe": "Das Sofa ist sehr bequem.",
+  "exEn": "The sofa is very comfortable.",
+  "ex": [
+   {
+    "de": "Das Sofa ist sehr bequem.",
+    "en": "The sofa is very comfortable.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Möbelhaus gibt es viele Sofas.",
+    "en": "There are many sofas in the furniture store.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Abends sitzen wir auf dem Sofa.",
+    "en": "In the evening we sit on the sofa.",
+    "tag": "wo? Dativ: auf dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "lampe",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Lampe",
+  "extra": "die Lampen",
+  "en": "the lamp",
+  "exDe": "Die Lampe ist kaputt.",
+  "exEn": "The lamp is broken.",
+  "ex": [
+   {
+    "de": "Die Lampe ist kaputt.",
+    "en": "The lamp is broken.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Wie viele Lampen brauchst du?",
+    "en": "How many lamps do you need?",
+    "tag": "Plural · W-Frage"
+   },
+   {
+    "de": "Ich hänge die Lampe über den Tisch.",
+    "en": "I hang the lamp above the table.",
+    "tag": "wohin? Akkusativ: über den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "zimmer",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Zimmer",
+  "extra": "die Zimmer",
+  "en": "the room",
+  "exDe": "Das Zimmer ist hell.",
+  "exEn": "The room is bright.",
+  "ex": [
+   {
+    "de": "Das Zimmer ist hell.",
+    "en": "The room is bright.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Wohnung hat drei Zimmer.",
+    "en": "The apartment has three rooms.",
+    "tag": "Plural = Singular"
+   },
+   {
+    "de": "Ich gehe in mein Zimmer.",
+    "en": "I go to my room.",
+    "tag": "wohin? Akkusativ: in mein",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kueche",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Küche",
+  "extra": "die Küchen",
+  "en": "the kitchen",
+  "exDe": "Die Küche ist modern.",
+  "exEn": "The kitchen is modern.",
+  "ex": [
+   {
+    "de": "Die Küche ist modern.",
+    "en": "The kitchen is modern.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Neue Küchen sind teuer.",
+    "en": "New kitchens are expensive.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wir essen in der Küche.",
+    "en": "We eat in the kitchen.",
+    "tag": "wo? Dativ: in der",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "bad",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Bad",
+  "extra": "die Bäder",
+  "en": "the bathroom",
+  "exDe": "Das Bad ist frei.",
+  "exEn": "The bathroom is free.",
+  "ex": [
+   {
+    "de": "Das Bad ist frei.",
+    "en": "The bathroom is free.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Das Haus hat zwei Bäder.",
+    "en": "The house has two bathrooms.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ist er im Bad?",
+    "en": "Is he in the bathroom?",
+    "tag": "Ja/Nein-Frage · Dativ: im",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schlafzimmer",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Schlafzimmer",
+  "extra": "die Schlafzimmer",
+  "en": "the bedroom",
+  "exDe": "Das Schlafzimmer ist ruhig.",
+  "exEn": "The bedroom is quiet.",
+  "ex": [
+   {
+    "de": "Das Schlafzimmer ist ruhig.",
+    "en": "The bedroom is quiet.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Wohnung hat zwei Schlafzimmer.",
+    "en": "The apartment has two bedrooms.",
+    "tag": "Plural = Singular"
+   },
+   {
+    "de": "Der Schrank steht im Schlafzimmer.",
+    "en": "The wardrobe is in the bedroom.",
+    "tag": "wo? Dativ: in + dem = im",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "fenster",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Fenster",
+  "extra": "die Fenster",
+  "en": "the window",
+  "exDe": "Das Fenster ist offen.",
+  "exEn": "The window is open.",
+  "ex": [
+   {
+    "de": "Das Fenster ist offen.",
+    "en": "The window is open.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Alle Fenster sind sauber.",
+    "en": "All the windows are clean.",
+    "tag": "Plural = Singular"
+   },
+   {
+    "de": "Die Katze sitzt am Fenster.",
+    "en": "The cat is sitting at the window.",
+    "tag": "wo? Dativ: an + dem = am",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "tuer",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Tür",
+  "extra": "die Türen",
+  "en": "the door",
+  "exDe": "Die Tür ist zu.",
+  "exEn": "The door is closed.",
+  "ex": [
+   {
+    "de": "Die Tür ist zu.",
+    "en": "The door is closed.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Das Auto hat vier Türen.",
+    "en": "The car has four doors.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wer steht vor der Tür?",
+    "en": "Who is standing at the door?",
+    "tag": "W-Frage · Dativ: vor der",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "haus",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Haus",
+  "extra": "die Häuser",
+  "en": "the house",
+  "exDe": "Das Haus ist alt.",
+  "exEn": "The house is old.",
+  "ex": [
+   {
+    "de": "Das Haus ist alt.",
+    "en": "The house is old.",
+    "tag": "Singular"
+   },
+   {
+    "de": "In der Straße stehen viele Häuser.",
+    "en": "There are many houses in the street.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wir gehen ins Haus.",
+    "en": "We go into the house.",
+    "tag": "wohin? Akkusativ: in + das = ins",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "garten",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Garten",
+  "extra": "die Gärten",
+  "en": "the garden",
+  "exDe": "Der Garten ist schön.",
+  "exEn": "The garden is beautiful.",
+  "ex": [
+   {
+    "de": "Der Garten ist schön.",
+    "en": "The garden is beautiful.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Gärten hier sind sehr grün.",
+    "en": "The gardens here are very green.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Die Kinder spielen im Garten.",
+    "en": "The children are playing in the garden.",
+    "tag": "wo? Dativ: in + dem = im",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "balkon",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Balkon",
+  "extra": "die Balkone",
+  "en": "the balcony",
+  "exDe": "Der Balkon ist sonnig.",
+  "exEn": "The balcony is sunny.",
+  "ex": [
+   {
+    "de": "Der Balkon ist sonnig.",
+    "en": "The balcony is sunny.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Alle Wohnungen haben Balkone.",
+    "en": "All the apartments have balconies.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wir frühstücken auf dem Balkon.",
+    "en": "We have breakfast on the balcony.",
+    "tag": "wo? Dativ: auf dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "miete",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Miete",
+  "extra": "die Mieten",
+  "en": "the rent",
+  "exDe": "Die Miete ist hoch.",
+  "exEn": "The rent is high.",
+  "ex": [
+   {
+    "de": "Die Miete ist hoch.",
+    "en": "The rent is high.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Mieten in München sind sehr hoch.",
+    "en": "Rents in Munich are very high.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wie hoch ist die Miete?",
+    "en": "How high is the rent?",
+    "tag": "W-Frage: Wie hoch?",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "wohnen",
+  "lvl": "A1",
+  "art": "",
+  "de": "wohnen",
+  "extra": "wohnt, hat gewohnt",
+  "en": "to live (somewhere)",
+  "exDe": "Ich wohne in Köln.",
+  "exEn": "I live in Cologne.",
+  "ex": [
+   {
+    "de": "Ich wohne in Köln.",
+    "en": "I live in Cologne.",
+    "tag": "Präsens"
+   },
+   {
+    "de": "Wir haben zwei Jahre in Bonn gewohnt.",
+    "en": "We lived in Bonn for two years.",
+    "tag": "Perfekt: hat gewohnt"
+   },
+   {
+    "de": "Wo wohnst du?",
+    "en": "Where do you live?",
+    "tag": "W-Frage: Verb auf Position 2",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "putzen",
+  "lvl": "A1",
+  "art": "",
+  "de": "putzen",
+  "extra": "putzt, hat geputzt",
+  "en": "to clean",
+  "exDe": "Am Samstag putze ich die Küche.",
+  "exEn": "On Saturday I clean the kitchen.",
+  "ex": [
+   {
+    "de": "Am Samstag putze ich die Küche.",
+    "en": "On Saturday I clean the kitchen.",
+    "tag": "Präsens: Verb auf Position 2"
+   },
+   {
+    "de": "Gestern habe ich das Bad geputzt.",
+    "en": "Yesterday I cleaned the bathroom.",
+    "tag": "Perfekt: hat geputzt"
+   },
+   {
+    "de": "Putzt du heute die Fenster?",
+    "en": "Are you cleaning the windows today?",
+    "tag": "Ja/Nein-Frage: Verb vorne",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "gross",
+  "lvl": "A1",
+  "art": "",
+  "de": "groß",
+  "extra": "größer",
+  "en": "big, tall",
+  "exDe": "Die Wohnung ist groß.",
+  "exEn": "The apartment is big.",
+  "ex": [
+   {
+    "de": "Die Wohnung ist groß.",
+    "en": "The apartment is big.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Mein Zimmer ist größer als dein Zimmer.",
+    "en": "My room is bigger than your room.",
+    "tag": "Komparativ: größer als"
+   },
+   {
+    "de": "Wir haben einen großen Garten.",
+    "en": "We have a big garden.",
+    "tag": "vor dem Nomen: einen großen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "klein",
+  "lvl": "A1",
+  "art": "",
+  "de": "klein",
+  "extra": "kleiner",
+  "en": "small",
+  "exDe": "Die Küche ist leider klein.",
+  "exEn": "Unfortunately the kitchen is small.",
+  "ex": [
+   {
+    "de": "Die Küche ist leider klein.",
+    "en": "Unfortunately the kitchen is small.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Das Bad ist kleiner als die Küche.",
+    "en": "The bathroom is smaller than the kitchen.",
+    "tag": "Komparativ: kleiner als"
+   },
+   {
+    "de": "Ich habe eine kleine Wohnung.",
+    "en": "I have a small apartment.",
+    "tag": "vor dem Nomen: eine kleine",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "apfel",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Apfel",
+  "extra": "die Äpfel",
+  "en": "the apple",
+  "exDe": "Der Apfel ist süß.",
+  "exEn": "The apple is sweet.",
+  "ex": [
+   {
+    "de": "Der Apfel ist süß.",
+    "en": "The apple is sweet.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich kaufe ein Kilo Äpfel.",
+    "en": "I buy a kilo of apples.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Möchtest du einen Apfel?",
+    "en": "Would you like an apple?",
+    "tag": "Akkusativ: einen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "banane",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Banane",
+  "extra": "die Bananen",
+  "en": "the banana",
+  "exDe": "Die Banane ist gelb.",
+  "exEn": "The banana is yellow.",
+  "ex": [
+   {
+    "de": "Die Banane ist gelb.",
+    "en": "The banana is yellow.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Bananen sind gesund.",
+    "en": "Bananas are healthy.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Jeden Morgen esse ich eine Banane.",
+    "en": "Every morning I eat a banana.",
+    "tag": "Akkusativ: eine",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kartoffel",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Kartoffel",
+  "extra": "die Kartoffeln",
+  "en": "the potato",
+  "exDe": "Die Kartoffel ist heiß.",
+  "exEn": "The potato is hot.",
+  "ex": [
+   {
+    "de": "Die Kartoffel ist heiß.",
+    "en": "The potato is hot.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Heute essen wir Kartoffeln mit Fisch.",
+    "en": "Today we are eating potatoes with fish.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wie viele Kartoffeln brauchst du?",
+    "en": "How many potatoes do you need?",
+    "tag": "W-Frage: Wie viele?",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "tomate",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Tomate",
+  "extra": "die Tomaten",
+  "en": "the tomato",
+  "exDe": "Die Tomate ist rot.",
+  "exEn": "The tomato is red.",
+  "ex": [
+   {
+    "de": "Die Tomate ist rot.",
+    "en": "The tomato is red.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Tomaten kommen aus Spanien.",
+    "en": "The tomatoes come from Spain.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich mache einen Salat mit Tomaten.",
+    "en": "I make a salad with tomatoes.",
+    "tag": "Dativ: mit + Plural",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "zwiebel",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Zwiebel",
+  "extra": "die Zwiebeln",
+  "en": "the onion",
+  "exDe": "Die Zwiebel ist scharf.",
+  "exEn": "The onion is sharp.",
+  "ex": [
+   {
+    "de": "Die Zwiebel ist scharf.",
+    "en": "The onion is sharp.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich schneide zwei Zwiebeln.",
+    "en": "I cut two onions.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Eine Pizza ohne Zwiebeln, bitte!",
+    "en": "A pizza without onions, please!",
+    "tag": "Akkusativ: ohne",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "brot",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Brot",
+  "extra": "die Brote",
+  "en": "the bread",
+  "exDe": "Das Brot ist frisch.",
+  "exEn": "The bread is fresh.",
+  "ex": [
+   {
+    "de": "Das Brot ist frisch.",
+    "en": "The bread is fresh.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich mache zwei Brote für die Arbeit.",
+    "en": "I make two sandwiches for work.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Gibt es noch Brot?",
+    "en": "Is there any bread left?",
+    "tag": "Ja/Nein-Frage: es gibt + Akkusativ",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "broetchen",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Brötchen",
+  "extra": "die Brötchen",
+  "en": "the bread roll",
+  "exDe": "Das Brötchen ist noch warm.",
+  "exEn": "The roll is still warm.",
+  "ex": [
+   {
+    "de": "Das Brötchen ist noch warm.",
+    "en": "The roll is still warm.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich hole sechs Brötchen beim Bäcker.",
+    "en": "I get six rolls at the bakery.",
+    "tag": "Plural = Singular"
+   },
+   {
+    "de": "Möchtest du ein Brötchen mit Käse?",
+    "en": "Would you like a roll with cheese?",
+    "tag": "Akkusativ: ein Brötchen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kaese",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Käse",
+  "extra": "",
+  "en": "the cheese",
+  "exDe": "Der Käse kommt aus Holland.",
+  "exEn": "The cheese comes from Holland.",
+  "ex": [
+   {
+    "de": "Der Käse kommt aus Holland.",
+    "en": "The cheese comes from Holland.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich esse gern Käse.",
+    "en": "I like eating cheese.",
+    "tag": "ohne Artikel"
+   },
+   {
+    "de": "Ich möchte ein Brot mit Käse.",
+    "en": "I would like bread with cheese.",
+    "tag": "Dativ: mit",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "milch",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Milch",
+  "extra": "",
+  "en": "the milk",
+  "exDe": "Die Milch ist kalt.",
+  "exEn": "The milk is cold.",
+  "ex": [
+   {
+    "de": "Die Milch ist kalt.",
+    "en": "The milk is cold.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Trinkst du Milch?",
+    "en": "Do you drink milk?",
+    "tag": "Ja/Nein-Frage, ohne Artikel"
+   },
+   {
+    "de": "Ich trinke Kaffee ohne Milch.",
+    "en": "I drink coffee without milk.",
+    "tag": "Akkusativ: ohne",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "ei",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Ei",
+  "extra": "die Eier",
+  "en": "the egg",
+  "exDe": "Das Ei ist weich.",
+  "exEn": "The egg is soft-boiled.",
+  "ex": [
+   {
+    "de": "Das Ei ist weich.",
+    "en": "The egg is soft-boiled.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Für den Kuchen brauche ich sechs Eier.",
+    "en": "I need six eggs for the cake.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Zum Frühstück esse ich ein Ei.",
+    "en": "For breakfast I eat an egg.",
+    "tag": "Dativ: zu + dem = zum",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "fleisch",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Fleisch",
+  "extra": "",
+  "en": "the meat",
+  "exDe": "Das Fleisch ist teuer.",
+  "exEn": "The meat is expensive.",
+  "ex": [
+   {
+    "de": "Das Fleisch ist teuer.",
+    "en": "The meat is expensive.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Isst du Fleisch?",
+    "en": "Do you eat meat?",
+    "tag": "Ja/Nein-Frage"
+   },
+   {
+    "de": "Ich esse kein Fleisch.",
+    "en": "I don't eat meat.",
+    "tag": "Negation: kein",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "fisch",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Fisch",
+  "extra": "die Fische",
+  "en": "the fish",
+  "exDe": "Der Fisch ist frisch.",
+  "exEn": "The fish is fresh.",
+  "ex": [
+   {
+    "de": "Der Fisch ist frisch.",
+    "en": "The fish is fresh.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Meer gibt es viele Fische.",
+    "en": "There are many fish in the sea.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Heute gibt es Fisch mit Reis.",
+    "en": "Today there is fish with rice.",
+    "tag": "Dativ: mit",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "reis",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Reis",
+  "extra": "",
+  "en": "the rice",
+  "exDe": "Der Reis ist fertig.",
+  "exEn": "The rice is ready.",
+  "ex": [
+   {
+    "de": "Der Reis ist fertig.",
+    "en": "The rice is ready.",
+    "tag": "Singular"
+   },
+   {
+    "de": "In Indien isst man viel Reis.",
+    "en": "In India people eat a lot of rice.",
+    "tag": "ohne Artikel: viel Reis"
+   },
+   {
+    "de": "Ich koche den Reis zwanzig Minuten.",
+    "en": "I cook the rice for twenty minutes.",
+    "tag": "Akkusativ: den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "gemuese",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Gemüse",
+  "extra": "",
+  "en": "the vegetables",
+  "exDe": "Das Gemüse ist frisch.",
+  "exEn": "The vegetables are fresh.",
+  "ex": [
+   {
+    "de": "Das Gemüse ist frisch.",
+    "en": "The vegetables are fresh.",
+    "tag": "Singular (kein Plural)"
+   },
+   {
+    "de": "Viele Kinder essen nicht gern Gemüse.",
+    "en": "Many children don't like eating vegetables.",
+    "tag": "ohne Artikel"
+   },
+   {
+    "de": "Ich kaufe Gemüse auf dem Markt.",
+    "en": "I buy vegetables at the market.",
+    "tag": "wo? Dativ: auf dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "obst",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Obst",
+  "extra": "",
+  "en": "the fruit",
+  "exDe": "Obst ist gesund.",
+  "exEn": "Fruit is healthy.",
+  "ex": [
+   {
+    "de": "Obst ist gesund.",
+    "en": "Fruit is healthy.",
+    "tag": "Singular (kein Plural)"
+   },
+   {
+    "de": "Welches Obst isst du gern?",
+    "en": "Which fruit do you like to eat?",
+    "tag": "W-Frage: welches"
+   },
+   {
+    "de": "Ich kaufe Obst im Supermarkt.",
+    "en": "I buy fruit at the supermarket.",
+    "tag": "wo? Dativ: in + dem = im",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "wasser",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Wasser",
+  "extra": "",
+  "en": "the water",
+  "exDe": "Das Wasser ist kalt.",
+  "exEn": "The water is cold.",
+  "ex": [
+   {
+    "de": "Das Wasser ist kalt.",
+    "en": "The water is cold.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ein Wasser, bitte!",
+    "en": "A water, please!",
+    "tag": "im Restaurant bestellen"
+   },
+   {
+    "de": "Ich trinke jeden Tag zwei Liter Wasser.",
+    "en": "I drink two litres of water every day.",
+    "tag": "Akkusativ: Menge + Nomen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "essen",
+  "lvl": "A1",
+  "art": "",
+  "de": "essen",
+  "extra": "isst, hat gegessen",
+  "en": "to eat",
+  "exDe": "Was isst du gern?",
+  "exEn": "What do you like to eat?",
+  "ex": [
+   {
+    "de": "Was isst du gern?",
+    "en": "What do you like to eat?",
+    "tag": "Präsens: du isst"
+   },
+   {
+    "de": "Ich habe schon gegessen.",
+    "en": "I have already eaten.",
+    "tag": "Perfekt: hat gegessen"
+   },
+   {
+    "de": "Iss bitte dein Gemüse!",
+    "en": "Please eat your vegetables!",
+    "tag": "Imperativ: iss!",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "trinken",
+  "lvl": "A1",
+  "art": "",
+  "de": "trinken",
+  "extra": "trinkt, hat getrunken",
+  "en": "to drink",
+  "exDe": "Ich trinke gern Tee.",
+  "exEn": "I like drinking tea.",
+  "ex": [
+   {
+    "de": "Ich trinke gern Tee.",
+    "en": "I like drinking tea.",
+    "tag": "Präsens"
+   },
+   {
+    "de": "Hast du genug Wasser getrunken?",
+    "en": "Have you drunk enough water?",
+    "tag": "Perfekt: hat getrunken"
+   },
+   {
+    "de": "Möchtest du etwas trinken?",
+    "en": "Would you like something to drink?",
+    "tag": "Modalverb: Verb am Ende",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "kochen",
+  "lvl": "A1",
+  "art": "",
+  "de": "kochen",
+  "extra": "kocht, hat gekocht",
+  "en": "to cook",
+  "exDe": "Mein Vater kocht sehr gut.",
+  "exEn": "My father cooks very well.",
+  "ex": [
+   {
+    "de": "Mein Vater kocht sehr gut.",
+    "en": "My father cooks very well.",
+    "tag": "Präsens"
+   },
+   {
+    "de": "Heute habe ich Reis mit Gemüse gekocht.",
+    "en": "Today I cooked rice with vegetables.",
+    "tag": "Perfekt: hat gekocht"
+   },
+   {
+    "de": "Kochst du heute Abend?",
+    "en": "Are you cooking tonight?",
+    "tag": "Ja/Nein-Frage: Verb vorne",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "lecker",
+  "lvl": "A2",
+  "art": "",
+  "de": "lecker",
+  "extra": "leckerer",
+  "en": "tasty, delicious",
+  "exDe": "Die Suppe ist lecker.",
+  "exEn": "The soup is tasty.",
+  "ex": [
+   {
+    "de": "Die Suppe ist lecker.",
+    "en": "The soup is tasty.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Dein Kuchen ist leckerer als meiner.",
+    "en": "Your cake is tastier than mine.",
+    "tag": "Komparativ: leckerer als"
+   },
+   {
+    "de": "Das ist ein leckeres Brot.",
+    "en": "That is a tasty bread.",
+    "tag": "vor dem Nomen: ein leckeres",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "familie",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Familie",
+  "extra": "die Familien",
+  "en": "the family",
+  "exDe": "Meine Familie wohnt in Indien.",
+  "exEn": "My family lives in India.",
+  "ex": [
+   {
+    "de": "Meine Familie wohnt in Indien.",
+    "en": "My family lives in India.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Viele Familien machen hier Urlaub.",
+    "en": "Many families go on holiday here.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich telefoniere jeden Sonntag mit meiner Familie.",
+    "en": "I phone my family every Sunday.",
+    "tag": "Dativ: mit meiner",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "mutter",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Mutter",
+  "extra": "die Mütter",
+  "en": "the mother",
+  "exDe": "Meine Mutter ist Lehrerin.",
+  "exEn": "My mother is a teacher.",
+  "ex": [
+   {
+    "de": "Meine Mutter ist Lehrerin.",
+    "en": "My mother is a teacher.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Mütter warten vor der Schule.",
+    "en": "The mothers are waiting in front of the school.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich schreibe meiner Mutter eine Nachricht.",
+    "en": "I write my mother a message.",
+    "tag": "Dativ: meiner Mutter",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "vater",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Vater",
+  "extra": "die Väter",
+  "en": "the father",
+  "exDe": "Mein Vater arbeitet in einer Bank.",
+  "exEn": "My father works in a bank.",
+  "ex": [
+   {
+    "de": "Mein Vater arbeitet in einer Bank.",
+    "en": "My father works in a bank.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Väter spielen mit den Kindern.",
+    "en": "The fathers are playing with the children.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Das ist das Auto von meinem Vater.",
+    "en": "That is my father's car.",
+    "tag": "Dativ: von meinem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "bruder",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Bruder",
+  "extra": "die Brüder",
+  "en": "the brother",
+  "exDe": "Mein Bruder ist 25 Jahre alt.",
+  "exEn": "My brother is 25 years old.",
+  "ex": [
+   {
+    "de": "Mein Bruder ist 25 Jahre alt.",
+    "en": "My brother is 25 years old.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Hast du Brüder?",
+    "en": "Do you have brothers?",
+    "tag": "Plural · Ja/Nein-Frage"
+   },
+   {
+    "de": "Ich wohne bei meinem Bruder.",
+    "en": "I live at my brother's place.",
+    "tag": "Dativ: bei meinem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schwester",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Schwester",
+  "extra": "die Schwestern",
+  "en": "the sister",
+  "exDe": "Meine Schwester studiert in Berlin.",
+  "exEn": "My sister studies in Berlin.",
+  "ex": [
+   {
+    "de": "Meine Schwester studiert in Berlin.",
+    "en": "My sister studies in Berlin.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich habe zwei Schwestern.",
+    "en": "I have two sisters.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich kaufe ein Geschenk für meine Schwester.",
+    "en": "I buy a present for my sister.",
+    "tag": "Akkusativ: für meine",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "sohn",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Sohn",
+  "extra": "die Söhne",
+  "en": "the son",
+  "exDe": "Unser Sohn geht in die Schule.",
+  "exEn": "Our son goes to school.",
+  "ex": [
+   {
+    "de": "Unser Sohn geht in die Schule.",
+    "en": "Our son goes to school.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Sie hat zwei Söhne.",
+    "en": "She has two sons.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wie alt ist Ihr Sohn?",
+    "en": "How old is your son?",
+    "tag": "W-Frage · Sie-Form: Ihr",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "tochter",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Tochter",
+  "extra": "die Töchter",
+  "en": "the daughter",
+  "exDe": "Ihre Tochter ist sehr klug.",
+  "exEn": "Her daughter is very clever.",
+  "ex": [
+   {
+    "de": "Ihre Tochter ist sehr klug.",
+    "en": "Her daughter is very clever.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Unsere Töchter spielen Fußball.",
+    "en": "Our daughters play football.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich bringe meine Tochter in den Kindergarten.",
+    "en": "I take my daughter to kindergarten.",
+    "tag": "wohin? Akkusativ: in den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kind",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Kind",
+  "extra": "die Kinder",
+  "en": "the child",
+  "exDe": "Das Kind schläft.",
+  "exEn": "The child is sleeping.",
+  "ex": [
+   {
+    "de": "Das Kind schläft.",
+    "en": "The child is sleeping.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Haben Sie Kinder?",
+    "en": "Do you have children?",
+    "tag": "Plural · Ja/Nein-Frage"
+   },
+   {
+    "de": "Ich spiele mit den Kindern im Park.",
+    "en": "I play with the children in the park.",
+    "tag": "Dativ Plural: den Kindern",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "mann",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Mann",
+  "extra": "die Männer",
+  "en": "the man; the husband",
+  "exDe": "Mein Mann kocht heute.",
+  "exEn": "My husband is cooking today.",
+  "ex": [
+   {
+    "de": "Mein Mann kocht heute.",
+    "en": "My husband is cooking today.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Zwei Männer stehen an der Tür.",
+    "en": "Two men are standing at the door.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich gehe mit meinem Mann ins Kino.",
+    "en": "I go to the cinema with my husband.",
+    "tag": "Dativ: mit meinem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "frau",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Frau",
+  "extra": "die Frauen",
+  "en": "the woman; the wife",
+  "exDe": "Meine Frau arbeitet im Krankenhaus.",
+  "exEn": "My wife works in the hospital.",
+  "ex": [
+   {
+    "de": "Meine Frau arbeitet im Krankenhaus.",
+    "en": "My wife works in the hospital.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Frauen sprechen Deutsch.",
+    "en": "The women speak German.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Kennst du die Frau dort?",
+    "en": "Do you know the woman over there?",
+    "tag": "Ja/Nein-Frage · Akkusativ: die",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "freund",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Freund",
+  "extra": "die Freunde",
+  "en": "the friend; the boyfriend",
+  "exDe": "Mein Freund heißt Ali.",
+  "exEn": "My friend is called Ali.",
+  "ex": [
+   {
+    "de": "Mein Freund heißt Ali.",
+    "en": "My friend is called Ali.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Am Wochenende treffe ich Freunde.",
+    "en": "At the weekend I meet friends.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich fahre mit einem Freund nach Hamburg.",
+    "en": "I'm going to Hamburg with a friend.",
+    "tag": "Dativ: mit einem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "freundin",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Freundin",
+  "extra": "die Freundinnen",
+  "en": "the (female) friend; the girlfriend",
+  "exDe": "Meine Freundin kommt aus Polen.",
+  "exEn": "My friend comes from Poland.",
+  "ex": [
+   {
+    "de": "Meine Freundin kommt aus Polen.",
+    "en": "My friend comes from Poland.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Sie geht mit ihren Freundinnen tanzen.",
+    "en": "She goes dancing with her friends.",
+    "tag": "Plural: -innen"
+   },
+   {
+    "de": "Ich warte auf meine Freundin.",
+    "en": "I am waiting for my girlfriend.",
+    "tag": "Akkusativ: warten auf",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "grossmutter",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Großmutter",
+  "extra": "die Großmütter",
+  "en": "the grandmother",
+  "exDe": "Meine Großmutter ist 80 Jahre alt.",
+  "exEn": "My grandmother is 80 years old.",
+  "ex": [
+   {
+    "de": "Meine Großmutter ist 80 Jahre alt.",
+    "en": "My grandmother is 80 years old.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Meine beiden Großmütter wohnen in Delhi.",
+    "en": "Both my grandmothers live in Delhi.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Am Sonntag besuchen wir unsere Großmutter.",
+    "en": "On Sunday we visit our grandmother.",
+    "tag": "Akkusativ: unsere",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "nachbar",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Nachbar",
+  "extra": "die Nachbarn",
+  "en": "the neighbour",
+  "exDe": "Unser Nachbar ist sehr nett.",
+  "exEn": "Our neighbour is very nice.",
+  "ex": [
+   {
+    "de": "Unser Nachbar ist sehr nett.",
+    "en": "Our neighbour is very nice.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Nachbarn sind laut.",
+    "en": "The neighbours are loud.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich spreche oft mit dem Nachbarn.",
+    "en": "I often talk to the neighbour.",
+    "tag": "Dativ: dem Nachbarn (n-Deklination)",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "heiraten",
+  "lvl": "A1",
+  "art": "",
+  "de": "heiraten",
+  "extra": "heiratet, hat geheiratet",
+  "en": "to marry, to get married",
+  "exDe": "Wir heiraten im Mai.",
+  "exEn": "We are getting married in May.",
+  "ex": [
+   {
+    "de": "Wir heiraten im Mai.",
+    "en": "We are getting married in May.",
+    "tag": "Präsens"
+   },
+   {
+    "de": "Meine Schwester hat letztes Jahr geheiratet.",
+    "en": "My sister got married last year.",
+    "tag": "Perfekt: hat geheiratet"
+   },
+   {
+    "de": "Wann heiratet ihr?",
+    "en": "When are you getting married?",
+    "tag": "W-Frage: Verb auf Position 2",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "besuchen",
+  "lvl": "A1",
+  "art": "",
+  "de": "besuchen",
+  "extra": "besucht, hat besucht",
+  "en": "to visit",
+  "exDe": "Ich besuche meine Eltern.",
+  "exEn": "I visit my parents.",
+  "ex": [
+   {
+    "de": "Ich besuche meine Eltern.",
+    "en": "I visit my parents.",
+    "tag": "Präsens"
+   },
+   {
+    "de": "Gestern haben wir Oma besucht.",
+    "en": "Yesterday we visited Grandma.",
+    "tag": "Perfekt: hat besucht (ohne ge-)"
+   },
+   {
+    "de": "Besuchst du mich am Wochenende?",
+    "en": "Will you visit me at the weekend?",
+    "tag": "Ja/Nein-Frage · Akkusativ: mich",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kennen",
+  "lvl": "A1",
+  "art": "",
+  "de": "kennen",
+  "extra": "kennt, hat gekannt",
+  "en": "to know (a person, a place)",
+  "exDe": "Kennst du meinen Bruder?",
+  "exEn": "Do you know my brother?",
+  "ex": [
+   {
+    "de": "Kennst du meinen Bruder?",
+    "en": "Do you know my brother?",
+    "tag": "Präsens · Akkusativ: meinen"
+   },
+   {
+    "de": "Als Kind habe ich alle Nachbarn gekannt.",
+    "en": "As a child I knew all the neighbours.",
+    "tag": "Perfekt: hat gekannt"
+   },
+   {
+    "de": "Ich kenne ihn seit zwei Jahren.",
+    "en": "I have known him for two years.",
+    "tag": "Dativ: seit zwei Jahren",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "verheiratet",
+  "lvl": "A1",
+  "art": "",
+  "de": "verheiratet",
+  "extra": "",
+  "en": "married",
+  "exDe": "Ich bin verheiratet.",
+  "exEn": "I am married.",
+  "ex": [
+   {
+    "de": "Ich bin verheiratet.",
+    "en": "I am married.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Sind Sie verheiratet?",
+    "en": "Are you married?",
+    "tag": "Ja/Nein-Frage · Sie-Form"
+   },
+   {
+    "de": "Er ist mit einer Ärztin verheiratet.",
+    "en": "He is married to a doctor.",
+    "tag": "Dativ: verheiratet mit",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "alt",
+  "lvl": "A1",
+  "art": "",
+  "de": "alt",
+  "extra": "älter",
+  "en": "old",
+  "exDe": "Mein Opa ist sehr alt.",
+  "exEn": "My grandpa is very old.",
+  "ex": [
+   {
+    "de": "Mein Opa ist sehr alt.",
+    "en": "My grandpa is very old.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Meine Schwester ist älter als ich.",
+    "en": "My sister is older than me.",
+    "tag": "Komparativ: älter als"
+   },
+   {
+    "de": "Wir wohnen in einem alten Haus.",
+    "en": "We live in an old house.",
+    "tag": "vor dem Nomen: in einem alten",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "jung",
+  "lvl": "A1",
+  "art": "",
+  "de": "jung",
+  "extra": "jünger",
+  "en": "young",
+  "exDe": "Meine Mutter ist noch jung.",
+  "exEn": "My mother is still young.",
+  "ex": [
+   {
+    "de": "Meine Mutter ist noch jung.",
+    "en": "My mother is still young.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Mein Bruder ist zwei Jahre jünger als ich.",
+    "en": "My brother is two years younger than me.",
+    "tag": "Komparativ: jünger als"
+   },
+   {
+    "de": "Der junge Mann hilft mir.",
+    "en": "The young man is helping me.",
+    "tag": "vor dem Nomen: der junge",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kopf",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Kopf",
+  "extra": "die Köpfe",
+  "en": "the head",
+  "exDe": "Mein Kopf ist ganz heiß.",
+  "exEn": "My head is really hot.",
+  "ex": [
+   {
+    "de": "Mein Kopf ist ganz heiß.",
+    "en": "My head is really hot.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Kinder schütteln die Köpfe.",
+    "en": "The children shake their heads.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich habe eine Mütze auf dem Kopf.",
+    "en": "I have a hat on my head.",
+    "tag": "wo? Dativ: auf dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "arm",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Arm",
+  "extra": "die Arme",
+  "en": "the arm",
+  "exDe": "Mein Arm ist gebrochen.",
+  "exEn": "My arm is broken.",
+  "ex": [
+   {
+    "de": "Mein Arm ist gebrochen.",
+    "en": "My arm is broken.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Er hat starke Arme.",
+    "en": "He has strong arms.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Sie nimmt das Baby auf den Arm.",
+    "en": "She picks the baby up in her arms.",
+    "tag": "wohin? Akkusativ: auf den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "bein",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Bein",
+  "extra": "die Beine",
+  "en": "the leg",
+  "exDe": "Das Bein ist verletzt.",
+  "exEn": "The leg is injured.",
+  "ex": [
+   {
+    "de": "Das Bein ist verletzt.",
+    "en": "The leg is injured.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Nach dem Sport tun mir die Beine weh.",
+    "en": "After sport my legs hurt.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Er steht auf einem Bein.",
+    "en": "He is standing on one leg.",
+    "tag": "wo? Dativ: auf einem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "hand",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Hand",
+  "extra": "die Hände",
+  "en": "the hand",
+  "exDe": "Meine Hand ist kalt.",
+  "exEn": "My hand is cold.",
+  "ex": [
+   {
+    "de": "Meine Hand ist kalt.",
+    "en": "My hand is cold.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Wasch dir bitte die Hände!",
+    "en": "Please wash your hands!",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich schreibe mit der linken Hand.",
+    "en": "I write with my left hand.",
+    "tag": "Dativ: mit der",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "fuss",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Fuß",
+  "extra": "die Füße",
+  "en": "the foot",
+  "exDe": "Der Schuh ist zu klein für meinen Fuß.",
+  "exEn": "The shoe is too small for my foot.",
+  "ex": [
+   {
+    "de": "Der Schuh ist zu klein für meinen Fuß.",
+    "en": "The shoe is too small for my foot.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Meine Füße sind kalt.",
+    "en": "My feet are cold.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich gehe zu Fuß zur Arbeit.",
+    "en": "I walk to work.",
+    "tag": "zu Fuß · Dativ: zu + der = zur",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "auge",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Auge",
+  "extra": "die Augen",
+  "en": "the eye",
+  "exDe": "Mein Auge ist rot.",
+  "exEn": "My eye is red.",
+  "ex": [
+   {
+    "de": "Mein Auge ist rot.",
+    "en": "My eye is red.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Sie hat blaue Augen.",
+    "en": "She has blue eyes.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Mach bitte die Augen zu!",
+    "en": "Please close your eyes!",
+    "tag": "Imperativ: zu am Ende",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "bauch",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Bauch",
+  "extra": "die Bäuche",
+  "en": "the belly, the stomach",
+  "exDe": "Mein Bauch ist voll.",
+  "exEn": "My stomach is full.",
+  "ex": [
+   {
+    "de": "Mein Bauch ist voll.",
+    "en": "My stomach is full.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Nach dem Essen sind alle Bäuche voll.",
+    "en": "After the meal everyone's stomach is full.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Das Baby schläft auf dem Bauch.",
+    "en": "The baby sleeps on its stomach.",
+    "tag": "wo? Dativ: auf dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "zahn",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Zahn",
+  "extra": "die Zähne",
+  "en": "the tooth",
+  "exDe": "Ein Zahn ist kaputt.",
+  "exEn": "A tooth is broken.",
+  "ex": [
+   {
+    "de": "Ein Zahn ist kaputt.",
+    "en": "A tooth is broken.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich putze zweimal am Tag die Zähne.",
+    "en": "I brush my teeth twice a day.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wegen meines Zahns gehe ich zum Zahnarzt.",
+    "en": "Because of my tooth I'm going to the dentist.",
+    "tag": "Genitiv: wegen meines Zahns",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "ruecken",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Rücken",
+  "extra": "die Rücken",
+  "en": "the back",
+  "exDe": "Mein Rücken tut weh.",
+  "exEn": "My back hurts.",
+  "ex": [
+   {
+    "de": "Mein Rücken tut weh.",
+    "en": "My back hurts.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Viel Sitzen ist schlecht für den Rücken.",
+    "en": "Sitting a lot is bad for your back.",
+    "tag": "Akkusativ: für den"
+   },
+   {
+    "de": "Ich schlafe auf dem Rücken.",
+    "en": "I sleep on my back.",
+    "tag": "wo? Dativ: auf dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "arzt",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Arzt",
+  "extra": "die Ärzte",
+  "en": "the doctor",
+  "exDe": "Der Arzt ist sehr freundlich.",
+  "exEn": "The doctor is very friendly.",
+  "ex": [
+   {
+    "de": "Der Arzt ist sehr freundlich.",
+    "en": "The doctor is very friendly.",
+    "tag": "Singular"
+   },
+   {
+    "de": "In der Praxis arbeiten drei Ärzte.",
+    "en": "Three doctors work in the practice.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Morgen gehe ich zum Arzt.",
+    "en": "Tomorrow I'm going to the doctor.",
+    "tag": "Dativ: zu + dem = zum",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "apotheke",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Apotheke",
+  "extra": "die Apotheken",
+  "en": "the pharmacy",
+  "exDe": "Die Apotheke ist bis 20 Uhr offen.",
+  "exEn": "The pharmacy is open until 8 pm.",
+  "ex": [
+   {
+    "de": "Die Apotheke ist bis 20 Uhr offen.",
+    "en": "The pharmacy is open until 8 pm.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Am Sonntag sind viele Apotheken zu.",
+    "en": "On Sunday many pharmacies are closed.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich hole die Tabletten in der Apotheke.",
+    "en": "I get the tablets at the pharmacy.",
+    "tag": "wo? Dativ: in der",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "tablette",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Tablette",
+  "extra": "die Tabletten",
+  "en": "the tablet, the pill",
+  "exDe": "Die Tablette hilft gegen Kopfschmerzen.",
+  "exEn": "The tablet helps against headaches.",
+  "ex": [
+   {
+    "de": "Die Tablette hilft gegen Kopfschmerzen.",
+    "en": "The tablet helps against headaches.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Nehmen Sie dreimal am Tag zwei Tabletten.",
+    "en": "Take two tablets three times a day.",
+    "tag": "Plural · Imperativ (Sie)"
+   },
+   {
+    "de": "Ich nehme die Tablette mit Wasser.",
+    "en": "I take the tablet with water.",
+    "tag": "Dativ: mit",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "fieber",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Fieber",
+  "extra": "",
+  "en": "the fever, the temperature",
+  "exDe": "Das Fieber ist hoch.",
+  "exEn": "The fever is high.",
+  "ex": [
+   {
+    "de": "Das Fieber ist hoch.",
+    "en": "The fever is high.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Mein Sohn hat Fieber.",
+    "en": "My son has a temperature.",
+    "tag": "ohne Artikel: Fieber haben"
+   },
+   {
+    "de": "Mit Fieber bleibst du zu Hause.",
+    "en": "With a fever you stay at home.",
+    "tag": "Dativ: mit",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schmerz",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Schmerz",
+  "extra": "die Schmerzen",
+  "en": "the pain",
+  "exDe": "Der Schmerz ist sehr stark.",
+  "exEn": "The pain is very strong.",
+  "ex": [
+   {
+    "de": "Der Schmerz ist sehr stark.",
+    "en": "The pain is very strong.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich habe seit gestern Schmerzen.",
+    "en": "I have had pain since yesterday.",
+    "tag": "Plural: Schmerzen haben"
+   },
+   {
+    "de": "Wo haben Sie Schmerzen?",
+    "en": "Where do you have pain?",
+    "tag": "W-Frage · Sie-Form",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "gesundheit",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Gesundheit",
+  "extra": "",
+  "en": "health; bless you!",
+  "exDe": "Gesundheit ist wichtig.",
+  "exEn": "Health is important.",
+  "ex": [
+   {
+    "de": "Gesundheit ist wichtig.",
+    "en": "Health is important.",
+    "tag": "Singular (kein Plural)"
+   },
+   {
+    "de": "Hatschi! – Gesundheit!",
+    "en": "Atchoo! – Bless you!",
+    "tag": "nach dem Niesen"
+   },
+   {
+    "de": "Rauchen ist schlecht für die Gesundheit.",
+    "en": "Smoking is bad for your health.",
+    "tag": "Akkusativ: für die",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "krank",
+  "lvl": "A1",
+  "art": "",
+  "de": "krank",
+  "extra": "kränker",
+  "en": "ill, sick",
+  "exDe": "Ich bin krank.",
+  "exEn": "I am ill.",
+  "ex": [
+   {
+    "de": "Ich bin krank.",
+    "en": "I am ill.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Heute ist er kränker als gestern.",
+    "en": "Today he is sicker than yesterday.",
+    "tag": "Komparativ: kränker als"
+   },
+   {
+    "de": "Das kranke Kind bleibt zu Hause.",
+    "en": "The sick child stays at home.",
+    "tag": "vor dem Nomen: das kranke",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "gesund",
+  "lvl": "A1",
+  "art": "",
+  "de": "gesund",
+  "extra": "gesünder",
+  "en": "healthy",
+  "exDe": "Obst ist gesund.",
+  "exEn": "Fruit is healthy.",
+  "ex": [
+   {
+    "de": "Obst ist gesund.",
+    "en": "Fruit is healthy.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Fahrrad fahren ist gesünder als Auto fahren.",
+    "en": "Cycling is healthier than driving.",
+    "tag": "Komparativ: gesünder als"
+   },
+   {
+    "de": "Wir kochen ein gesundes Essen.",
+    "en": "We cook a healthy meal.",
+    "tag": "vor dem Nomen: ein gesundes",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "wehtun",
+  "lvl": "A1",
+  "art": "",
+  "de": "wehtun",
+  "extra": "tut weh, hat wehgetan",
+  "en": "to hurt",
+  "exDe": "Mein Kopf tut weh.",
+  "exEn": "My head hurts.",
+  "ex": [
+   {
+    "de": "Mein Kopf tut weh.",
+    "en": "My head hurts.",
+    "tag": "Präsens: weh am Ende"
+   },
+   {
+    "de": "Die Spritze hat nicht wehgetan.",
+    "en": "The injection didn't hurt.",
+    "tag": "Perfekt: hat wehgetan"
+   },
+   {
+    "de": "Was tut Ihnen weh?",
+    "en": "What hurts?",
+    "tag": "W-Frage · Dativ: Ihnen",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "schlafen",
+  "lvl": "A1",
+  "art": "",
+  "de": "schlafen",
+  "extra": "schläft, hat geschlafen",
+  "en": "to sleep",
+  "exDe": "Das Baby schläft.",
+  "exEn": "The baby is sleeping.",
+  "ex": [
+   {
+    "de": "Das Baby schläft.",
+    "en": "The baby is sleeping.",
+    "tag": "Präsens: er schläft"
+   },
+   {
+    "de": "Ich habe heute schlecht geschlafen.",
+    "en": "I slept badly last night.",
+    "tag": "Perfekt: hat geschlafen"
+   },
+   {
+    "de": "Schläfst du schon?",
+    "en": "Are you asleep already?",
+    "tag": "Ja/Nein-Frage: Verb vorne",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "helfen",
+  "lvl": "A1",
+  "art": "",
+  "de": "helfen",
+  "extra": "hilft, hat geholfen",
+  "en": "to help",
+  "exDe": "Die Tablette hilft mir.",
+  "exEn": "The tablet helps me.",
+  "ex": [
+   {
+    "de": "Die Tablette hilft mir.",
+    "en": "The tablet helps me.",
+    "tag": "Präsens: er hilft · Dativ"
+   },
+   {
+    "de": "Der Arzt hat mir sehr geholfen.",
+    "en": "The doctor helped me a lot.",
+    "tag": "Perfekt: hat geholfen"
+   },
+   {
+    "de": "Kannst du mir helfen?",
+    "en": "Can you help me?",
+    "tag": "Modalverb + Dativ: mir",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "hose",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Hose",
+  "extra": "die Hosen",
+  "en": "the trousers",
+  "exDe": "Die Hose ist zu lang.",
+  "exEn": "The trousers are too long.",
+  "ex": [
+   {
+    "de": "Die Hose ist zu lang.",
+    "en": "The trousers are too long.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich habe drei Hosen.",
+    "en": "I have three pairs of trousers.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Heute trage ich eine blaue Hose.",
+    "en": "Today I'm wearing blue trousers.",
+    "tag": "Akkusativ: eine blaue",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "hemd",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Hemd",
+  "extra": "die Hemden",
+  "en": "the shirt",
+  "exDe": "Das Hemd ist weiß.",
+  "exEn": "The shirt is white.",
+  "ex": [
+   {
+    "de": "Das Hemd ist weiß.",
+    "en": "The shirt is white.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Schrank hängen fünf Hemden.",
+    "en": "Five shirts are hanging in the wardrobe.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Zur Arbeit trage ich ein Hemd.",
+    "en": "I wear a shirt to work.",
+    "tag": "Dativ: zu + der = zur",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "jacke",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Jacke",
+  "extra": "die Jacken",
+  "en": "the jacket",
+  "exDe": "Die Jacke ist neu.",
+  "exEn": "The jacket is new.",
+  "ex": [
+   {
+    "de": "Die Jacke ist neu.",
+    "en": "The jacket is new.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Jacken sind im Angebot.",
+    "en": "The jackets are on offer.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Zieh deine Jacke an!",
+    "en": "Put your jacket on!",
+    "tag": "Imperativ: an am Ende",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "mantel",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Mantel",
+  "extra": "die Mäntel",
+  "en": "the coat",
+  "exDe": "Der Mantel ist sehr teuer.",
+  "exEn": "The coat is very expensive.",
+  "ex": [
+   {
+    "de": "Der Mantel ist sehr teuer.",
+    "en": "The coat is very expensive.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Winter brauchen wir warme Mäntel.",
+    "en": "In winter we need warm coats.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich lege den Mantel auf das Bett.",
+    "en": "I put the coat on the bed.",
+    "tag": "wohin? Akkusativ: auf das",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schuh",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Schuh",
+  "extra": "die Schuhe",
+  "en": "the shoe",
+  "exDe": "Der linke Schuh ist zu eng.",
+  "exEn": "The left shoe is too tight.",
+  "ex": [
+   {
+    "de": "Der linke Schuh ist zu eng.",
+    "en": "The left shoe is too tight.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich brauche neue Schuhe.",
+    "en": "I need new shoes.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Bitte zieh die Schuhe aus!",
+    "en": "Please take your shoes off!",
+    "tag": "Imperativ: aus am Ende",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kleid",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Kleid",
+  "extra": "die Kleider",
+  "en": "the dress",
+  "exDe": "Das Kleid ist schön.",
+  "exEn": "The dress is beautiful.",
+  "ex": [
+   {
+    "de": "Das Kleid ist schön.",
+    "en": "The dress is beautiful.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Sie hat viele Kleider.",
+    "en": "She has a lot of dresses.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Sie trägt ein rotes Kleid.",
+    "en": "She is wearing a red dress.",
+    "tag": "Akkusativ: ein rotes",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "rock",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Rock",
+  "extra": "die Röcke",
+  "en": "the skirt",
+  "exDe": "Der Rock ist zu kurz.",
+  "exEn": "The skirt is too short.",
+  "ex": [
+   {
+    "de": "Der Rock ist zu kurz.",
+    "en": "The skirt is too short.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Sommer trägt sie gern Röcke.",
+    "en": "In summer she likes wearing skirts.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Passt der Rock zu meinen Schuhen?",
+    "en": "Does the skirt go with my shoes?",
+    "tag": "Dativ Plural: zu meinen Schuhen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "pullover",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Pullover",
+  "extra": "die Pullover",
+  "en": "the jumper, the sweater",
+  "exDe": "Der Pullover ist aus Wolle.",
+  "exEn": "The jumper is made of wool.",
+  "ex": [
+   {
+    "de": "Der Pullover ist aus Wolle.",
+    "en": "The jumper is made of wool.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich habe zwei neue Pullover.",
+    "en": "I have two new jumpers.",
+    "tag": "Plural = Singular"
+   },
+   {
+    "de": "Mir ist kalt, ich ziehe einen Pullover an.",
+    "en": "I'm cold, I'll put on a jumper.",
+    "tag": "Akkusativ: einen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "socke",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Socke",
+  "extra": "die Socken",
+  "en": "the sock",
+  "exDe": "Wo ist die zweite Socke?",
+  "exEn": "Where is the other sock?",
+  "ex": [
+   {
+    "de": "Wo ist die zweite Socke?",
+    "en": "Where is the other sock?",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich kaufe fünf Paar Socken.",
+    "en": "I buy five pairs of socks.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Zu Hause laufe ich in Socken.",
+    "en": "At home I walk around in socks.",
+    "tag": "Dativ: in Socken",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "muetze",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Mütze",
+  "extra": "die Mützen",
+  "en": "the woolly hat, the cap",
+  "exDe": "Die Mütze ist warm.",
+  "exEn": "The hat is warm.",
+  "ex": [
+   {
+    "de": "Die Mütze ist warm.",
+    "en": "The hat is warm.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Kinder tragen bunte Mützen.",
+    "en": "The children are wearing colourful hats.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ohne Mütze ist es zu kalt.",
+    "en": "Without a hat it's too cold.",
+    "tag": "Akkusativ: ohne",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "groesse",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Größe",
+  "extra": "die Größen",
+  "en": "the size",
+  "exDe": "Welche Größe haben Sie?",
+  "exEn": "What size are you?",
+  "ex": [
+   {
+    "de": "Welche Größe haben Sie?",
+    "en": "What size are you?",
+    "tag": "Singular · W-Frage"
+   },
+   {
+    "de": "Wir haben die Hose in allen Größen.",
+    "en": "We have the trousers in all sizes.",
+    "tag": "Plural · Dativ: in allen"
+   },
+   {
+    "de": "Haben Sie das Hemd auch in Größe M?",
+    "en": "Do you have the shirt in size M too?",
+    "tag": "Ja/Nein-Frage · Dativ: in",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "farbe",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Farbe",
+  "extra": "die Farben",
+  "en": "the colour",
+  "exDe": "Die Farbe gefällt mir.",
+  "exEn": "I like the colour.",
+  "ex": [
+   {
+    "de": "Die Farbe gefällt mir.",
+    "en": "I like the colour.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Jacke gibt es in drei Farben.",
+    "en": "The jacket comes in three colours.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Welche Farbe hat dein Auto?",
+    "en": "What colour is your car?",
+    "tag": "W-Frage: welche",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "tragen",
+  "lvl": "A1",
+  "art": "",
+  "de": "tragen",
+  "extra": "trägt, hat getragen",
+  "en": "to wear; to carry",
+  "exDe": "Sie trägt eine Brille.",
+  "exEn": "She wears glasses.",
+  "ex": [
+   {
+    "de": "Sie trägt eine Brille.",
+    "en": "She wears glasses.",
+    "tag": "Präsens: sie trägt"
+   },
+   {
+    "de": "Gestern habe ich meine neue Jacke getragen.",
+    "en": "Yesterday I wore my new jacket.",
+    "tag": "Perfekt: hat getragen"
+   },
+   {
+    "de": "Was trägst du heute Abend?",
+    "en": "What are you wearing tonight?",
+    "tag": "W-Frage: du trägst",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "anziehen",
+  "lvl": "A1",
+  "art": "",
+  "de": "anziehen",
+  "extra": "zieht an, hat angezogen",
+  "en": "to put on (clothes)",
+  "exDe": "Im Winter ziehe ich eine warme Jacke an.",
+  "exEn": "In winter I put on a warm jacket.",
+  "ex": [
+   {
+    "de": "Im Winter ziehe ich eine warme Jacke an.",
+    "en": "In winter I put on a warm jacket.",
+    "tag": "Präsens: an am Ende"
+   },
+   {
+    "de": "Das Kind hat sich allein angezogen.",
+    "en": "The child got dressed by itself.",
+    "tag": "Perfekt: hat angezogen"
+   },
+   {
+    "de": "Was soll ich heute anziehen?",
+    "en": "What should I wear today?",
+    "tag": "Modalverb: Verb am Ende",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "anprobieren",
+  "lvl": "A2",
+  "art": "",
+  "de": "anprobieren",
+  "extra": "probiert an, hat anprobiert",
+  "en": "to try on",
+  "exDe": "Ich probiere die Jacke an.",
+  "exEn": "I'm trying on the jacket.",
+  "ex": [
+   {
+    "de": "Ich probiere die Jacke an.",
+    "en": "I'm trying on the jacket.",
+    "tag": "Präsens: an am Ende"
+   },
+   {
+    "de": "Ich habe drei Kleider anprobiert.",
+    "en": "I tried on three dresses.",
+    "tag": "Perfekt: hat anprobiert (ohne ge-)"
+   },
+   {
+    "de": "Wo kann ich das anprobieren?",
+    "en": "Where can I try this on?",
+    "tag": "W-Frage · Modalverb",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kaufen",
+  "lvl": "A1",
+  "art": "",
+  "de": "kaufen",
+  "extra": "kauft, hat gekauft",
+  "en": "to buy",
+  "exDe": "Ich kaufe einen Pullover.",
+  "exEn": "I'm buying a jumper.",
+  "ex": [
+   {
+    "de": "Ich kaufe einen Pullover.",
+    "en": "I'm buying a jumper.",
+    "tag": "Präsens · Akkusativ: einen"
+   },
+   {
+    "de": "Wo hast du die Schuhe gekauft?",
+    "en": "Where did you buy the shoes?",
+    "tag": "Perfekt: hat gekauft"
+   },
+   {
+    "de": "Heute will ich nichts kaufen.",
+    "en": "Today I don't want to buy anything.",
+    "tag": "Modalverb: Verb am Ende",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "passen",
+  "lvl": "A1",
+  "art": "",
+  "de": "passen",
+  "extra": "passt, hat gepasst",
+  "en": "to fit; to suit",
+  "exDe": "Die Hose passt gut.",
+  "exEn": "The trousers fit well.",
+  "ex": [
+   {
+    "de": "Die Hose passt gut.",
+    "en": "The trousers fit well.",
+    "tag": "Präsens"
+   },
+   {
+    "de": "Letztes Jahr hat mir das Kleid noch gepasst.",
+    "en": "Last year the dress still fitted me.",
+    "tag": "Perfekt: hat gepasst"
+   },
+   {
+    "de": "Passt dir der Mantel?",
+    "en": "Does the coat fit you?",
+    "tag": "Ja/Nein-Frage · Dativ: dir",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "teuer",
+  "lvl": "A1",
+  "art": "",
+  "de": "teuer",
+  "extra": "teurer",
+  "en": "expensive",
+  "exDe": "Die Schuhe sind teuer.",
+  "exEn": "The shoes are expensive.",
+  "ex": [
+   {
+    "de": "Die Schuhe sind teuer.",
+    "en": "The shoes are expensive.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Der Mantel ist teurer als die Jacke.",
+    "en": "The coat is more expensive than the jacket.",
+    "tag": "Komparativ: teurer (ohne e)"
+   },
+   {
+    "de": "Das ist ein teures Kleid.",
+    "en": "That is an expensive dress.",
+    "tag": "vor dem Nomen: ein teures",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "billig",
+  "lvl": "A1",
+  "art": "",
+  "de": "billig",
+  "extra": "billiger",
+  "en": "cheap",
+  "exDe": "Die Socken sind billig.",
+  "exEn": "The socks are cheap.",
+  "ex": [
+   {
+    "de": "Die Socken sind billig.",
+    "en": "The socks are cheap.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Im Internet ist es oft billiger.",
+    "en": "It's often cheaper online.",
+    "tag": "Komparativ: billiger"
+   },
+   {
+    "de": "Ich suche billige Schuhe.",
+    "en": "I'm looking for cheap shoes.",
+    "tag": "vor dem Nomen: billige (Plural)",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "warm",
+  "lvl": "A1",
+  "art": "",
+  "de": "warm",
+  "extra": "wärmer",
+  "en": "warm",
+  "exDe": "Der Pullover ist warm.",
+  "exEn": "The jumper is warm.",
+  "ex": [
+   {
+    "de": "Der Pullover ist warm.",
+    "en": "The jumper is warm.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Heute ist es wärmer als gestern.",
+    "en": "Today it's warmer than yesterday.",
+    "tag": "Komparativ: wärmer als"
+   },
+   {
+    "de": "Ich brauche eine warme Jacke.",
+    "en": "I need a warm jacket.",
+    "tag": "vor dem Nomen: eine warme",
+    "voice": "eva"
+   }
+  ]
  }
 ]
