@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Makes pronunciation MP3s with Piper (German "Thorsten" voice) for every word in data/words.json
-# that does not have one yet. Real recordings already in audio/ are kept.
+# that does not have one yet. Nouns are always spoken with their article ("das Fahrrad").
 #   audio/<id>.mp3     the word (nouns with their article, e.g. "der Bahnhof")
 #   audio/<id>-ex.mp3  the German example sentence
 # Needs: python3 + pip install piper-tts, ffmpeg, node. Runs inside the GitHub Action.

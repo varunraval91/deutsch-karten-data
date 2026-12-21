@@ -1,8 +1,0 @@
-Pronunciation recordings from Wikimedia Commons (native German speakers),
-MP3 transcodes of the original OGG files. Licensed under Creative Commons
-(see each file page for the exact licence and author):
-  https://commons.wikimedia.org/wiki/File:De-Bahnhof.ogg
-  https://commons.wikimedia.org/wiki/File:De-Wohnung.ogg
-  https://commons.wikimedia.org/wiki/File:De-Schlüssel.ogg
-  https://commons.wikimedia.org/wiki/File:De-Fahrrad.ogg
-  https://commons.wikimedia.org/wiki/File:De-Krankenhaus.ogg
