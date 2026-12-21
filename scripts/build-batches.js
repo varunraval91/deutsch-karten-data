@@ -27,6 +27,8 @@ const withAudio = w => {
   const o = Object.assign({}, w);
   if (fs.existsSync(path.join(ROOT, 'audio', w.id + '.mp3'))) o.audio = true;
   if (fs.existsSync(path.join(ROOT, 'audio', w.id + '-ex.mp3'))) o.audioEx = true;
+  // ex[i].audio: sentence i has an MP3 (<id>-ex.mp3, -ex2.mp3, -ex3.mp3)
+  if (w.ex) o.ex = w.ex.map((e, i) => Object.assign({}, e, fs.existsSync(path.join(ROOT, 'audio', w.id + '-ex' + (i ? i + 1 : '') + '.mp3')) ? { audio: true } : {}));
   return o;
 };
 

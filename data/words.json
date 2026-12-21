@@ -7,7 +7,25 @@
   "extra": "die Bahnhöfe",
   "en": "the train station",
   "exDe": "Der Bahnhof ist nicht weit.",
-  "exEn": "The station is not far."
+  "exEn": "The station is not far.",
+  "ex": [
+   {
+    "de": "Der Bahnhof ist nicht weit.",
+    "en": "The station is not far.",
+    "tag": "Singular"
+   },
+   {
+    "de": "In Berlin gibt es viele Bahnhöfe.",
+    "en": "There are many train stations in Berlin.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wir treffen uns am Bahnhof.",
+    "en": "We meet at the station.",
+    "tag": "Dativ: an + dem = am",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "wohnung",
@@ -17,7 +35,25 @@
   "extra": "die Wohnungen",
   "en": "the apartment",
   "exDe": "Meine Wohnung hat drei Zimmer.",
-  "exEn": "My apartment has three rooms."
+  "exEn": "My apartment has three rooms.",
+  "ex": [
+   {
+    "de": "Meine Wohnung hat drei Zimmer.",
+    "en": "My apartment has three rooms.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Wohnungen in München sind sehr teuer.",
+    "en": "The apartments in Munich are very expensive.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wir suchen eine neue Wohnung.",
+    "en": "We are looking for a new apartment.",
+    "tag": "Akkusativ: eine neue",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "fruehstueck",
@@ -27,7 +63,25 @@
   "extra": "",
   "en": "the breakfast",
   "exDe": "Das Frühstück ist um acht Uhr.",
-  "exEn": "Breakfast is at eight o'clock."
+  "exEn": "Breakfast is at eight o'clock.",
+  "ex": [
+   {
+    "de": "Das Frühstück ist um acht Uhr.",
+    "en": "Breakfast is at eight o'clock.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Zum Frühstück esse ich Brot mit Käse.",
+    "en": "For breakfast I eat bread with cheese.",
+    "tag": "Dativ: zu + dem = zum"
+   },
+   {
+    "de": "Am Sonntag frühstücken wir lange.",
+    "en": "On Sundays we have a long breakfast.",
+    "tag": "Verb: frühstücken",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "schluessel",
@@ -37,7 +91,25 @@
   "extra": "die Schlüssel",
   "en": "the key",
   "exDe": "Ich finde meinen Schlüssel nicht.",
-  "exEn": "I can't find my key."
+  "exEn": "I can't find my key.",
+  "ex": [
+   {
+    "de": "Ich finde meinen Schlüssel nicht.",
+    "en": "I can't find my key.",
+    "tag": "Singular · Akkusativ: meinen"
+   },
+   {
+    "de": "Die Schlüssel liegen auf dem Tisch.",
+    "en": "The keys are on the table.",
+    "tag": "Plural: die Schlüssel (gleich)"
+   },
+   {
+    "de": "Mit diesem Schlüssel öffnest du die Tür.",
+    "en": "With this key you open the door.",
+    "tag": "Dativ: mit diesem",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "rechnung",
@@ -47,7 +119,25 @@
   "extra": "die Rechnungen",
   "en": "the bill",
   "exDe": "Die Rechnung, bitte!",
-  "exEn": "The bill, please!"
+  "exEn": "The bill, please!",
+  "ex": [
+   {
+    "de": "Die Rechnung, bitte!",
+    "en": "The bill, please!",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich muss noch zwei Rechnungen bezahlen.",
+    "en": "I still have to pay two bills.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Können Sie mir die Rechnung schicken?",
+    "en": "Can you send me the bill?",
+    "tag": "Dativ: mir · Akkusativ: die Rechnung",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "fahrrad",
@@ -57,7 +147,25 @@
   "extra": "die Fahrräder",
   "en": "the bicycle",
   "exDe": "Ich fahre mit dem Fahrrad zur Arbeit.",
-  "exEn": "I ride my bike to work."
+  "exEn": "I ride my bike to work.",
+  "ex": [
+   {
+    "de": "Ich fahre mit dem Fahrrad zur Arbeit.",
+    "en": "I ride my bike to work.",
+    "tag": "Singular · Dativ: mit dem"
+   },
+   {
+    "de": "Unsere Fahrräder stehen im Keller.",
+    "en": "Our bikes are in the basement.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich kaufe mir ein neues Fahrrad.",
+    "en": "I am buying myself a new bike.",
+    "tag": "Akkusativ: ein neues",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "einkaufen",
@@ -67,7 +175,25 @@
   "extra": "kauft ein, hat eingekauft",
   "en": "to go shopping",
   "exDe": "Am Samstag kaufe ich ein.",
-  "exEn": "I go shopping on Saturday."
+  "exEn": "I go shopping on Saturday.",
+  "ex": [
+   {
+    "de": "Am Samstag kaufe ich ein.",
+    "en": "I go shopping on Saturday.",
+    "tag": "Präsens: ein am Ende"
+   },
+   {
+    "de": "Gestern habe ich im Supermarkt eingekauft.",
+    "en": "Yesterday I shopped at the supermarket.",
+    "tag": "Perfekt: hat eingekauft"
+   },
+   {
+    "de": "Ich muss heute noch einkaufen.",
+    "en": "I still have to go shopping today.",
+    "tag": "Modalverb: Verb am Ende",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "anrufen",
@@ -78,7 +204,25 @@
   "en": "to call (on the phone)",
   "exDe": "Ruf mich morgen an!",
   "exEn": "Call me tomorrow!",
-  "irr": true
+  "irr": true,
+  "ex": [
+   {
+    "de": "Ruf mich morgen an!",
+    "en": "Call me tomorrow!",
+    "tag": "Imperativ"
+   },
+   {
+    "de": "Hast du deine Mutter schon angerufen?",
+    "en": "Have you called your mother yet?",
+    "tag": "Perfekt: hat angerufen"
+   },
+   {
+    "de": "Ich rufe dich heute Abend an.",
+    "en": "I will call you this evening.",
+    "tag": "Präsens: an am Ende",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "muede",
@@ -88,7 +232,25 @@
   "extra": "",
   "en": "tired",
   "exDe": "Ich bin heute sehr müde.",
-  "exEn": "I am very tired today."
+  "exEn": "I am very tired today.",
+  "ex": [
+   {
+    "de": "Ich bin heute sehr müde.",
+    "en": "I am very tired today.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Gestern war ich müder als heute.",
+    "en": "Yesterday I was more tired than today.",
+    "tag": "Komparativ: müder"
+   },
+   {
+    "de": "Die müden Kinder schlafen schon.",
+    "en": "The tired children are already asleep.",
+    "tag": "vor dem Nomen: die müden",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "haltestelle",
@@ -98,7 +260,25 @@
   "extra": "die Haltestellen",
   "en": "the (bus/tram) stop",
   "exDe": "Die Haltestelle ist gleich da vorne.",
-  "exEn": "The stop is just up ahead."
+  "exEn": "The stop is just up ahead.",
+  "ex": [
+   {
+    "de": "Die Haltestelle ist gleich da vorne.",
+    "en": "The stop is just up ahead.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Bis zum Bahnhof sind es drei Haltestellen.",
+    "en": "It is three stops to the station.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich warte an der Haltestelle.",
+    "en": "I am waiting at the stop.",
+    "tag": "Dativ: an der",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "termin",
@@ -108,7 +288,25 @@
   "extra": "die Termine",
   "en": "the appointment",
   "exDe": "Ich habe morgen einen Termin beim Arzt.",
-  "exEn": "I have a doctor's appointment tomorrow."
+  "exEn": "I have a doctor's appointment tomorrow.",
+  "ex": [
+   {
+    "de": "Ich habe morgen einen Termin beim Arzt.",
+    "en": "I have a doctor's appointment tomorrow.",
+    "tag": "Singular · Akkusativ: einen"
+   },
+   {
+    "de": "Diese Woche habe ich viele Termine.",
+    "en": "This week I have many appointments.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich komme pünktlich zum Termin.",
+    "en": "I will come to the appointment on time.",
+    "tag": "Dativ: zu + dem = zum",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "krankenhaus",
@@ -118,7 +316,25 @@
   "extra": "die Krankenhäuser",
   "en": "the hospital",
   "exDe": "Sie arbeitet im Krankenhaus.",
-  "exEn": "She works at the hospital."
+  "exEn": "She works at the hospital.",
+  "ex": [
+   {
+    "de": "Sie arbeitet im Krankenhaus.",
+    "en": "She works at the hospital.",
+    "tag": "Singular · wo? im (Dativ)"
+   },
+   {
+    "de": "Die Krankenhäuser in der Stadt sind voll.",
+    "en": "The hospitals in the city are full.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Der Krankenwagen fährt ins Krankenhaus.",
+    "en": "The ambulance drives to the hospital.",
+    "tag": "wohin? ins (Akkusativ)",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "bezahlen",
@@ -128,7 +344,25 @@
   "extra": "bezahlt, hat bezahlt",
   "en": "to pay",
   "exDe": "Kann ich mit Karte bezahlen?",
-  "exEn": "Can I pay by card?"
+  "exEn": "Can I pay by card?",
+  "ex": [
+   {
+    "de": "Kann ich mit Karte bezahlen?",
+    "en": "Can I pay by card?",
+    "tag": "Modalverb: Verb am Ende"
+   },
+   {
+    "de": "Ich habe die Rechnung schon bezahlt.",
+    "en": "I have already paid the bill.",
+    "tag": "Perfekt: hat bezahlt"
+   },
+   {
+    "de": "Er bezahlt immer bar.",
+    "en": "He always pays cash.",
+    "tag": "Präsens: er bezahlt",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "strassenbahn",
@@ -138,7 +372,25 @@
   "extra": "die Straßenbahnen",
   "en": "the tram",
   "exDe": "Die Straßenbahn kommt in fünf Minuten.",
-  "exEn": "The tram comes in five minutes."
+  "exEn": "The tram comes in five minutes.",
+  "ex": [
+   {
+    "de": "Die Straßenbahn kommt in fünf Minuten.",
+    "en": "The tram comes in five minutes.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Nachts fahren nur wenige Straßenbahnen.",
+    "en": "At night only a few trams run.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich fahre mit der Straßenbahn in die Stadt.",
+    "en": "I take the tram into town.",
+    "tag": "Dativ: mit der",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "guenstig",
@@ -148,7 +400,25 @@
   "extra": "",
   "en": "cheap, good value",
   "exDe": "Das Hotel ist sehr günstig.",
-  "exEn": "The hotel is very cheap."
+  "exEn": "The hotel is very cheap.",
+  "ex": [
+   {
+    "de": "Das Hotel ist sehr günstig.",
+    "en": "The hotel is very cheap.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Der Zug ist günstiger als das Flugzeug.",
+    "en": "The train is cheaper than the plane.",
+    "tag": "Komparativ: günstiger"
+   },
+   {
+    "de": "Wir suchen eine günstige Wohnung.",
+    "en": "We are looking for a cheap apartment.",
+    "tag": "vor dem Nomen: eine günstige",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "versicherung",
@@ -158,7 +428,25 @@
   "extra": "die Versicherungen",
   "en": "the insurance",
   "exDe": "Brauchst du eine Versicherung für das Auto?",
-  "exEn": "Do you need insurance for the car?"
+  "exEn": "Do you need insurance for the car?",
+  "ex": [
+   {
+    "de": "Brauchst du eine Versicherung für das Auto?",
+    "en": "Do you need insurance for the car?",
+    "tag": "Singular · Frage"
+   },
+   {
+    "de": "Versicherungen sind in Deutschland sehr wichtig.",
+    "en": "Insurance policies are very important in Germany.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich rufe bei der Versicherung an.",
+    "en": "I am calling the insurance company.",
+    "tag": "Dativ: bei der",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "vertrag",
@@ -168,7 +456,25 @@
   "extra": "die Verträge",
   "en": "the contract",
   "exDe": "Ich muss den Vertrag noch unterschreiben.",
-  "exEn": "I still have to sign the contract."
+  "exEn": "I still have to sign the contract.",
+  "ex": [
+   {
+    "de": "Ich muss den Vertrag noch unterschreiben.",
+    "en": "I still have to sign the contract.",
+    "tag": "Singular · Akkusativ: den"
+   },
+   {
+    "de": "Alle Verträge liegen im Büro.",
+    "en": "All contracts are in the office.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Im Vertrag steht die Arbeitszeit.",
+    "en": "The working hours are in the contract.",
+    "tag": "Dativ: in + dem = im",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "gehalt",
@@ -178,7 +484,25 @@
   "extra": "die Gehälter",
   "en": "the salary",
   "exDe": "Das Gehalt kommt am Monatsende.",
-  "exEn": "The salary comes at the end of the month."
+  "exEn": "The salary comes at the end of the month.",
+  "ex": [
+   {
+    "de": "Das Gehalt kommt am Monatsende.",
+    "en": "The salary comes at the end of the month.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Gehälter steigen nächstes Jahr.",
+    "en": "Salaries will rise next year.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Mit meinem Gehalt bin ich zufrieden.",
+    "en": "I am happy with my salary.",
+    "tag": "Dativ: mit meinem",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "sich-bewerben",
@@ -189,7 +513,25 @@
   "en": "to apply (for a job)",
   "exDe": "Ich bewerbe mich bei einer Firma in Berlin.",
   "exEn": "I am applying to a company in Berlin.",
-  "irr": true
+  "irr": true,
+  "ex": [
+   {
+    "de": "Ich bewerbe mich bei einer Firma in Berlin.",
+    "en": "I am applying to a company in Berlin.",
+    "tag": "Präsens: ich bewerbe mich"
+   },
+   {
+    "de": "Ich habe mich gestern beworben.",
+    "en": "I applied yesterday.",
+    "tag": "Perfekt: hat sich beworben"
+   },
+   {
+    "de": "Er bewirbt sich um eine neue Stelle.",
+    "en": "He is applying for a new job.",
+    "tag": "sich bewerben um + Akkusativ",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "herunterladen",
@@ -200,7 +542,25 @@
   "en": "to download",
   "exDe": "Du kannst die App kostenlos herunterladen.",
   "exEn": "You can download the app for free.",
-  "irr": true
+  "irr": true,
+  "ex": [
+   {
+    "de": "Du kannst die App kostenlos herunterladen.",
+    "en": "You can download the app for free.",
+    "tag": "Modalverb: Verb am Ende"
+   },
+   {
+    "de": "Ich habe die Datei heruntergeladen.",
+    "en": "I downloaded the file.",
+    "tag": "Perfekt: hat heruntergeladen"
+   },
+   {
+    "de": "Er lädt gerade ein Spiel herunter.",
+    "en": "He is downloading a game right now.",
+    "tag": "Präsens: er lädt … herunter",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "erfahrung",
@@ -210,7 +570,25 @@
   "extra": "die Erfahrungen",
   "en": "the experience",
   "exDe": "Er hat viel Erfahrung im Verkauf.",
-  "exEn": "He has a lot of experience in sales."
+  "exEn": "He has a lot of experience in sales.",
+  "ex": [
+   {
+    "de": "Er hat viel Erfahrung im Verkauf.",
+    "en": "He has a lot of experience in sales.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Ausland habe ich viele gute Erfahrungen gemacht.",
+    "en": "I had many good experiences abroad.",
+    "tag": "Plural · Erfahrungen machen"
+   },
+   {
+    "de": "Mit Kindern habe ich keine Erfahrung.",
+    "en": "I have no experience with children.",
+    "tag": "keine + Nomen",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "umzug",
@@ -220,7 +598,25 @@
   "extra": "die Umzüge",
   "en": "the move (house)",
   "exDe": "Nach dem Umzug war ich total müde.",
-  "exEn": "After the move I was totally tired."
+  "exEn": "After the move I was totally tired.",
+  "ex": [
+   {
+    "de": "Nach dem Umzug war ich total müde.",
+    "en": "After the move I was totally tired.",
+    "tag": "Singular · Dativ: nach dem"
+   },
+   {
+    "de": "Zwei Umzüge in einem Jahr sind anstrengend.",
+    "en": "Two moves in one year are exhausting.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wir planen den Umzug für Mai.",
+    "en": "We are planning the move for May.",
+    "tag": "Akkusativ: den",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "angebot",
@@ -230,7 +626,25 @@
   "extra": "die Angebote",
   "en": "the offer",
   "exDe": "Im Supermarkt gibt es heute ein gutes Angebot.",
-  "exEn": "There's a good offer at the supermarket today."
+  "exEn": "There's a good offer at the supermarket today.",
+  "ex": [
+   {
+    "de": "Im Supermarkt gibt es heute ein gutes Angebot.",
+    "en": "There's a good offer at the supermarket today.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Diese Woche gibt es viele Angebote.",
+    "en": "There are many special offers this week.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich nehme das Angebot an.",
+    "en": "I accept the offer.",
+    "tag": "annehmen: an am Ende",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "sich-erinnern",
@@ -240,7 +654,25 @@
   "extra": "erinnert sich, hat sich erinnert",
   "en": "to remember",
   "exDe": "Ich erinnere mich gern an den Urlaub.",
-  "exEn": "I like remembering the holiday."
+  "exEn": "I like remembering the holiday.",
+  "ex": [
+   {
+    "de": "Ich erinnere mich gern an den Urlaub.",
+    "en": "I like remembering the holiday.",
+    "tag": "Präsens: ich erinnere mich"
+   },
+   {
+    "de": "Ich habe mich an seinen Namen erinnert.",
+    "en": "I remembered his name.",
+    "tag": "Perfekt · an + Akkusativ"
+   },
+   {
+    "de": "Erinnerst du dich an mich?",
+    "en": "Do you remember me?",
+    "tag": "Frage: du … dich",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "puenktlich",
@@ -250,7 +682,25 @@
   "extra": "",
   "en": "on time, punctual",
   "exDe": "Der Zug ist heute pünktlich.",
-  "exEn": "The train is on time today."
+  "exEn": "The train is on time today.",
+  "ex": [
+   {
+    "de": "Der Zug ist heute pünktlich.",
+    "en": "The train is on time today.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Sie ist pünktlicher als ihr Bruder.",
+    "en": "She is more punctual than her brother.",
+    "tag": "Komparativ: pünktlicher"
+   },
+   {
+    "de": "Er ist ein pünktlicher Mensch.",
+    "en": "He is a punctual person.",
+    "tag": "vor dem Nomen: ein pünktlicher",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "ausbildung",
@@ -260,7 +710,25 @@
   "extra": "die Ausbildungen",
   "en": "the vocational training",
   "exDe": "Sie macht eine Ausbildung als Köchin.",
-  "exEn": "She is training to be a cook."
+  "exEn": "She is training to be a cook.",
+  "ex": [
+   {
+    "de": "Sie macht eine Ausbildung als Köchin.",
+    "en": "She is training to be a cook.",
+    "tag": "Singular · Akkusativ: eine"
+   },
+   {
+    "de": "Im Handwerk gibt es viele Ausbildungen.",
+    "en": "There are many apprenticeships in the trades.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Nach der Ausbildung möchte ich studieren.",
+    "en": "After the training I want to go to university.",
+    "tag": "Dativ: nach der",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "feierabend",
@@ -270,7 +738,25 @@
   "extra": "",
   "en": "the end of the workday",
   "exDe": "Um fünf Uhr habe ich Feierabend.",
-  "exEn": "I finish work at five."
+  "exEn": "I finish work at five.",
+  "ex": [
+   {
+    "de": "Um fünf Uhr habe ich Feierabend.",
+    "en": "I finish work at five.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Nach Feierabend gehe ich ins Fitnessstudio.",
+    "en": "After work I go to the gym.",
+    "tag": "nach Feierabend (ohne Artikel)"
+   },
+   {
+    "de": "Schönen Feierabend!",
+    "en": "Have a nice evening after work!",
+    "tag": "Gruß: schönen (Akkusativ)",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "gewitter",
@@ -280,7 +766,25 @@
   "extra": "die Gewitter",
   "en": "the thunderstorm",
   "exDe": "Heute Abend gibt es ein Gewitter.",
-  "exEn": "There will be a thunderstorm tonight."
+  "exEn": "There will be a thunderstorm tonight.",
+  "ex": [
+   {
+    "de": "Heute Abend gibt es ein Gewitter.",
+    "en": "There will be a thunderstorm tonight.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Sommer gibt es oft Gewitter.",
+    "en": "In summer there are often thunderstorms.",
+    "tag": "Plural: die Gewitter (gleich)"
+   },
+   {
+    "de": "Während des Gewitters bleiben wir zu Hause.",
+    "en": "During the thunderstorm we stay at home.",
+    "tag": "Genitiv: während des Gewitters",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "vorschlagen",
@@ -291,7 +795,25 @@
   "en": "to suggest",
   "exDe": "Ich schlage vor, wir gehen ins Kino.",
   "exEn": "I suggest we go to the cinema.",
-  "irr": true
+  "irr": true,
+  "ex": [
+   {
+    "de": "Ich schlage vor, wir gehen ins Kino.",
+    "en": "I suggest we go to the cinema.",
+    "tag": "Präsens: vor am Ende"
+   },
+   {
+    "de": "Er hat einen Ausflug vorgeschlagen.",
+    "en": "He suggested a trip.",
+    "tag": "Perfekt: hat vorgeschlagen"
+   },
+   {
+    "de": "Was schlägst du vor?",
+    "en": "What do you suggest?",
+    "tag": "Frage: du schlägst … vor",
+    "voice": "eva"
+   }
+  ]
  },
  {
   "id": "ehrlich",
@@ -301,6 +823,24 @@
   "extra": "",
   "en": "honest",
   "exDe": "Sei bitte ehrlich zu mir.",
-  "exEn": "Please be honest with me."
+  "exEn": "Please be honest with me.",
+  "ex": [
+   {
+    "de": "Sei bitte ehrlich zu mir.",
+    "en": "Please be honest with me.",
+    "tag": "Imperativ: sei"
+   },
+   {
+    "de": "Ehrlich gesagt habe ich keine Lust.",
+    "en": "To be honest, I do not feel like it.",
+    "tag": "ehrlich gesagt = to be honest"
+   },
+   {
+    "de": "Sie ist eine ehrliche Frau.",
+    "en": "She is an honest woman.",
+    "tag": "vor dem Nomen: eine ehrliche",
+    "voice": "eva"
+   }
+  ]
  }
 ]
