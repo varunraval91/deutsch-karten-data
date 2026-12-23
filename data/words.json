@@ -4774,5 +4774,567 @@
     "voice": "eva"
    }
   ]
+ },
+ {
+  "id": "stadt",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Stadt",
+  "extra": "die Städte",
+  "en": "the city, the town",
+  "exDe": "Die Stadt ist schön.",
+  "exEn": "The city is beautiful.",
+  "ex": [
+   {
+    "de": "Die Stadt ist schön.",
+    "en": "The city is beautiful.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Berlin und Hamburg sind große Städte.",
+    "en": "Berlin and Hamburg are big cities.",
+    "tag": "Plural: Städte"
+   },
+   {
+    "de": "Ich fahre in die Stadt.",
+    "en": "I'm going into town.",
+    "tag": "wohin? Akkusativ: in die",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "strasse",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Straße",
+  "extra": "die Straßen",
+  "en": "the street",
+  "exDe": "Die Straße ist sehr laut.",
+  "exEn": "The street is very loud.",
+  "ex": [
+   {
+    "de": "Die Straße ist sehr laut.",
+    "en": "The street is very loud.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Hier sind die Straßen eng.",
+    "en": "The streets are narrow here.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich wohne in der Goethestraße.",
+    "en": "I live on Goethe Street.",
+    "tag": "wo? Dativ: in der",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "platz",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Platz",
+  "extra": "die Plätze",
+  "en": "the square; the seat",
+  "exDe": "Der Platz ist voll.",
+  "exEn": "The square is full.",
+  "ex": [
+   {
+    "de": "Der Platz ist voll.",
+    "en": "The square is full.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Stadt hat viele schöne Plätze.",
+    "en": "The city has many beautiful squares.",
+    "tag": "Plural: Plätze"
+   },
+   {
+    "de": "Ist der Platz hier frei?",
+    "en": "Is this seat free?",
+    "tag": "Ja/Nein-Frage",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kirche",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Kirche",
+  "extra": "die Kirchen",
+  "en": "the church",
+  "exDe": "Die Kirche ist sehr alt.",
+  "exEn": "The church is very old.",
+  "ex": [
+   {
+    "de": "Die Kirche ist sehr alt.",
+    "en": "The church is very old.",
+    "tag": "Singular"
+   },
+   {
+    "de": "In Köln gibt es viele Kirchen.",
+    "en": "There are many churches in Cologne.",
+    "tag": "Plural · es gibt + Akkusativ"
+   },
+   {
+    "de": "Das Café ist neben der Kirche.",
+    "en": "The café is next to the church.",
+    "tag": "wo? Dativ: neben der",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Bank",
+  "extra": "die Banken",
+  "en": "the bank",
+  "exDe": "Die Bank ist heute geschlossen.",
+  "exEn": "The bank is closed today.",
+  "ex": [
+   {
+    "de": "Die Bank ist heute geschlossen.",
+    "en": "The bank is closed today.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Banken öffnen um neun Uhr.",
+    "en": "The banks open at nine o'clock.",
+    "tag": "Plural: Banken"
+   },
+   {
+    "de": "Ich gehe zur Bank.",
+    "en": "I'm going to the bank.",
+    "tag": "Dativ: zu + der = zur",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "post",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Post",
+  "extra": "",
+  "en": "the post office; the mail",
+  "exDe": "Die Post ist gleich um die Ecke.",
+  "exEn": "The post office is just around the corner.",
+  "ex": [
+   {
+    "de": "Die Post ist gleich um die Ecke.",
+    "en": "The post office is just around the corner.",
+    "tag": "Ort"
+   },
+   {
+    "de": "Ist heute Post für mich da?",
+    "en": "Is there any mail for me today?",
+    "tag": "die Post = Briefe · Frage"
+   },
+   {
+    "de": "Ich bringe das Paket zur Post.",
+    "en": "I'm taking the parcel to the post office.",
+    "tag": "Dativ: zu + der = zur",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "rathaus",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Rathaus",
+  "extra": "die Rathäuser",
+  "en": "the town hall",
+  "exDe": "Das Rathaus ist am Marktplatz.",
+  "exEn": "The town hall is on the market square.",
+  "ex": [
+   {
+    "de": "Das Rathaus ist am Marktplatz.",
+    "en": "The town hall is on the market square.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Viele Rathäuser sind sehr alt.",
+    "en": "Many town halls are very old.",
+    "tag": "Plural: Rathäuser"
+   },
+   {
+    "de": "Ich habe einen Termin im Rathaus.",
+    "en": "I have an appointment at the town hall.",
+    "tag": "wo? Dativ: in + dem = im",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schule",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Schule",
+  "extra": "die Schulen",
+  "en": "the school",
+  "exDe": "Die Schule beginnt um acht Uhr.",
+  "exEn": "School starts at eight o'clock.",
+  "ex": [
+   {
+    "de": "Die Schule beginnt um acht Uhr.",
+    "en": "School starts at eight o'clock.",
+    "tag": "Singular"
+   },
+   {
+    "de": "In der Stadt gibt es drei Schulen.",
+    "en": "There are three schools in the town.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Die Kinder gehen in die Schule.",
+    "en": "The children go to school.",
+    "tag": "wohin? Akkusativ: in die",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kino",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Kino",
+  "extra": "die Kinos",
+  "en": "the cinema",
+  "exDe": "Das Kino ist neu.",
+  "exEn": "The cinema is new.",
+  "ex": [
+   {
+    "de": "Das Kino ist neu.",
+    "en": "The cinema is new.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Am Wochenende sind die Kinos voll.",
+    "en": "At the weekend the cinemas are full.",
+    "tag": "Plural: Kinos"
+   },
+   {
+    "de": "Gehen wir heute ins Kino?",
+    "en": "Shall we go to the cinema today?",
+    "tag": "wohin? Akkusativ: in + das = ins",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "restaurant",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Restaurant",
+  "extra": "die Restaurants",
+  "en": "the restaurant",
+  "exDe": "Das Restaurant ist sehr gut.",
+  "exEn": "The restaurant is very good.",
+  "ex": [
+   {
+    "de": "Das Restaurant ist sehr gut.",
+    "en": "The restaurant is very good.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Hier gibt es viele Restaurants.",
+    "en": "There are many restaurants here.",
+    "tag": "Plural: Restaurants"
+   },
+   {
+    "de": "Wir essen heute im Restaurant.",
+    "en": "We're eating at the restaurant today.",
+    "tag": "wo? Dativ: in + dem = im",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "park",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Park",
+  "extra": "die Parks",
+  "en": "the park",
+  "exDe": "Der Park ist groß und grün.",
+  "exEn": "The park is big and green.",
+  "ex": [
+   {
+    "de": "Der Park ist groß und grün.",
+    "en": "The park is big and green.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Stadt hat zwei Parks.",
+    "en": "The town has two parks.",
+    "tag": "Plural: Parks"
+   },
+   {
+    "de": "Am Sonntag gehen wir in den Park.",
+    "en": "On Sunday we go to the park.",
+    "tag": "wohin? Akkusativ: in den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "bruecke",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Brücke",
+  "extra": "die Brücken",
+  "en": "the bridge",
+  "exDe": "Die Brücke ist sehr lang.",
+  "exEn": "The bridge is very long.",
+  "ex": [
+   {
+    "de": "Die Brücke ist sehr lang.",
+    "en": "The bridge is very long.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Hamburg hat viele Brücken.",
+    "en": "Hamburg has many bridges.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wir gehen über die Brücke.",
+    "en": "We walk across the bridge.",
+    "tag": "wohin? Akkusativ: über die",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "museum",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Museum",
+  "extra": "die Museen",
+  "en": "the museum",
+  "exDe": "Das Museum ist am Montag zu.",
+  "exEn": "The museum is closed on Monday.",
+  "ex": [
+   {
+    "de": "Das Museum ist am Montag zu.",
+    "en": "The museum is closed on Monday.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Berlin hat sehr viele Museen.",
+    "en": "Berlin has very many museums.",
+    "tag": "Plural: Museen"
+   },
+   {
+    "de": "Wann öffnet das Museum?",
+    "en": "When does the museum open?",
+    "tag": "W-Frage: wann?",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "ecke",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Ecke",
+  "extra": "die Ecken",
+  "en": "the corner",
+  "exDe": "Die Bäckerei ist an der Ecke.",
+  "exEn": "The bakery is on the corner.",
+  "ex": [
+   {
+    "de": "Die Bäckerei ist an der Ecke.",
+    "en": "The bakery is on the corner.",
+    "tag": "wo? Dativ: an der"
+   },
+   {
+    "de": "Das Zimmer hat vier Ecken.",
+    "en": "The room has four corners.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Die Post ist gleich um die Ecke.",
+    "en": "The post office is just around the corner.",
+    "tag": "um die Ecke · Akkusativ",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "ampel",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Ampel",
+  "extra": "die Ampeln",
+  "en": "the traffic light",
+  "exDe": "Die Ampel ist rot.",
+  "exEn": "The traffic light is red.",
+  "ex": [
+   {
+    "de": "Die Ampel ist rot.",
+    "en": "The traffic light is red.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Hier sind zwei Ampeln.",
+    "en": "There are two traffic lights here.",
+    "tag": "Plural: Ampeln"
+   },
+   {
+    "de": "Gehen Sie an der Ampel links.",
+    "en": "Turn left at the traffic light.",
+    "tag": "wo? Dativ: an der · Imperativ",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "finden",
+  "lvl": "A1",
+  "art": "",
+  "de": "finden",
+  "extra": "findet, hat gefunden",
+  "en": "to find",
+  "exDe": "Ich finde den Bahnhof nicht.",
+  "exEn": "I can't find the station.",
+  "ex": [
+   {
+    "de": "Ich finde den Bahnhof nicht.",
+    "en": "I can't find the station.",
+    "tag": "Präsens · Akkusativ: den"
+   },
+   {
+    "de": "Er hat seinen Schlüssel gefunden.",
+    "en": "He found his key.",
+    "tag": "Perfekt: hat gefunden"
+   },
+   {
+    "de": "Wie finden Sie die Stadt?",
+    "en": "How do you like the city?",
+    "tag": "Meinung: Wie finden Sie …?",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "gehen",
+  "lvl": "A1",
+  "art": "",
+  "de": "gehen",
+  "extra": "geht, ist gegangen",
+  "en": "to go, to walk",
+  "exDe": "Wir gehen zu Fuß.",
+  "exEn": "We're going on foot.",
+  "ex": [
+   {
+    "de": "Wir gehen zu Fuß.",
+    "en": "We're going on foot.",
+    "tag": "Präsens"
+   },
+   {
+    "de": "Ich bin gestern ins Kino gegangen.",
+    "en": "I went to the cinema yesterday.",
+    "tag": "Perfekt: ist gegangen"
+   },
+   {
+    "de": "Wie geht es Ihnen?",
+    "en": "How are you?",
+    "tag": "Frage: Wie geht es …?",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "zeigen",
+  "lvl": "A1",
+  "art": "",
+  "de": "zeigen",
+  "extra": "zeigt, hat gezeigt",
+  "en": "to show",
+  "exDe": "Ich zeige Ihnen den Weg.",
+  "exEn": "I'll show you the way.",
+  "ex": [
+   {
+    "de": "Ich zeige Ihnen den Weg.",
+    "en": "I'll show you the way.",
+    "tag": "Präsens · Dativ + Akkusativ"
+   },
+   {
+    "de": "Sie hat mir die Stadt gezeigt.",
+    "en": "She showed me the city.",
+    "tag": "Perfekt: hat gezeigt"
+   },
+   {
+    "de": "Können Sie mir das auf der Karte zeigen?",
+    "en": "Can you show me that on the map?",
+    "tag": "Modalverb + Infinitiv am Ende",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "weit",
+  "lvl": "A1",
+  "art": "",
+  "de": "weit",
+  "extra": "weiter",
+  "en": "far",
+  "exDe": "Der Bahnhof ist nicht weit.",
+  "exEn": "The station isn't far.",
+  "ex": [
+   {
+    "de": "Der Bahnhof ist nicht weit.",
+    "en": "The station isn't far.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Das Museum ist weiter als der Park.",
+    "en": "The museum is further than the park.",
+    "tag": "Komparativ: weiter als"
+   },
+   {
+    "de": "Das ist ein weiter Weg.",
+    "en": "That's a long way.",
+    "tag": "vor dem Nomen: ein weiter",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "links",
+  "lvl": "A1",
+  "art": "",
+  "de": "links",
+  "extra": "",
+  "en": "left, on the left",
+  "exDe": "Die Bank ist links.",
+  "exEn": "The bank is on the left.",
+  "ex": [
+   {
+    "de": "Die Bank ist links.",
+    "en": "The bank is on the left.",
+    "tag": "wo? links"
+   },
+   {
+    "de": "Gehen Sie hier links.",
+    "en": "Go left here.",
+    "tag": "Imperativ"
+   },
+   {
+    "de": "Die Apotheke ist links neben der Post.",
+    "en": "The pharmacy is to the left of the post office.",
+    "tag": "links neben + Dativ",
+    "voice": "eva"
+   }
+  ]
  }
 ]

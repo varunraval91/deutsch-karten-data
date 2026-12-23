@@ -324,6 +324,42 @@
     "nehmen",
     "geld"
    ]
+  },
+  {
+   "theme": "Stadt & Orte",
+   "exam": false,
+   "ids": [
+    "stadt",
+    "strasse",
+    "platz",
+    "kirche",
+    "bank",
+    "post",
+    "rathaus",
+    "schule",
+    "kino",
+    "restaurant",
+    "park",
+    "bruecke",
+    "museum",
+    "ecke",
+    "ampel",
+    "finden",
+    "gehen",
+    "zeigen",
+    "weit",
+    "links",
+    "bahnhof",
+    "haltestelle",
+    "krankenhaus",
+    "apotheke",
+    "baeckerei",
+    "markt",
+    "wohnung",
+    "uhr",
+    "warten",
+    "puenktlich"
+   ]
   }
  ]
 }
