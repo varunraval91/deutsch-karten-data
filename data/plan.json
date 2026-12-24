@@ -360,6 +360,42 @@
     "warten",
     "puenktlich"
    ]
+  },
+  {
+   "theme": "Verkehr & Reisen",
+   "exam": false,
+   "ids": [
+    "bus",
+    "zug",
+    "auto",
+    "fahrkarte",
+    "gleis",
+    "flughafen",
+    "flugzeug",
+    "koffer",
+    "reise",
+    "u-bahn",
+    "urlaub",
+    "verspaetung",
+    "abfahrt",
+    "fahren",
+    "fliegen",
+    "abfahren",
+    "ankommen",
+    "umsteigen",
+    "rechts",
+    "geradeaus",
+    "bahnhof",
+    "haltestelle",
+    "strassenbahn",
+    "fahrrad",
+    "puenktlich",
+    "spaet",
+    "links",
+    "ampel",
+    "minute",
+    "warten"
+   ]
   }
  ]
 }

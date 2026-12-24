@@ -5336,5 +5336,570 @@
     "voice": "eva"
    }
   ]
+ },
+ {
+  "id": "bus",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Bus",
+  "extra": "die Busse",
+  "en": "the bus",
+  "exDe": "Der Bus kommt in fünf Minuten.",
+  "exEn": "The bus is coming in five minutes.",
+  "ex": [
+   {
+    "de": "Der Bus kommt in fünf Minuten.",
+    "en": "The bus is coming in five minutes.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Am Abend fahren nur wenige Busse.",
+    "en": "Only a few buses run in the evening.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich fahre mit dem Bus zur Arbeit.",
+    "en": "I take the bus to work.",
+    "tag": "Dativ: mit dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "zug",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Zug",
+  "extra": "die Züge",
+  "en": "the train",
+  "exDe": "Der Zug fährt um acht Uhr.",
+  "exEn": "The train leaves at eight o'clock.",
+  "ex": [
+   {
+    "de": "Der Zug fährt um acht Uhr.",
+    "en": "The train leaves at eight o'clock.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Heute fahren keine Züge nach Köln.",
+    "en": "There are no trains to Cologne today.",
+    "tag": "Plural: Zug → Züge"
+   },
+   {
+    "de": "Wir steigen in den Zug ein.",
+    "en": "We get on the train.",
+    "tag": "wohin? Akkusativ: in den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "auto",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Auto",
+  "extra": "die Autos",
+  "en": "the car",
+  "exDe": "Das Auto ist neu.",
+  "exEn": "The car is new.",
+  "ex": [
+   {
+    "de": "Das Auto ist neu.",
+    "en": "The car is new.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Vor dem Haus stehen zwei Autos.",
+    "en": "There are two cars in front of the house.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Sie fährt mit dem Auto in die Stadt.",
+    "en": "She drives into town by car.",
+    "tag": "Dativ: mit dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "fahrkarte",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Fahrkarte",
+  "extra": "die Fahrkarten",
+  "en": "the ticket (bus, train)",
+  "exDe": "Wo kann ich eine Fahrkarte kaufen?",
+  "exEn": "Where can I buy a ticket?",
+  "ex": [
+   {
+    "de": "Wo kann ich eine Fahrkarte kaufen?",
+    "en": "Where can I buy a ticket?",
+    "tag": "W-Frage"
+   },
+   {
+    "de": "Wir brauchen zwei Fahrkarten nach Berlin.",
+    "en": "We need two tickets to Berlin.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Haben Sie eine Fahrkarte für den Bus?",
+    "en": "Do you have a ticket for the bus?",
+    "tag": "Akkusativ: für den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "gleis",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Gleis",
+  "extra": "die Gleise",
+  "en": "the platform, the track",
+  "exDe": "Der Zug fährt von Gleis drei.",
+  "exEn": "The train leaves from platform three.",
+  "ex": [
+   {
+    "de": "Der Zug fährt von Gleis drei.",
+    "en": "The train leaves from platform three.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Der Bahnhof hat zehn Gleise.",
+    "en": "The station has ten platforms.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wir warten am Gleis.",
+    "en": "We are waiting on the platform.",
+    "tag": "wo? Dativ: an + dem = am",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "flughafen",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Flughafen",
+  "extra": "die Flughäfen",
+  "en": "the airport",
+  "exDe": "Der Flughafen ist weit weg.",
+  "exEn": "The airport is far away.",
+  "ex": [
+   {
+    "de": "Der Flughafen ist weit weg.",
+    "en": "The airport is far away.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Frankfurt und München haben große Flughäfen.",
+    "en": "Frankfurt and Munich have big airports.",
+    "tag": "Plural: Hafen → Häfen"
+   },
+   {
+    "de": "Ich fahre mit der S-Bahn zum Flughafen.",
+    "en": "I take the S-Bahn to the airport.",
+    "tag": "Dativ: zu + dem = zum",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "flugzeug",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Flugzeug",
+  "extra": "die Flugzeuge",
+  "en": "the plane",
+  "exDe": "Das Flugzeug landet um zehn Uhr.",
+  "exEn": "The plane lands at ten o'clock.",
+  "ex": [
+   {
+    "de": "Das Flugzeug landet um zehn Uhr.",
+    "en": "The plane lands at ten o'clock.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Am Himmel sind viele Flugzeuge.",
+    "en": "There are many planes in the sky.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wir fliegen mit dem Flugzeug nach Indien.",
+    "en": "We are flying to India by plane.",
+    "tag": "Dativ: mit dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "koffer",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Koffer",
+  "extra": "die Koffer",
+  "en": "the suitcase",
+  "exDe": "Mein Koffer ist sehr schwer.",
+  "exEn": "My suitcase is very heavy.",
+  "ex": [
+   {
+    "de": "Mein Koffer ist sehr schwer.",
+    "en": "My suitcase is very heavy.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Wir haben drei Koffer.",
+    "en": "We have three suitcases.",
+    "tag": "Plural: gleich wie Singular"
+   },
+   {
+    "de": "Ich packe die Jacke in den Koffer.",
+    "en": "I'm packing the jacket in the suitcase.",
+    "tag": "wohin? Akkusativ: in den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "reise",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Reise",
+  "extra": "die Reisen",
+  "en": "the trip, the journey",
+  "exDe": "Gute Reise!",
+  "exEn": "Have a good trip!",
+  "ex": [
+   {
+    "de": "Gute Reise!",
+    "en": "Have a good trip!",
+    "tag": "Wunsch"
+   },
+   {
+    "de": "Wir machen gern Reisen.",
+    "en": "We like to go on trips.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Was nimmst du auf die Reise mit?",
+    "en": "What are you taking on the trip?",
+    "tag": "Akkusativ: auf die",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "u-bahn",
+  "lvl": "A1",
+  "art": "die",
+  "de": "U-Bahn",
+  "extra": "die U-Bahnen",
+  "en": "the underground, the subway",
+  "exDe": "Die U-Bahn ist sehr voll.",
+  "exEn": "The underground is very full.",
+  "ex": [
+   {
+    "de": "Die U-Bahn ist sehr voll.",
+    "en": "The underground is very full.",
+    "tag": "Singular"
+   },
+   {
+    "de": "In Berlin fahren viele U-Bahnen.",
+    "en": "Many underground trains run in Berlin.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Nimm die U-Bahn bis zum Rathaus!",
+    "en": "Take the underground to the town hall!",
+    "tag": "Imperativ + bis zum",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "urlaub",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Urlaub",
+  "extra": "die Urlaube",
+  "en": "the holiday, the vacation",
+  "exDe": "Im Sommer habe ich Urlaub.",
+  "exEn": "I have a holiday in summer.",
+  "ex": [
+   {
+    "de": "Im Sommer habe ich Urlaub.",
+    "en": "I have a holiday in summer.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Wir machen zwei Urlaube im Jahr.",
+    "en": "We take two holidays a year.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wir fahren im August in Urlaub.",
+    "en": "We're going on holiday in August.",
+    "tag": "in Urlaub fahren",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "verspaetung",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Verspätung",
+  "extra": "die Verspätungen",
+  "en": "the delay",
+  "exDe": "Der Zug hat zehn Minuten Verspätung.",
+  "exEn": "The train is ten minutes late.",
+  "ex": [
+   {
+    "de": "Der Zug hat zehn Minuten Verspätung.",
+    "en": "The train is ten minutes late.",
+    "tag": "Verspätung haben"
+   },
+   {
+    "de": "Im Winter gibt es oft Verspätungen.",
+    "en": "There are often delays in winter.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Entschuldigung für die Verspätung!",
+    "en": "Sorry for the delay!",
+    "tag": "Akkusativ: für die",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "abfahrt",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Abfahrt",
+  "extra": "die Abfahrten",
+  "en": "the departure",
+  "exDe": "Die Abfahrt ist um neun Uhr.",
+  "exEn": "The departure is at nine o'clock.",
+  "ex": [
+   {
+    "de": "Die Abfahrt ist um neun Uhr.",
+    "en": "The departure is at nine o'clock.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Alle Abfahrten stehen auf der Tafel.",
+    "en": "All departures are on the board.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wir treffen uns vor der Abfahrt.",
+    "en": "We'll meet before the departure.",
+    "tag": "Dativ: vor der",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "fahren",
+  "lvl": "A1",
+  "art": "",
+  "de": "fahren",
+  "extra": "fährt, ist gefahren",
+  "en": "to drive, to go (by vehicle)",
+  "exDe": "Er fährt jeden Tag mit dem Rad.",
+  "exEn": "He rides his bike every day.",
+  "ex": [
+   {
+    "de": "Er fährt jeden Tag mit dem Rad.",
+    "en": "He rides his bike every day.",
+    "tag": "Präsens: er fährt"
+   },
+   {
+    "de": "Wir sind nach Hamburg gefahren.",
+    "en": "We went to Hamburg.",
+    "tag": "Perfekt: ist gefahren"
+   },
+   {
+    "de": "Fährt dieser Bus zum Bahnhof?",
+    "en": "Does this bus go to the station?",
+    "tag": "Ja/Nein-Frage",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "fliegen",
+  "lvl": "A1",
+  "art": "",
+  "de": "fliegen",
+  "extra": "fliegt, ist geflogen",
+  "en": "to fly",
+  "exDe": "Ich fliege morgen nach Delhi.",
+  "exEn": "I'm flying to Delhi tomorrow.",
+  "ex": [
+   {
+    "de": "Ich fliege morgen nach Delhi.",
+    "en": "I'm flying to Delhi tomorrow.",
+    "tag": "Präsens"
+   },
+   {
+    "de": "Sie ist letztes Jahr nach Spanien geflogen.",
+    "en": "She flew to Spain last year.",
+    "tag": "Perfekt: ist geflogen"
+   },
+   {
+    "de": "Wann fliegst du nach Hause?",
+    "en": "When are you flying home?",
+    "tag": "W-Frage",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "abfahren",
+  "lvl": "A1",
+  "art": "",
+  "de": "abfahren",
+  "extra": "fährt ab, ist abgefahren",
+  "en": "to depart, to leave",
+  "exDe": "Der Zug fährt um sieben Uhr ab.",
+  "exEn": "The train leaves at seven o'clock.",
+  "ex": [
+   {
+    "de": "Der Zug fährt um sieben Uhr ab.",
+    "en": "The train leaves at seven o'clock.",
+    "tag": "trennbar: ab am Ende"
+   },
+   {
+    "de": "Der Bus ist schon abgefahren.",
+    "en": "The bus has already left.",
+    "tag": "Perfekt: ist abgefahren"
+   },
+   {
+    "de": "Wann fährt der nächste Zug ab?",
+    "en": "When does the next train leave?",
+    "tag": "W-Frage, trennbar",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "ankommen",
+  "lvl": "A1",
+  "art": "",
+  "de": "ankommen",
+  "extra": "kommt an, ist angekommen",
+  "en": "to arrive",
+  "exDe": "Wir kommen um acht Uhr in Berlin an.",
+  "exEn": "We arrive in Berlin at eight o'clock.",
+  "ex": [
+   {
+    "de": "Wir kommen um acht Uhr in Berlin an.",
+    "en": "We arrive in Berlin at eight o'clock.",
+    "tag": "trennbar: an am Ende"
+   },
+   {
+    "de": "Bist du gut angekommen?",
+    "en": "Did you arrive safely?",
+    "tag": "Perfekt: ist angekommen"
+   },
+   {
+    "de": "Der Zug kommt auf Gleis vier an.",
+    "en": "The train arrives at platform four.",
+    "tag": "wo? Dativ: auf Gleis",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "umsteigen",
+  "lvl": "A1",
+  "art": "",
+  "de": "umsteigen",
+  "extra": "steigt um, ist umgestiegen",
+  "en": "to change (trains, buses)",
+  "exDe": "In Köln steigen wir um.",
+  "exEn": "We change trains in Cologne.",
+  "ex": [
+   {
+    "de": "In Köln steigen wir um.",
+    "en": "We change trains in Cologne.",
+    "tag": "trennbar: um am Ende"
+   },
+   {
+    "de": "Ich bin am Hauptbahnhof umgestiegen.",
+    "en": "I changed at the main station.",
+    "tag": "Perfekt: ist umgestiegen"
+   },
+   {
+    "de": "Muss ich in die U-Bahn umsteigen?",
+    "en": "Do I have to change to the underground?",
+    "tag": "Modalverb + Infinitiv am Ende",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "rechts",
+  "lvl": "A1",
+  "art": "",
+  "de": "rechts",
+  "extra": "",
+  "en": "right, on the right",
+  "exDe": "Die Post ist rechts.",
+  "exEn": "The post office is on the right.",
+  "ex": [
+   {
+    "de": "Die Post ist rechts.",
+    "en": "The post office is on the right.",
+    "tag": "wo? rechts"
+   },
+   {
+    "de": "Biegen Sie an der Ampel rechts ab.",
+    "en": "Turn right at the traffic lights.",
+    "tag": "Imperativ"
+   },
+   {
+    "de": "Das Kino ist rechts neben der Bank.",
+    "en": "The cinema is to the right of the bank.",
+    "tag": "rechts neben + Dativ",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "geradeaus",
+  "lvl": "A1",
+  "art": "",
+  "de": "geradeaus",
+  "extra": "",
+  "en": "straight ahead",
+  "exDe": "Gehen Sie immer geradeaus.",
+  "exEn": "Keep going straight ahead.",
+  "ex": [
+   {
+    "de": "Gehen Sie immer geradeaus.",
+    "en": "Keep going straight ahead.",
+    "tag": "Imperativ"
+   },
+   {
+    "de": "Fahren Sie geradeaus bis zur Ampel.",
+    "en": "Drive straight ahead to the traffic lights.",
+    "tag": "bis zur + Dativ"
+   },
+   {
+    "de": "Ist der Bahnhof hier geradeaus?",
+    "en": "Is the station straight ahead here?",
+    "tag": "Ja/Nein-Frage",
+    "voice": "eva"
+   }
+  ]
  }
 ]
