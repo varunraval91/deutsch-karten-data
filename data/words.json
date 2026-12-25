@@ -5901,5 +5901,567 @@
     "voice": "eva"
    }
   ]
+ },
+ {
+  "id": "arbeit",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Arbeit",
+  "extra": "die Arbeiten",
+  "en": "the work, the job",
+  "exDe": "Die Arbeit beginnt um acht Uhr.",
+  "exEn": "Work starts at eight o'clock.",
+  "ex": [
+   {
+    "de": "Die Arbeit beginnt um acht Uhr.",
+    "en": "Work starts at eight o'clock.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Arbeiten im Garten dauern lange.",
+    "en": "The jobs in the garden take a long time.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich fahre mit dem Bus zur Arbeit.",
+    "en": "I go to work by bus.",
+    "tag": "Dativ: zu + der = zur",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "buero",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Büro",
+  "extra": "die Büros",
+  "en": "the office",
+  "exDe": "Das Büro ist im dritten Stock.",
+  "exEn": "The office is on the third floor.",
+  "ex": [
+   {
+    "de": "Das Büro ist im dritten Stock.",
+    "en": "The office is on the third floor.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Büros sind am Wochenende geschlossen.",
+    "en": "The offices are closed at the weekend.",
+    "tag": "Plural: -s"
+   },
+   {
+    "de": "Ich bin heute bis fünf Uhr im Büro.",
+    "en": "I am in the office until five today.",
+    "tag": "wo? Dativ: in + dem = im",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "chef",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Chef",
+  "extra": "die Chefs",
+  "en": "the boss",
+  "exDe": "Mein Chef ist sehr nett.",
+  "exEn": "My boss is very nice.",
+  "ex": [
+   {
+    "de": "Mein Chef ist sehr nett.",
+    "en": "My boss is very nice.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Chefs haben heute eine Besprechung.",
+    "en": "The bosses have a meeting today.",
+    "tag": "Plural: -s"
+   },
+   {
+    "de": "Ich frage den Chef morgen.",
+    "en": "I will ask the boss tomorrow.",
+    "tag": "Akkusativ: den Chef",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kollege",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Kollege",
+  "extra": "die Kollegen",
+  "en": "the colleague (male)",
+  "exDe": "Mein Kollege kommt aus Spanien.",
+  "exEn": "My colleague comes from Spain.",
+  "ex": [
+   {
+    "de": "Mein Kollege kommt aus Spanien.",
+    "en": "My colleague comes from Spain.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Meine Kollegen trinken zusammen Kaffee.",
+    "en": "My colleagues drink coffee together.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Kennst du den neuen Kollegen?",
+    "en": "Do you know the new colleague?",
+    "tag": "Akkusativ: den Kollegen (n-Deklination)",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "firma",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Firma",
+  "extra": "die Firmen",
+  "en": "the company",
+  "exDe": "Die Firma ist in Frankfurt.",
+  "exEn": "The company is in Frankfurt.",
+  "ex": [
+   {
+    "de": "Die Firma ist in Frankfurt.",
+    "en": "The company is in Frankfurt.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Viele Firmen suchen Mitarbeiter.",
+    "en": "Many companies are looking for staff.",
+    "tag": "Plural: -a → -en"
+   },
+   {
+    "de": "Er arbeitet bei einer großen Firma.",
+    "en": "He works for a big company.",
+    "tag": "Dativ: bei einer",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "computer",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Computer",
+  "extra": "die Computer",
+  "en": "the computer",
+  "exDe": "Der Computer ist zu langsam.",
+  "exEn": "The computer is too slow.",
+  "ex": [
+   {
+    "de": "Der Computer ist zu langsam.",
+    "en": "The computer is too slow.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Büro stehen zehn Computer.",
+    "en": "There are ten computers in the office.",
+    "tag": "Plural = Singular"
+   },
+   {
+    "de": "Ich schreibe die E-Mail am Computer.",
+    "en": "I write the email on the computer.",
+    "tag": "Dativ: an + dem = am",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "besprechung",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Besprechung",
+  "extra": "die Besprechungen",
+  "en": "the meeting",
+  "exDe": "Die Besprechung beginnt um zehn.",
+  "exEn": "The meeting starts at ten.",
+  "ex": [
+   {
+    "de": "Die Besprechung beginnt um zehn.",
+    "en": "The meeting starts at ten.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Heute habe ich drei Besprechungen.",
+    "en": "Today I have three meetings.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Nach der Besprechung essen wir zu Mittag.",
+    "en": "After the meeting we have lunch.",
+    "tag": "Dativ: nach der",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "pause",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Pause",
+  "extra": "die Pausen",
+  "en": "the break",
+  "exDe": "Die Pause dauert dreißig Minuten.",
+  "exEn": "The break lasts thirty minutes.",
+  "ex": [
+   {
+    "de": "Die Pause dauert dreißig Minuten.",
+    "en": "The break lasts thirty minutes.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Wir machen zwei Pausen am Tag.",
+    "en": "We take two breaks a day.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wann machst du Pause?",
+    "en": "When do you take a break?",
+    "tag": "W-Frage: Pause machen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "beruf",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Beruf",
+  "extra": "die Berufe",
+  "en": "the profession, the job",
+  "exDe": "Was sind Sie von Beruf?",
+  "exEn": "What do you do for a living?",
+  "ex": [
+   {
+    "de": "Was sind Sie von Beruf?",
+    "en": "What do you do for a living?",
+    "tag": "W-Frage: von Beruf"
+   },
+   {
+    "de": "In Deutschland gibt es viele Berufe mit Ausbildung.",
+    "en": "In Germany there are many jobs with training.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich liebe meinen Beruf.",
+    "en": "I love my job.",
+    "tag": "Akkusativ: meinen Beruf",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "e-mail",
+  "lvl": "A1",
+  "art": "die",
+  "de": "E-Mail",
+  "extra": "die E-Mails",
+  "en": "the email",
+  "exDe": "Die E-Mail ist sehr kurz.",
+  "exEn": "The email is very short.",
+  "ex": [
+   {
+    "de": "Die E-Mail ist sehr kurz.",
+    "en": "The email is very short.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich bekomme jeden Tag viele E-Mails.",
+    "en": "I get lots of emails every day.",
+    "tag": "Plural: -s"
+   },
+   {
+    "de": "Schick mir bitte eine E-Mail.",
+    "en": "Please send me an email.",
+    "tag": "Imperativ + Akkusativ: eine",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "drucker",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Drucker",
+  "extra": "die Drucker",
+  "en": "the printer",
+  "exDe": "Der Drucker funktioniert nicht.",
+  "exEn": "The printer is not working.",
+  "ex": [
+   {
+    "de": "Der Drucker funktioniert nicht.",
+    "en": "The printer is not working.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Wir haben zwei Drucker im Büro.",
+    "en": "We have two printers in the office.",
+    "tag": "Plural = Singular"
+   },
+   {
+    "de": "Das Papier liegt neben dem Drucker.",
+    "en": "The paper is next to the printer.",
+    "tag": "wo? Dativ: neben dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schreibtisch",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Schreibtisch",
+  "extra": "die Schreibtische",
+  "en": "the desk",
+  "exDe": "Mein Schreibtisch ist sehr voll.",
+  "exEn": "My desk is very full.",
+  "ex": [
+   {
+    "de": "Mein Schreibtisch ist sehr voll.",
+    "en": "My desk is very full.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Schreibtische stehen am Fenster.",
+    "en": "The desks are by the window.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich lege den Brief auf den Schreibtisch.",
+    "en": "I put the letter on the desk.",
+    "tag": "wohin? Akkusativ: auf den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "arbeitsplatz",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Arbeitsplatz",
+  "extra": "die Arbeitsplätze",
+  "en": "the workplace, the job",
+  "exDe": "Mein Arbeitsplatz ist am Fenster.",
+  "exEn": "My workplace is by the window.",
+  "ex": [
+   {
+    "de": "Mein Arbeitsplatz ist am Fenster.",
+    "en": "My workplace is by the window.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Firma hat hundert neue Arbeitsplätze.",
+    "en": "The company has a hundred new jobs.",
+    "tag": "Plural: ä"
+   },
+   {
+    "de": "Ich fahre mit dem Rad zum Arbeitsplatz.",
+    "en": "I cycle to my workplace.",
+    "tag": "Dativ: zu + dem = zum",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "arbeiten",
+  "lvl": "A1",
+  "art": "",
+  "de": "arbeiten",
+  "extra": "arbeitet, hat gearbeitet",
+  "en": "to work",
+  "exDe": "Ich arbeite in einem Krankenhaus.",
+  "exEn": "I work in a hospital.",
+  "ex": [
+   {
+    "de": "Ich arbeite in einem Krankenhaus.",
+    "en": "I work in a hospital.",
+    "tag": "Präsens: ich arbeite"
+   },
+   {
+    "de": "Gestern habe ich zehn Stunden gearbeitet.",
+    "en": "Yesterday I worked ten hours.",
+    "tag": "Perfekt: hat gearbeitet"
+   },
+   {
+    "de": "Wo arbeitest du?",
+    "en": "Where do you work?",
+    "tag": "W-Frage: du arbeitest",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schreiben",
+  "lvl": "A1",
+  "art": "",
+  "de": "schreiben",
+  "extra": "schreibt, hat geschrieben",
+  "en": "to write",
+  "exDe": "Ich schreibe meinem Chef eine E-Mail.",
+  "exEn": "I write my boss an email.",
+  "ex": [
+   {
+    "de": "Ich schreibe meinem Chef eine E-Mail.",
+    "en": "I write my boss an email.",
+    "tag": "Präsens: ich schreibe"
+   },
+   {
+    "de": "Hast du den Brief schon geschrieben?",
+    "en": "Have you already written the letter?",
+    "tag": "Perfekt: hat geschrieben"
+   },
+   {
+    "de": "Wie schreibt man das?",
+    "en": "How do you spell that?",
+    "tag": "W-Frage: man schreibt",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "lesen",
+  "lvl": "A1",
+  "art": "",
+  "de": "lesen",
+  "extra": "liest, hat gelesen",
+  "en": "to read",
+  "exDe": "Sie liest jeden Morgen die Zeitung.",
+  "exEn": "She reads the newspaper every morning.",
+  "ex": [
+   {
+    "de": "Sie liest jeden Morgen die Zeitung.",
+    "en": "She reads the newspaper every morning.",
+    "tag": "Präsens: sie liest (e → ie)"
+   },
+   {
+    "de": "Ich habe deine E-Mail gelesen.",
+    "en": "I have read your email.",
+    "tag": "Perfekt: hat gelesen"
+   },
+   {
+    "de": "Liest du gern Bücher?",
+    "en": "Do you like reading books?",
+    "tag": "Ja/Nein-Frage: gern",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "verdienen",
+  "lvl": "A2",
+  "art": "",
+  "de": "verdienen",
+  "extra": "verdient, hat verdient",
+  "en": "to earn",
+  "exDe": "Er verdient gut.",
+  "exEn": "He earns well.",
+  "ex": [
+   {
+    "de": "Er verdient gut.",
+    "en": "He earns well.",
+    "tag": "Präsens: er verdient"
+   },
+   {
+    "de": "Letztes Jahr hat sie mehr Geld verdient.",
+    "en": "Last year she earned more money.",
+    "tag": "Perfekt: hat verdient (ohne ge-)"
+   },
+   {
+    "de": "Wie viel verdienst du im Monat?",
+    "en": "How much do you earn per month?",
+    "tag": "W-Frage: wie viel",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "drucken",
+  "lvl": "A2",
+  "art": "",
+  "de": "drucken",
+  "extra": "druckt, hat gedruckt",
+  "en": "to print",
+  "exDe": "Ich drucke den Vertrag.",
+  "exEn": "I am printing the contract.",
+  "ex": [
+   {
+    "de": "Ich drucke den Vertrag.",
+    "en": "I am printing the contract.",
+    "tag": "Präsens: ich drucke"
+   },
+   {
+    "de": "Hast du die Rechnung schon gedruckt?",
+    "en": "Have you printed the invoice yet?",
+    "tag": "Perfekt: hat gedruckt"
+   },
+   {
+    "de": "Kannst du das bitte drucken?",
+    "en": "Can you print that, please?",
+    "tag": "Modalverb + Infinitiv am Ende",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "fertig",
+  "lvl": "A1",
+  "art": "",
+  "de": "fertig",
+  "extra": "",
+  "en": "finished, ready",
+  "exDe": "Ich bin mit der Arbeit fertig.",
+  "exEn": "I have finished work.",
+  "ex": [
+   {
+    "de": "Ich bin mit der Arbeit fertig.",
+    "en": "I have finished work.",
+    "tag": "Grundform: fertig mit + Dativ"
+   },
+   {
+    "de": "Ist das Essen schon fertig?",
+    "en": "Is the food ready yet?",
+    "tag": "Ja/Nein-Frage"
+   },
+   {
+    "de": "Wir brauchen den fertigen Plan bis Montag.",
+    "en": "We need the finished plan by Monday.",
+    "tag": "vor dem Nomen: den fertigen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "wichtig",
+  "lvl": "A1",
+  "art": "",
+  "de": "wichtig",
+  "extra": "wichtiger",
+  "en": "important",
+  "exDe": "Der Termin ist sehr wichtig.",
+  "exEn": "The appointment is very important.",
+  "ex": [
+   {
+    "de": "Der Termin ist sehr wichtig.",
+    "en": "The appointment is very important.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Die Gesundheit ist wichtiger als das Geld.",
+    "en": "Health is more important than money.",
+    "tag": "Komparativ: wichtiger als"
+   },
+   {
+    "de": "Ich habe eine wichtige Besprechung.",
+    "en": "I have an important meeting.",
+    "tag": "vor dem Nomen: eine wichtige",
+    "voice": "eva"
+   }
+  ]
  }
 ]

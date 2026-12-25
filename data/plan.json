@@ -396,6 +396,42 @@
     "minute",
     "warten"
    ]
+  },
+  {
+   "theme": "Arbeit & Büro",
+   "exam": false,
+   "ids": [
+    "arbeit",
+    "buero",
+    "chef",
+    "kollege",
+    "firma",
+    "computer",
+    "besprechung",
+    "pause",
+    "beruf",
+    "e-mail",
+    "drucker",
+    "schreibtisch",
+    "arbeitsplatz",
+    "arbeiten",
+    "schreiben",
+    "lesen",
+    "verdienen",
+    "drucken",
+    "fertig",
+    "wichtig",
+    "termin",
+    "feierabend",
+    "gehalt",
+    "ausbildung",
+    "vertrag",
+    "puenktlich",
+    "anfangen",
+    "stunde",
+    "montag",
+    "rechnung"
+   ]
   }
  ]
 }
