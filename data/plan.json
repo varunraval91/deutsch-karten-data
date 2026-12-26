@@ -432,6 +432,42 @@
     "montag",
     "rechnung"
    ]
+  },
+  {
+   "theme": "Wetter & Jahreszeiten",
+   "exam": false,
+   "ids": [
+    "wetter",
+    "sonne",
+    "regen",
+    "schnee",
+    "wind",
+    "wolke",
+    "sturm",
+    "fruehling",
+    "sommer",
+    "herbst",
+    "winter",
+    "jahreszeit",
+    "temperatur",
+    "regenschirm",
+    "regnen",
+    "scheinen",
+    "schneien",
+    "kalt",
+    "heiss",
+    "sonnig",
+    "gewitter",
+    "warm",
+    "jacke",
+    "mantel",
+    "muetze",
+    "urlaub",
+    "monat",
+    "jahr",
+    "wochenende",
+    "tragen"
+   ]
   }
  ]
 }

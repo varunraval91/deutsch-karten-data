@@ -6463,5 +6463,566 @@
     "voice": "eva"
    }
   ]
+ },
+ {
+  "id": "wetter",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Wetter",
+  "extra": "",
+  "en": "the weather",
+  "exDe": "Das Wetter ist heute schön.",
+  "exEn": "The weather is nice today.",
+  "ex": [
+   {
+    "de": "Das Wetter ist heute schön.",
+    "en": "The weather is nice today.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Wie ist das Wetter in Berlin?",
+    "en": "What is the weather like in Berlin?",
+    "tag": "W-Frage: Wie ist …?"
+   },
+   {
+    "de": "Bei schlechtem Wetter bleibe ich zu Hause.",
+    "en": "In bad weather I stay at home.",
+    "tag": "Dativ: bei schlechtem Wetter",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "sonne",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Sonne",
+  "extra": "",
+  "en": "the sun",
+  "exDe": "Die Sonne scheint.",
+  "exEn": "The sun is shining.",
+  "ex": [
+   {
+    "de": "Die Sonne scheint.",
+    "en": "The sun is shining.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Sommer geht die Sonne spät unter.",
+    "en": "In summer the sun sets late.",
+    "tag": "Alltag: Die Sonne geht unter."
+   },
+   {
+    "de": "Wir sitzen in der Sonne.",
+    "en": "We are sitting in the sun.",
+    "tag": "wo? Dativ: in der",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "regen",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Regen",
+  "extra": "",
+  "en": "the rain",
+  "exDe": "Der Regen ist heute stark.",
+  "exEn": "The rain is heavy today.",
+  "ex": [
+   {
+    "de": "Der Regen ist heute stark.",
+    "en": "The rain is heavy today.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Morgen gibt es Regen.",
+    "en": "There will be rain tomorrow.",
+    "tag": "es gibt + Akkusativ"
+   },
+   {
+    "de": "Nach dem Regen ist die Luft frisch.",
+    "en": "After the rain the air is fresh.",
+    "tag": "Dativ: nach dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schnee",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Schnee",
+  "extra": "",
+  "en": "the snow",
+  "exDe": "Der Schnee ist weiß.",
+  "exEn": "The snow is white.",
+  "ex": [
+   {
+    "de": "Der Schnee ist weiß.",
+    "en": "The snow is white.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Januar gibt es oft Schnee.",
+    "en": "In January there is often snow.",
+    "tag": "es gibt + Akkusativ"
+   },
+   {
+    "de": "Die Kinder spielen im Schnee.",
+    "en": "The children are playing in the snow.",
+    "tag": "wo? Dativ: in + dem = im",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "wind",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Wind",
+  "extra": "die Winde",
+  "en": "the wind",
+  "exDe": "Der Wind ist heute kalt.",
+  "exEn": "The wind is cold today.",
+  "ex": [
+   {
+    "de": "Der Wind ist heute kalt.",
+    "en": "The wind is cold today.",
+    "tag": "Singular"
+   },
+   {
+    "de": "An der Küste wehen starke Winde.",
+    "en": "Strong winds blow on the coast.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Wegen des Windes bleibe ich zu Hause.",
+    "en": "Because of the wind I am staying at home.",
+    "tag": "Genitiv: wegen des Windes",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "wolke",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Wolke",
+  "extra": "die Wolken",
+  "en": "the cloud",
+  "exDe": "Da ist eine dunkle Wolke.",
+  "exEn": "There is a dark cloud.",
+  "ex": [
+   {
+    "de": "Da ist eine dunkle Wolke.",
+    "en": "There is a dark cloud.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Heute sind viele Wolken am Himmel.",
+    "en": "There are many clouds in the sky today.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Die Sonne ist hinter einer Wolke.",
+    "en": "The sun is behind a cloud.",
+    "tag": "wo? Dativ: hinter einer",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "sturm",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Sturm",
+  "extra": "die Stürme",
+  "en": "the storm",
+  "exDe": "Heute Nacht kommt ein Sturm.",
+  "exEn": "A storm is coming tonight.",
+  "ex": [
+   {
+    "de": "Heute Nacht kommt ein Sturm.",
+    "en": "A storm is coming tonight.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Herbst gibt es oft Stürme.",
+    "en": "There are often storms in autumn.",
+    "tag": "Plural: u → ü"
+   },
+   {
+    "de": "Bei Sturm fahren keine Züge.",
+    "en": "No trains run in a storm.",
+    "tag": "Dativ: bei Sturm",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "fruehling",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Frühling",
+  "extra": "die Frühlinge",
+  "en": "the spring",
+  "exDe": "Der Frühling beginnt im März.",
+  "exEn": "Spring begins in March.",
+  "ex": [
+   {
+    "de": "Der Frühling beginnt im März.",
+    "en": "Spring begins in March.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die letzten Frühlinge waren sehr warm.",
+    "en": "The last few springs were very warm.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Im Frühling blühen die Blumen.",
+    "en": "In spring the flowers bloom.",
+    "tag": "wann? im (= in dem) Frühling",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "sommer",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Sommer",
+  "extra": "die Sommer",
+  "en": "the summer",
+  "exDe": "Der Sommer in Deutschland ist oft warm.",
+  "exEn": "Summer in Germany is often warm.",
+  "ex": [
+   {
+    "de": "Der Sommer in Deutschland ist oft warm.",
+    "en": "Summer in Germany is often warm.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Sommer hier sind nicht sehr heiß.",
+    "en": "The summers here are not very hot.",
+    "tag": "Plural: gleich wie Singular"
+   },
+   {
+    "de": "Im Sommer fahren wir an die Ostsee.",
+    "en": "In summer we go to the Baltic Sea.",
+    "tag": "wohin? Akkusativ: an die",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "herbst",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Herbst",
+  "extra": "die Herbste",
+  "en": "the autumn",
+  "exDe": "Der Herbst ist meine Lieblingsjahreszeit.",
+  "exEn": "Autumn is my favourite season.",
+  "ex": [
+   {
+    "de": "Der Herbst ist meine Lieblingsjahreszeit.",
+    "en": "Autumn is my favourite season.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Herbste in Hamburg sind windig.",
+    "en": "Autumns in Hamburg are windy.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Im Herbst fallen die Blätter von den Bäumen.",
+    "en": "In autumn the leaves fall from the trees.",
+    "tag": "Dativ Plural: von den Bäumen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "winter",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Winter",
+  "extra": "die Winter",
+  "en": "the winter",
+  "exDe": "Der Winter ist lang und kalt.",
+  "exEn": "The winter is long and cold.",
+  "ex": [
+   {
+    "de": "Der Winter ist lang und kalt.",
+    "en": "The winter is long and cold.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Winter in Indien sind mild.",
+    "en": "The winters in India are mild.",
+    "tag": "Plural: gleich wie Singular"
+   },
+   {
+    "de": "Im Winter trage ich eine Mütze.",
+    "en": "In winter I wear a woolly hat.",
+    "tag": "Akkusativ: eine Mütze",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "jahreszeit",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Jahreszeit",
+  "extra": "die Jahreszeiten",
+  "en": "the season",
+  "exDe": "Welche Jahreszeit magst du?",
+  "exEn": "Which season do you like?",
+  "ex": [
+   {
+    "de": "Welche Jahreszeit magst du?",
+    "en": "Which season do you like?",
+    "tag": "Singular · W-Frage: Welche …?"
+   },
+   {
+    "de": "Ein Jahr hat vier Jahreszeiten.",
+    "en": "A year has four seasons.",
+    "tag": "Plural"
+   },
+   {
+    "de": "In jeder Jahreszeit ist das Wetter anders.",
+    "en": "In every season the weather is different.",
+    "tag": "Dativ: in jeder",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "temperatur",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Temperatur",
+  "extra": "die Temperaturen",
+  "en": "the temperature",
+  "exDe": "Die Temperatur ist heute niedrig.",
+  "exEn": "The temperature is low today.",
+  "ex": [
+   {
+    "de": "Die Temperatur ist heute niedrig.",
+    "en": "The temperature is low today.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Morgen steigen die Temperaturen auf 25 Grad.",
+    "en": "Tomorrow temperatures rise to 25 degrees.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Bei dieser Temperatur gehe ich nicht raus.",
+    "en": "I am not going out in this temperature.",
+    "tag": "Dativ: bei dieser",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "regenschirm",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Regenschirm",
+  "extra": "die Regenschirme",
+  "en": "the umbrella",
+  "exDe": "Der Regenschirm ist nass.",
+  "exEn": "The umbrella is wet.",
+  "ex": [
+   {
+    "de": "Der Regenschirm ist nass.",
+    "en": "The umbrella is wet.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Flur stehen zwei Regenschirme.",
+    "en": "There are two umbrellas in the hallway.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Nimm einen Regenschirm mit!",
+    "en": "Take an umbrella with you!",
+    "tag": "Imperativ · Akkusativ: einen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "regnen",
+  "lvl": "A1",
+  "art": "",
+  "de": "regnen",
+  "extra": "regnet, hat geregnet",
+  "en": "to rain",
+  "exDe": "Es regnet heute den ganzen Tag.",
+  "exEn": "It is raining all day today.",
+  "ex": [
+   {
+    "de": "Es regnet heute den ganzen Tag.",
+    "en": "It is raining all day today.",
+    "tag": "Präsens: es regnet"
+   },
+   {
+    "de": "Gestern hat es stark geregnet.",
+    "en": "It rained heavily yesterday.",
+    "tag": "Perfekt: hat geregnet"
+   },
+   {
+    "de": "Regnet es morgen?",
+    "en": "Will it rain tomorrow?",
+    "tag": "Ja/Nein-Frage",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "scheinen",
+  "lvl": "A1",
+  "art": "",
+  "de": "scheinen",
+  "extra": "scheint, hat geschienen",
+  "en": "to shine",
+  "exDe": "Heute scheint die Sonne.",
+  "exEn": "The sun is shining today.",
+  "ex": [
+   {
+    "de": "Heute scheint die Sonne.",
+    "en": "The sun is shining today.",
+    "tag": "Präsens: Verb auf Position 2"
+   },
+   {
+    "de": "Am Wochenende hat die Sonne geschienen.",
+    "en": "The sun shone at the weekend.",
+    "tag": "Perfekt: hat geschienen"
+   },
+   {
+    "de": "Scheint die Sonne bei euch?",
+    "en": "Is the sun shining where you are?",
+    "tag": "Ja/Nein-Frage",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "schneien",
+  "lvl": "A1",
+  "art": "",
+  "de": "schneien",
+  "extra": "schneit, hat geschneit",
+  "en": "to snow",
+  "exDe": "Im Winter schneit es oft in den Bergen.",
+  "exEn": "In winter it often snows in the mountains.",
+  "ex": [
+   {
+    "de": "Im Winter schneit es oft in den Bergen.",
+    "en": "In winter it often snows in the mountains.",
+    "tag": "Präsens: es schneit"
+   },
+   {
+    "de": "Letzte Nacht hat es geschneit.",
+    "en": "It snowed last night.",
+    "tag": "Perfekt: hat geschneit"
+   },
+   {
+    "de": "Wann schneit es hier?",
+    "en": "When does it snow here?",
+    "tag": "W-Frage: Wann …?",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kalt",
+  "lvl": "A1",
+  "art": "",
+  "de": "kalt",
+  "extra": "kälter",
+  "en": "cold",
+  "exDe": "Heute ist es sehr kalt.",
+  "exEn": "It is very cold today.",
+  "ex": [
+   {
+    "de": "Heute ist es sehr kalt.",
+    "en": "It is very cold today.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Im Januar ist es kälter als im November.",
+    "en": "In January it is colder than in November.",
+    "tag": "Komparativ: kälter als"
+   },
+   {
+    "de": "Es weht ein kalter Wind.",
+    "en": "A cold wind is blowing.",
+    "tag": "vor dem Nomen: ein kalter",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "heiss",
+  "lvl": "A1",
+  "art": "",
+  "de": "heiß",
+  "extra": "heißer",
+  "en": "hot",
+  "exDe": "Im August ist es oft heiß.",
+  "exEn": "In August it is often hot.",
+  "ex": [
+   {
+    "de": "Im August ist es oft heiß.",
+    "en": "In August it is often hot.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Der Tee ist heißer als der Kaffee.",
+    "en": "The tea is hotter than the coffee.",
+    "tag": "Komparativ: heißer als"
+   },
+   {
+    "de": "Ich trinke einen heißen Tee.",
+    "en": "I am drinking a hot tea.",
+    "tag": "vor dem Nomen: einen heißen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "sonnig",
+  "lvl": "A2",
+  "art": "",
+  "de": "sonnig",
+  "extra": "sonniger",
+  "en": "sunny",
+  "exDe": "Morgen wird es sonnig.",
+  "exEn": "Tomorrow it will be sunny.",
+  "ex": [
+   {
+    "de": "Morgen wird es sonnig.",
+    "en": "Tomorrow it will be sunny.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Der Süden ist sonniger als der Norden.",
+    "en": "The south is sunnier than the north.",
+    "tag": "Komparativ: sonniger als"
+   },
+   {
+    "de": "Heute ist ein sonniger Tag.",
+    "en": "Today is a sunny day.",
+    "tag": "vor dem Nomen: ein sonniger",
+    "voice": "eva"
+   }
+  ]
  }
 ]
