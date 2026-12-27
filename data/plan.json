@@ -468,6 +468,42 @@
     "wochenende",
     "tragen"
    ]
+  },
+  {
+   "theme": "Prüfung 2",
+   "exam": true,
+   "ids": [
+    "supermarkt",
+    "kasse",
+    "geld",
+    "preis",
+    "flasche",
+    "brauchen",
+    "kosten",
+    "frisch",
+    "tag",
+    "woche",
+    "uhr",
+    "wochenende",
+    "aufstehen",
+    "spaet",
+    "strasse",
+    "schule",
+    "restaurant",
+    "finden",
+    "gehen",
+    "links",
+    "zug",
+    "fahrkarte",
+    "koffer",
+    "fahren",
+    "ankommen",
+    "arbeit",
+    "kollege",
+    "arbeiten",
+    "regen",
+    "kalt"
+   ]
   }
  ]
 }
