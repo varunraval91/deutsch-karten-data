@@ -7024,5 +7024,567 @@
     "voice": "eva"
    }
   ]
+ },
+ {
+  "id": "freizeit",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Freizeit",
+  "extra": "",
+  "en": "free time",
+  "exDe": "In meiner Freizeit lese ich gern.",
+  "exEn": "In my free time I like reading.",
+  "ex": [
+   {
+    "de": "In meiner Freizeit lese ich gern.",
+    "en": "In my free time I like reading.",
+    "tag": "Singular · in meiner Freizeit"
+   },
+   {
+    "de": "Am Montag habe ich wenig Freizeit.",
+    "en": "On Monday I have little free time.",
+    "tag": "ohne Artikel: wenig Freizeit"
+   },
+   {
+    "de": "Was machst du in deiner Freizeit?",
+    "en": "What do you do in your free time?",
+    "tag": "W-Frage · Dativ: in deiner",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "hobby",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Hobby",
+  "extra": "die Hobbys",
+  "en": "the hobby",
+  "exDe": "Mein Hobby ist Kochen.",
+  "exEn": "My hobby is cooking.",
+  "ex": [
+   {
+    "de": "Mein Hobby ist Kochen.",
+    "en": "My hobby is cooking.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Hast du viele Hobbys?",
+    "en": "Do you have many hobbies?",
+    "tag": "Plural: Hobbys"
+   },
+   {
+    "de": "Erzähl mir von deinem Hobby!",
+    "en": "Tell me about your hobby!",
+    "tag": "Dativ: von deinem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "sport",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Sport",
+  "extra": "",
+  "en": "sport, exercise",
+  "exDe": "Sport ist gesund.",
+  "exEn": "Sport is healthy.",
+  "ex": [
+   {
+    "de": "Sport ist gesund.",
+    "en": "Sport is healthy.",
+    "tag": "Singular · ohne Artikel"
+   },
+   {
+    "de": "Ich mache dreimal pro Woche Sport.",
+    "en": "I do sport three times a week.",
+    "tag": "Sport machen"
+   },
+   {
+    "de": "Nach dem Sport bin ich müde.",
+    "en": "After sport I am tired.",
+    "tag": "Dativ: nach dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "fussball",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Fußball",
+  "extra": "die Fußbälle",
+  "en": "the football (game and ball)",
+  "exDe": "Der Fußball liegt im Garten.",
+  "exEn": "The football is lying in the garden.",
+  "ex": [
+   {
+    "de": "Der Fußball liegt im Garten.",
+    "en": "The football is lying in the garden.",
+    "tag": "Singular · wo? im"
+   },
+   {
+    "de": "Im Verein gibt es viele Fußbälle.",
+    "en": "There are many footballs at the club.",
+    "tag": "Plural: Fußbälle"
+   },
+   {
+    "de": "Am Samstag spielen wir Fußball.",
+    "en": "On Saturday we play football.",
+    "tag": "Verb auf Position 2",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schwimmbad",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Schwimmbad",
+  "extra": "die Schwimmbäder",
+  "en": "the swimming pool",
+  "exDe": "Das Schwimmbad ist heute geschlossen.",
+  "exEn": "The swimming pool is closed today.",
+  "ex": [
+   {
+    "de": "Das Schwimmbad ist heute geschlossen.",
+    "en": "The swimming pool is closed today.",
+    "tag": "Singular"
+   },
+   {
+    "de": "In Berlin gibt es viele Schwimmbäder.",
+    "en": "There are many swimming pools in Berlin.",
+    "tag": "Plural: Schwimmbäder"
+   },
+   {
+    "de": "Wir gehen ins Schwimmbad.",
+    "en": "We are going to the swimming pool.",
+    "tag": "wohin? Akkusativ: in + das = ins",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "spiel",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Spiel",
+  "extra": "die Spiele",
+  "en": "the game, the match",
+  "exDe": "Das Spiel beginnt um acht Uhr.",
+  "exEn": "The match starts at eight o'clock.",
+  "ex": [
+   {
+    "de": "Das Spiel beginnt um acht Uhr.",
+    "en": "The match starts at eight o'clock.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Kinder lieben Spiele.",
+    "en": "Children love games.",
+    "tag": "Plural: Spiele"
+   },
+   {
+    "de": "Nach dem Spiel gehen wir essen.",
+    "en": "After the match we are going out to eat.",
+    "tag": "Dativ: nach dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "mannschaft",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Mannschaft",
+  "extra": "die Mannschaften",
+  "en": "the team",
+  "exDe": "Die Mannschaft trainiert jeden Dienstag.",
+  "exEn": "The team trains every Tuesday.",
+  "ex": [
+   {
+    "de": "Die Mannschaft trainiert jeden Dienstag.",
+    "en": "The team trains every Tuesday.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Heute spielen zwei Mannschaften.",
+    "en": "Two teams are playing today.",
+    "tag": "Plural: Mannschaften"
+   },
+   {
+    "de": "Ich spiele in einer Mannschaft.",
+    "en": "I play in a team.",
+    "tag": "wo? Dativ: in einer",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "verein",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Verein",
+  "extra": "die Vereine",
+  "en": "the club, the association",
+  "exDe": "Der Verein hat viele Mitglieder.",
+  "exEn": "The club has many members.",
+  "ex": [
+   {
+    "de": "Der Verein hat viele Mitglieder.",
+    "en": "The club has many members.",
+    "tag": "Singular"
+   },
+   {
+    "de": "In Deutschland gibt es viele Vereine.",
+    "en": "There are many clubs in Germany.",
+    "tag": "Plural: Vereine"
+   },
+   {
+    "de": "Ich bin seit einem Jahr im Verein.",
+    "en": "I have been in the club for a year.",
+    "tag": "seit + Dativ: seit einem Jahr",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "konzert",
+  "lvl": "A2",
+  "art": "das",
+  "de": "Konzert",
+  "extra": "die Konzerte",
+  "en": "the concert",
+  "exDe": "Das Konzert war super.",
+  "exEn": "The concert was great.",
+  "ex": [
+   {
+    "de": "Das Konzert war super.",
+    "en": "The concert was great.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Sommer gibt es viele Konzerte im Park.",
+    "en": "In summer there are many concerts in the park.",
+    "tag": "Plural: Konzerte"
+   },
+   {
+    "de": "Kommst du mit ins Konzert?",
+    "en": "Are you coming along to the concert?",
+    "tag": "wohin? Akkusativ: in + das = ins",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "musik",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Musik",
+  "extra": "",
+  "en": "the music",
+  "exDe": "Die Musik ist zu laut.",
+  "exEn": "The music is too loud.",
+  "ex": [
+   {
+    "de": "Die Musik ist zu laut.",
+    "en": "The music is too loud.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich höre gern Musik.",
+    "en": "I like listening to music.",
+    "tag": "ohne Artikel: Musik hören"
+   },
+   {
+    "de": "Welche Musik magst du?",
+    "en": "What music do you like?",
+    "tag": "W-Frage: welche",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "buch",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Buch",
+  "extra": "die Bücher",
+  "en": "the book",
+  "exDe": "Das Buch ist spannend.",
+  "exEn": "The book is exciting.",
+  "ex": [
+   {
+    "de": "Das Buch ist spannend.",
+    "en": "The book is exciting.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Regal stehen viele Bücher.",
+    "en": "There are many books on the shelf.",
+    "tag": "Plural: Bücher"
+   },
+   {
+    "de": "Ich lege das Buch auf den Tisch.",
+    "en": "I put the book on the table.",
+    "tag": "wohin? Akkusativ: auf den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "film",
+  "lvl": "A1",
+  "art": "der",
+  "de": "Film",
+  "extra": "die Filme",
+  "en": "the film",
+  "exDe": "Der Film beginnt um acht.",
+  "exEn": "The film starts at eight.",
+  "ex": [
+   {
+    "de": "Der Film beginnt um acht.",
+    "en": "The film starts at eight.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Am Wochenende sehe ich gern Filme.",
+    "en": "At the weekend I like watching films.",
+    "tag": "Plural: Filme"
+   },
+   {
+    "de": "Hast du den Film schon gesehen?",
+    "en": "Have you already seen the film?",
+    "tag": "Akkusativ: den Film",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "ausflug",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Ausflug",
+  "extra": "die Ausflüge",
+  "en": "the trip, the outing",
+  "exDe": "Der Ausflug war sehr schön.",
+  "exEn": "The trip was very nice.",
+  "ex": [
+   {
+    "de": "Der Ausflug war sehr schön.",
+    "en": "The trip was very nice.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Sommer machen wir viele Ausflüge.",
+    "en": "In summer we go on lots of trips.",
+    "tag": "Plural: Ausflüge"
+   },
+   {
+    "de": "Am Sonntag machen wir einen Ausflug an den See.",
+    "en": "On Sunday we are taking a trip to the lake.",
+    "tag": "wohin? Akkusativ: an den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "fitnessstudio",
+  "lvl": "A2",
+  "art": "das",
+  "de": "Fitnessstudio",
+  "extra": "die Fitnessstudios",
+  "en": "the gym",
+  "exDe": "Das Fitnessstudio ist neben dem Supermarkt.",
+  "exEn": "The gym is next to the supermarket.",
+  "ex": [
+   {
+    "de": "Das Fitnessstudio ist neben dem Supermarkt.",
+    "en": "The gym is next to the supermarket.",
+    "tag": "Singular · wo? neben dem"
+   },
+   {
+    "de": "In der Stadt gibt es drei Fitnessstudios.",
+    "en": "There are three gyms in town.",
+    "tag": "Plural: Fitnessstudios"
+   },
+   {
+    "de": "Ich gehe nach der Arbeit ins Fitnessstudio.",
+    "en": "I go to the gym after work.",
+    "tag": "wohin? Akkusativ: in + das = ins",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "spielen",
+  "lvl": "A1",
+  "art": "",
+  "de": "spielen",
+  "extra": "spielt, hat gespielt",
+  "en": "to play",
+  "exDe": "Die Kinder spielen im Garten.",
+  "exEn": "The children are playing in the garden.",
+  "ex": [
+   {
+    "de": "Die Kinder spielen im Garten.",
+    "en": "The children are playing in the garden.",
+    "tag": "Präsens: sie spielen"
+   },
+   {
+    "de": "Wir haben gestern Karten gespielt.",
+    "en": "We played cards yesterday.",
+    "tag": "Perfekt: hat gespielt"
+   },
+   {
+    "de": "Spielst du Gitarre?",
+    "en": "Do you play the guitar?",
+    "tag": "Ja/Nein-Frage",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schwimmen",
+  "lvl": "A1",
+  "art": "",
+  "de": "schwimmen",
+  "extra": "schwimmt, ist geschwommen",
+  "en": "to swim",
+  "exDe": "Ich schwimme jeden Morgen.",
+  "exEn": "I swim every morning.",
+  "ex": [
+   {
+    "de": "Ich schwimme jeden Morgen.",
+    "en": "I swim every morning.",
+    "tag": "Präsens: ich schwimme"
+   },
+   {
+    "de": "Im Urlaub sind wir im Meer geschwommen.",
+    "en": "On holiday we swam in the sea.",
+    "tag": "Perfekt: ist geschwommen"
+   },
+   {
+    "de": "Kannst du schwimmen?",
+    "en": "Can you swim?",
+    "tag": "Modalverb: können + Infinitiv",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "laufen",
+  "lvl": "A1",
+  "art": "",
+  "de": "laufen",
+  "extra": "läuft, ist gelaufen",
+  "en": "to run, to walk",
+  "exDe": "Er läuft jeden Tag fünf Kilometer.",
+  "exEn": "He runs five kilometres every day.",
+  "ex": [
+   {
+    "de": "Er läuft jeden Tag fünf Kilometer.",
+    "en": "He runs five kilometres every day.",
+    "tag": "Präsens: er läuft"
+   },
+   {
+    "de": "Heute bin ich zur Arbeit gelaufen.",
+    "en": "Today I walked to work.",
+    "tag": "Perfekt: ist gelaufen"
+   },
+   {
+    "de": "Läuft der Film noch im Kino?",
+    "en": "Is the film still on at the cinema?",
+    "tag": "Ja/Nein-Frage · laufen = gezeigt werden",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "tanzen",
+  "lvl": "A1",
+  "art": "",
+  "de": "tanzen",
+  "extra": "tanzt, hat getanzt",
+  "en": "to dance",
+  "exDe": "Sie tanzt sehr gut.",
+  "exEn": "She dances very well.",
+  "ex": [
+   {
+    "de": "Sie tanzt sehr gut.",
+    "en": "She dances very well.",
+    "tag": "Präsens: sie tanzt"
+   },
+   {
+    "de": "Wir haben die ganze Nacht getanzt.",
+    "en": "We danced all night.",
+    "tag": "Perfekt: hat getanzt"
+   },
+   {
+    "de": "Möchtest du mit mir tanzen?",
+    "en": "Would you like to dance with me?",
+    "tag": "Modalverb · Dativ: mit mir",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "wandern",
+  "lvl": "A2",
+  "art": "",
+  "de": "wandern",
+  "extra": "wandert, ist gewandert",
+  "en": "to hike",
+  "exDe": "Am Wochenende wandern wir in den Bergen.",
+  "exEn": "At the weekend we hike in the mountains.",
+  "ex": [
+   {
+    "de": "Am Wochenende wandern wir in den Bergen.",
+    "en": "At the weekend we hike in the mountains.",
+    "tag": "Präsens: wir wandern"
+   },
+   {
+    "de": "Letzten Sommer sind wir viel gewandert.",
+    "en": "Last summer we hiked a lot.",
+    "tag": "Perfekt: ist gewandert"
+   },
+   {
+    "de": "Wanderst du gern?",
+    "en": "Do you like hiking?",
+    "tag": "Ja/Nein-Frage · gern",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "langweilig",
+  "lvl": "A2",
+  "art": "",
+  "de": "langweilig",
+  "extra": "langweiliger",
+  "en": "boring",
+  "exDe": "Der Film ist langweilig.",
+  "exEn": "The film is boring.",
+  "ex": [
+   {
+    "de": "Der Film ist langweilig.",
+    "en": "The film is boring.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Das Buch ist langweiliger als der Film.",
+    "en": "The book is more boring than the film.",
+    "tag": "Komparativ: langweiliger als"
+   },
+   {
+    "de": "Das war ein langweiliges Spiel.",
+    "en": "That was a boring match.",
+    "tag": "vor dem Nomen: ein langweiliges",
+    "voice": "eva"
+   }
+  ]
  }
 ]

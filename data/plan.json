@@ -504,6 +504,42 @@
     "regen",
     "kalt"
    ]
+  },
+  {
+   "theme": "Freizeit & Sport",
+   "exam": false,
+   "ids": [
+    "freizeit",
+    "hobby",
+    "sport",
+    "fussball",
+    "schwimmbad",
+    "spiel",
+    "mannschaft",
+    "verein",
+    "konzert",
+    "musik",
+    "buch",
+    "film",
+    "ausflug",
+    "fitnessstudio",
+    "spielen",
+    "schwimmen",
+    "laufen",
+    "tanzen",
+    "wandern",
+    "langweilig",
+    "kino",
+    "museum",
+    "park",
+    "wochenende",
+    "urlaub",
+    "fahrrad",
+    "reise",
+    "feierabend",
+    "geburtstag",
+    "besuchen"
+   ]
   }
  ]
 }
