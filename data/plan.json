@@ -540,6 +540,42 @@
     "geburtstag",
     "besuchen"
    ]
+  },
+  {
+   "theme": "Küche & Kochen",
+   "exam": false,
+   "ids": [
+    "herd",
+    "ofen",
+    "topf",
+    "pfanne",
+    "teller",
+    "tasse",
+    "glas",
+    "gabel",
+    "messer",
+    "loeffel",
+    "rezept",
+    "zucker",
+    "salz",
+    "butter",
+    "schneiden",
+    "braten",
+    "spuelen",
+    "probieren",
+    "suess",
+    "scharf",
+    "kueche",
+    "kochen",
+    "essen",
+    "trinken",
+    "lecker",
+    "fruehstueck",
+    "brot",
+    "kaese",
+    "gemuese",
+    "flasche"
+   ]
   }
  ]
 }
