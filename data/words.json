@@ -8148,5 +8148,569 @@
     "voice": "eva"
    }
   ]
+ },
+ {
+  "id": "konto",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Konto",
+  "extra": "die Konten",
+  "en": "the (bank) account",
+  "exDe": "Ich habe ein Konto bei der Sparkasse.",
+  "exEn": "I have an account at the savings bank.",
+  "ex": [
+   {
+    "de": "Ich habe ein Konto bei der Sparkasse.",
+    "en": "I have an account at the savings bank.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Wir haben zwei Konten.",
+    "en": "We have two accounts.",
+    "tag": "Plural: Konten"
+   },
+   {
+    "de": "Das Geld ist auf meinem Konto.",
+    "en": "The money is in my account.",
+    "tag": "Dativ: auf meinem Konto",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "bargeld",
+  "lvl": "A2",
+  "art": "das",
+  "de": "Bargeld",
+  "extra": "",
+  "en": "cash",
+  "exDe": "Ich habe kein Bargeld dabei.",
+  "exEn": "I have no cash on me.",
+  "ex": [
+   {
+    "de": "Ich habe kein Bargeld dabei.",
+    "en": "I have no cash on me.",
+    "tag": "Singular · kein"
+   },
+   {
+    "de": "Zahlen Sie mit Karte oder mit Bargeld?",
+    "en": "Are you paying by card or in cash?",
+    "tag": "Frage: oder"
+   },
+   {
+    "de": "Viele Leute in Deutschland zahlen gern mit Bargeld.",
+    "en": "Many people in Germany like to pay in cash.",
+    "tag": "Dativ: mit Bargeld",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "muenze",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Münze",
+  "extra": "die Münzen",
+  "en": "the coin",
+  "exDe": "Die Münze liegt auf dem Boden.",
+  "exEn": "The coin is lying on the floor.",
+  "ex": [
+   {
+    "de": "Die Münze liegt auf dem Boden.",
+    "en": "The coin is lying on the floor.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Hast du Münzen für den Parkautomaten?",
+    "en": "Do you have coins for the parking machine?",
+    "tag": "Plural · Ja/Nein-Frage"
+   },
+   {
+    "de": "Ich brauche eine Münze für den Einkaufswagen.",
+    "en": "I need a coin for the shopping trolley.",
+    "tag": "Akkusativ: eine Münze",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schein",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Schein",
+  "extra": "die Scheine",
+  "en": "the (bank)note",
+  "exDe": "Der Schein ist fünfzig Euro wert.",
+  "exEn": "The note is worth fifty euros.",
+  "ex": [
+   {
+    "de": "Der Schein ist fünfzig Euro wert.",
+    "en": "The note is worth fifty euros.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Der Automat nimmt keine Scheine.",
+    "en": "The machine doesn't take notes.",
+    "tag": "Plural: keine Scheine"
+   },
+   {
+    "de": "Kannst du mir den Schein wechseln?",
+    "en": "Can you change the note for me?",
+    "tag": "Akkusativ: den Schein",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "geldautomat",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Geldautomat",
+  "extra": "die Geldautomaten",
+  "en": "the cash machine, the ATM",
+  "exDe": "Wo ist der nächste Geldautomat?",
+  "exEn": "Where is the nearest cash machine?",
+  "ex": [
+   {
+    "de": "Wo ist der nächste Geldautomat?",
+    "en": "Where is the nearest cash machine?",
+    "tag": "Singular · W-Frage"
+   },
+   {
+    "de": "Am Bahnhof gibt es zwei Geldautomaten.",
+    "en": "There are two cash machines at the station.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich hole Geld am Geldautomaten.",
+    "en": "I get money from the cash machine.",
+    "tag": "n-Deklination: am Geldautomaten",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "ueberweisung",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Überweisung",
+  "extra": "die Überweisungen",
+  "en": "the bank transfer",
+  "exDe": "Die Überweisung dauert einen Tag.",
+  "exEn": "The transfer takes one day.",
+  "ex": [
+   {
+    "de": "Die Überweisung dauert einen Tag.",
+    "en": "The transfer takes one day.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich mache alle Überweisungen online.",
+    "en": "I do all transfers online.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Bitte zahlen Sie per Überweisung.",
+    "en": "Please pay by bank transfer.",
+    "tag": "per + Nomen ohne Artikel",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "geldboerse",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Geldbörse",
+  "extra": "die Geldbörsen",
+  "en": "the wallet, the purse",
+  "exDe": "Meine Geldbörse ist leer.",
+  "exEn": "My wallet is empty.",
+  "ex": [
+   {
+    "de": "Meine Geldbörse ist leer.",
+    "en": "My wallet is empty.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Fundbüro liegen viele Geldbörsen.",
+    "en": "There are many wallets in the lost-and-found office.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich stecke das Geld in die Geldbörse.",
+    "en": "I put the money in the wallet.",
+    "tag": "wohin? Akkusativ: in die",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "quittung",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Quittung",
+  "extra": "die Quittungen",
+  "en": "the receipt",
+  "exDe": "Brauchen Sie eine Quittung?",
+  "exEn": "Do you need a receipt?",
+  "ex": [
+   {
+    "de": "Brauchen Sie eine Quittung?",
+    "en": "Do you need a receipt?",
+    "tag": "Singular · Ja/Nein-Frage"
+   },
+   {
+    "de": "Ich sammle alle Quittungen für die Steuer.",
+    "en": "I collect all receipts for my taxes.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Die Quittung ist in der Tüte.",
+    "en": "The receipt is in the bag.",
+    "tag": "wo? Dativ: in der",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "gebuehr",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Gebühr",
+  "extra": "die Gebühren",
+  "en": "the fee, the charge",
+  "exDe": "Die Gebühr kostet fünf Euro.",
+  "exEn": "The fee is five euros.",
+  "ex": [
+   {
+    "de": "Die Gebühr kostet fünf Euro.",
+    "en": "The fee is five euros.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Bank nimmt hohe Gebühren.",
+    "en": "The bank charges high fees.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Für das Konto zahle ich keine Gebühr.",
+    "en": "I pay no fee for the account.",
+    "tag": "Akkusativ: keine Gebühr",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "geheimzahl",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Geheimzahl",
+  "extra": "die Geheimzahlen",
+  "en": "the PIN (number)",
+  "exDe": "Bitte geben Sie Ihre Geheimzahl ein.",
+  "exEn": "Please enter your PIN.",
+  "ex": [
+   {
+    "de": "Bitte geben Sie Ihre Geheimzahl ein.",
+    "en": "Please enter your PIN.",
+    "tag": "Singular · Imperativ (Sie)"
+   },
+   {
+    "de": "Ich kann mir Geheimzahlen schlecht merken.",
+    "en": "I'm bad at remembering PINs.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Sag niemandem deine Geheimzahl!",
+    "en": "Don't tell anyone your PIN!",
+    "tag": "Dativ: niemandem · Akkusativ: deine",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kunde",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Kunde",
+  "extra": "die Kunden",
+  "en": "the customer",
+  "exDe": "Der Kunde wartet an der Kasse.",
+  "exEn": "The customer is waiting at the till.",
+  "ex": [
+   {
+    "de": "Der Kunde wartet an der Kasse.",
+    "en": "The customer is waiting at the till.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Heute sind viele Kunden im Geschäft.",
+    "en": "There are many customers in the shop today.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Die Verkäuferin hilft dem Kunden.",
+    "en": "The sales assistant helps the customer.",
+    "tag": "n-Deklination · Dativ: dem Kunden",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "sparen",
+  "lvl": "A2",
+  "art": "",
+  "de": "sparen",
+  "extra": "spart, hat gespart",
+  "en": "to save (money)",
+  "exDe": "Ich spare jeden Monat hundert Euro.",
+  "exEn": "I save a hundred euros every month.",
+  "ex": [
+   {
+    "de": "Ich spare jeden Monat hundert Euro.",
+    "en": "I save a hundred euros every month.",
+    "tag": "Präsens"
+   },
+   {
+    "de": "Wir haben für den Urlaub gespart.",
+    "en": "We have saved for the holiday.",
+    "tag": "Perfekt: hat gespart"
+   },
+   {
+    "de": "Sparst du für ein Auto?",
+    "en": "Are you saving for a car?",
+    "tag": "sparen für + Akkusativ",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "abheben",
+  "lvl": "A2",
+  "art": "",
+  "de": "abheben",
+  "extra": "hebt ab, hat abgehoben",
+  "en": "to withdraw (money)",
+  "exDe": "Ich hebe fünfzig Euro ab.",
+  "exEn": "I'm withdrawing fifty euros.",
+  "ex": [
+   {
+    "de": "Ich hebe fünfzig Euro ab.",
+    "en": "I'm withdrawing fifty euros.",
+    "tag": "trennbar: ab am Ende"
+   },
+   {
+    "de": "Er hat gestern Geld abgehoben.",
+    "en": "He withdrew money yesterday.",
+    "tag": "Perfekt: hat abgehoben"
+   },
+   {
+    "de": "Kann ich hier Geld abheben?",
+    "en": "Can I withdraw money here?",
+    "tag": "Modalverb + Infinitiv am Ende",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "ueberweisen",
+  "lvl": "A2",
+  "art": "",
+  "de": "überweisen",
+  "extra": "überweist, hat überwiesen",
+  "en": "to transfer (money)",
+  "exDe": "Ich überweise die Miete am Monatsanfang.",
+  "exEn": "I transfer the rent at the start of the month.",
+  "ex": [
+   {
+    "de": "Ich überweise die Miete am Monatsanfang.",
+    "en": "I transfer the rent at the start of the month.",
+    "tag": "Präsens · untrennbar"
+   },
+   {
+    "de": "Hast du das Geld schon überwiesen?",
+    "en": "Have you already transferred the money?",
+    "tag": "Perfekt: hat überwiesen (ohne ge-)"
+   },
+   {
+    "de": "Bitte überweisen Sie den Betrag bis Freitag.",
+    "en": "Please transfer the amount by Friday.",
+    "tag": "Imperativ (Sie) · Akkusativ",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "wechseln",
+  "lvl": "A2",
+  "art": "",
+  "de": "wechseln",
+  "extra": "wechselt, hat gewechselt",
+  "en": "to change (money), to switch",
+  "exDe": "Können Sie zwanzig Euro wechseln?",
+  "exEn": "Can you change twenty euros?",
+  "ex": [
+   {
+    "de": "Können Sie zwanzig Euro wechseln?",
+    "en": "Can you change twenty euros?",
+    "tag": "Modalverb + Infinitiv"
+   },
+   {
+    "de": "Ich habe Rupien in Euro gewechselt.",
+    "en": "I changed rupees into euros.",
+    "tag": "Perfekt: hat gewechselt"
+   },
+   {
+    "de": "Wir wechseln zu einer anderen Bank.",
+    "en": "We are switching to another bank.",
+    "tag": "wechseln zu + Dativ",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "zahlen",
+  "lvl": "A1",
+  "art": "",
+  "de": "zahlen",
+  "extra": "zahlt, hat gezahlt",
+  "en": "to pay",
+  "exDe": "Wir möchten bitte zahlen.",
+  "exEn": "We would like to pay, please.",
+  "ex": [
+   {
+    "de": "Wir möchten bitte zahlen.",
+    "en": "We would like to pay, please.",
+    "tag": "möchten + Infinitiv"
+   },
+   {
+    "de": "Ich habe schon gezahlt.",
+    "en": "I have already paid.",
+    "tag": "Perfekt: hat gezahlt"
+   },
+   {
+    "de": "Zahlen Sie bar oder mit Karte?",
+    "en": "Are you paying in cash or by card?",
+    "tag": "Ja/Nein-Frage: oder",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "leihen",
+  "lvl": "A2",
+  "art": "",
+  "de": "leihen",
+  "extra": "leiht, hat geliehen",
+  "en": "to lend, to borrow",
+  "exDe": "Kannst du mir zehn Euro leihen?",
+  "exEn": "Can you lend me ten euros?",
+  "ex": [
+   {
+    "de": "Kannst du mir zehn Euro leihen?",
+    "en": "Can you lend me ten euros?",
+    "tag": "Modalverb + Infinitiv · Dativ: mir"
+   },
+   {
+    "de": "Sie hat mir ihr Auto geliehen.",
+    "en": "She lent me her car.",
+    "tag": "Perfekt: hat geliehen"
+   },
+   {
+    "de": "Ich leihe mir ein Buch in der Bibliothek.",
+    "en": "I borrow a book from the library.",
+    "tag": "sich (Dativ) etwas leihen = borrow",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "ausgeben",
+  "lvl": "A2",
+  "art": "",
+  "de": "ausgeben",
+  "extra": "gibt aus, hat ausgegeben",
+  "en": "to spend (money)",
+  "exDe": "Er gibt viel Geld für Kleidung aus.",
+  "exEn": "He spends a lot of money on clothes.",
+  "ex": [
+   {
+    "de": "Er gibt viel Geld für Kleidung aus.",
+    "en": "He spends a lot of money on clothes.",
+    "tag": "trennbar · ausgeben für + Akk."
+   },
+   {
+    "de": "Wie viel hast du ausgegeben?",
+    "en": "How much did you spend?",
+    "tag": "Perfekt: hat ausgegeben"
+   },
+   {
+    "de": "Ich will nicht so viel Geld ausgeben.",
+    "en": "I don't want to spend so much money.",
+    "tag": "Modalverb + Infinitiv am Ende",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "reich",
+  "lvl": "A2",
+  "art": "",
+  "de": "reich",
+  "extra": "reicher",
+  "en": "rich",
+  "exDe": "Mein Onkel ist sehr reich.",
+  "exEn": "My uncle is very rich.",
+  "ex": [
+   {
+    "de": "Mein Onkel ist sehr reich.",
+    "en": "My uncle is very rich.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Er ist reicher als sein Bruder.",
+    "en": "He is richer than his brother.",
+    "tag": "Komparativ: reicher als"
+   },
+   {
+    "de": "Ein reicher Mann wohnt in dem Haus.",
+    "en": "A rich man lives in the house.",
+    "tag": "vor dem Nomen: ein reicher",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kostenlos",
+  "lvl": "A2",
+  "art": "",
+  "de": "kostenlos",
+  "extra": "",
+  "en": "free (of charge)",
+  "exDe": "Das Konto ist kostenlos.",
+  "exEn": "The account is free.",
+  "ex": [
+   {
+    "de": "Das Konto ist kostenlos.",
+    "en": "The account is free.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Der Eintritt für Kinder ist kostenlos.",
+    "en": "Entry for children is free.",
+    "tag": "andere Verwendung"
+   },
+   {
+    "de": "Die Bank gibt mir eine kostenlose Karte.",
+    "en": "The bank gives me a free card.",
+    "tag": "vor dem Nomen: eine kostenlose",
+    "voice": "eva"
+   }
+  ]
  }
 ]

@@ -576,6 +576,42 @@
     "gemuese",
     "flasche"
    ]
+  },
+  {
+   "theme": "Bank & Geld",
+   "exam": false,
+   "ids": [
+    "konto",
+    "bargeld",
+    "muenze",
+    "schein",
+    "geldautomat",
+    "ueberweisung",
+    "geldboerse",
+    "quittung",
+    "gebuehr",
+    "geheimzahl",
+    "kunde",
+    "sparen",
+    "abheben",
+    "ueberweisen",
+    "wechseln",
+    "zahlen",
+    "leihen",
+    "ausgeben",
+    "reich",
+    "kostenlos",
+    "geld",
+    "bank",
+    "bezahlen",
+    "kreditkarte",
+    "rechnung",
+    "preis",
+    "kosten",
+    "teuer",
+    "gehalt",
+    "verdienen"
+   ]
   }
  ]
 }
