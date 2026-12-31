@@ -612,6 +612,42 @@
     "gehalt",
     "verdienen"
    ]
+  },
+  {
+   "theme": "Telefon & Internet",
+   "exam": false,
+   "ids": [
+    "handy",
+    "telefon",
+    "nachricht",
+    "anruf",
+    "nummer",
+    "internet",
+    "passwort",
+    "bildschirm",
+    "ladegeraet",
+    "akku",
+    "wlan",
+    "laptop",
+    "webseite",
+    "tastatur",
+    "telefonieren",
+    "schicken",
+    "aufladen",
+    "antworten",
+    "langsam",
+    "kaputt",
+    "anrufen",
+    "herunterladen",
+    "e-mail",
+    "computer",
+    "vertrag",
+    "schreiben",
+    "lesen",
+    "drucker",
+    "termin",
+    "rechnung"
+   ]
   }
  ]
 }

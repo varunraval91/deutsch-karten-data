@@ -8712,5 +8712,566 @@
     "voice": "eva"
    }
   ]
+ },
+ {
+  "id": "handy",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Handy",
+  "extra": "die Handys",
+  "en": "the mobile phone",
+  "exDe": "Mein Handy ist neu.",
+  "exEn": "My mobile phone is new.",
+  "ex": [
+   {
+    "de": "Mein Handy ist neu.",
+    "en": "My mobile phone is new.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Alle Handys liegen auf dem Tisch.",
+    "en": "All the phones are on the table.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich rufe dich mit dem Handy an.",
+    "en": "I'll call you with my mobile.",
+    "tag": "Dativ: mit dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "telefon",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Telefon",
+  "extra": "die Telefone",
+  "en": "the telephone",
+  "exDe": "Das Telefon klingelt.",
+  "exEn": "The telephone is ringing.",
+  "ex": [
+   {
+    "de": "Das Telefon klingelt.",
+    "en": "The telephone is ringing.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Im Büro gibt es drei Telefone.",
+    "en": "There are three telephones in the office.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Er spricht am Telefon mit seiner Mutter.",
+    "en": "He talks to his mother on the phone.",
+    "tag": "Dativ: an + dem = am",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "nachricht",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Nachricht",
+  "extra": "die Nachrichten",
+  "en": "the message",
+  "exDe": "Ich schreibe dir eine Nachricht.",
+  "exEn": "I'm writing you a message.",
+  "ex": [
+   {
+    "de": "Ich schreibe dir eine Nachricht.",
+    "en": "I'm writing you a message.",
+    "tag": "Singular · Akkusativ: eine"
+   },
+   {
+    "de": "Ich habe zwei neue Nachrichten.",
+    "en": "I have two new messages.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Um acht Uhr sehe ich die Nachrichten.",
+    "en": "At eight I watch the news.",
+    "tag": "die Nachrichten = the news (TV)",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "anruf",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Anruf",
+  "extra": "die Anrufe",
+  "en": "the phone call",
+  "exDe": "Der Anruf ist für dich.",
+  "exEn": "The call is for you.",
+  "ex": [
+   {
+    "de": "Der Anruf ist für dich.",
+    "en": "The call is for you.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Heute hatte ich viele Anrufe.",
+    "en": "I had a lot of calls today.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Danke für deinen Anruf!",
+    "en": "Thanks for your call!",
+    "tag": "Akkusativ: für deinen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "nummer",
+  "lvl": "A1",
+  "art": "die",
+  "de": "Nummer",
+  "extra": "die Nummern",
+  "en": "the number",
+  "exDe": "Wie ist Ihre Nummer?",
+  "exEn": "What is your number?",
+  "ex": [
+   {
+    "de": "Wie ist Ihre Nummer?",
+    "en": "What is your number?",
+    "tag": "W-Frage"
+   },
+   {
+    "de": "Ich habe die Nummern im Handy.",
+    "en": "I have the numbers in my phone.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Kannst du mir deine Nummer geben?",
+    "en": "Can you give me your number?",
+    "tag": "Akkusativ: deine Nummer",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "internet",
+  "lvl": "A1",
+  "art": "das",
+  "de": "Internet",
+  "extra": "",
+  "en": "the internet",
+  "exDe": "Das Internet ist heute langsam.",
+  "exEn": "The internet is slow today.",
+  "ex": [
+   {
+    "de": "Das Internet ist heute langsam.",
+    "en": "The internet is slow today.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Hast du zu Hause Internet?",
+    "en": "Do you have internet at home?",
+    "tag": "Ja/Nein-Frage, ohne Artikel"
+   },
+   {
+    "de": "Ich suche die Adresse im Internet.",
+    "en": "I'm looking up the address on the internet.",
+    "tag": "Dativ: in + dem = im",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "passwort",
+  "lvl": "A2",
+  "art": "das",
+  "de": "Passwort",
+  "extra": "die Passwörter",
+  "en": "the password",
+  "exDe": "Ich habe mein Passwort vergessen.",
+  "exEn": "I've forgotten my password.",
+  "ex": [
+   {
+    "de": "Ich habe mein Passwort vergessen.",
+    "en": "I've forgotten my password.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Gute Passwörter sind lang.",
+    "en": "Good passwords are long.",
+    "tag": "Plural mit Umlaut"
+   },
+   {
+    "de": "Gib bitte das Passwort ein!",
+    "en": "Please enter the password.",
+    "tag": "Akkusativ · Imperativ: eingeben",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "bildschirm",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Bildschirm",
+  "extra": "die Bildschirme",
+  "en": "the screen",
+  "exDe": "Der Bildschirm ist zu dunkel.",
+  "exEn": "The screen is too dark.",
+  "ex": [
+   {
+    "de": "Der Bildschirm ist zu dunkel.",
+    "en": "The screen is too dark.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Auf meinem Schreibtisch stehen zwei Bildschirme.",
+    "en": "There are two screens on my desk.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Das Foto ist auf dem Bildschirm.",
+    "en": "The photo is on the screen.",
+    "tag": "wo? Dativ: auf dem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "ladegeraet",
+  "lvl": "A2",
+  "art": "das",
+  "de": "Ladegerät",
+  "extra": "die Ladegeräte",
+  "en": "the charger",
+  "exDe": "Wo ist mein Ladegerät?",
+  "exEn": "Where is my charger?",
+  "ex": [
+   {
+    "de": "Wo ist mein Ladegerät?",
+    "en": "Where is my charger?",
+    "tag": "W-Frage"
+   },
+   {
+    "de": "Wir haben zu Hause viele Ladegeräte.",
+    "en": "We have lots of chargers at home.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Kannst du mir dein Ladegerät leihen?",
+    "en": "Can you lend me your charger?",
+    "tag": "Akkusativ: dein",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "akku",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Akku",
+  "extra": "die Akkus",
+  "en": "the battery (rechargeable)",
+  "exDe": "Mein Akku ist leer.",
+  "exEn": "My battery is flat.",
+  "ex": [
+   {
+    "de": "Mein Akku ist leer.",
+    "en": "My battery is flat.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Die Akkus halten nicht lange.",
+    "en": "The batteries don't last long.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich lade den Akku in der Nacht auf.",
+    "en": "I charge the battery at night.",
+    "tag": "Akkusativ: den Akku",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "wlan",
+  "lvl": "A2",
+  "art": "das",
+  "de": "WLAN",
+  "extra": "",
+  "en": "the Wi-Fi",
+  "exDe": "Das WLAN funktioniert nicht.",
+  "exEn": "The Wi-Fi isn't working.",
+  "ex": [
+   {
+    "de": "Das WLAN funktioniert nicht.",
+    "en": "The Wi-Fi isn't working.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Gibt es hier kostenloses WLAN?",
+    "en": "Is there free Wi-Fi here?",
+    "tag": "Ja/Nein-Frage"
+   },
+   {
+    "de": "Wie ist das Passwort für das WLAN?",
+    "en": "What is the Wi-Fi password?",
+    "tag": "Akkusativ: für das",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "laptop",
+  "lvl": "A2",
+  "art": "der",
+  "de": "Laptop",
+  "extra": "die Laptops",
+  "en": "the laptop",
+  "exDe": "Der Laptop ist kaputt.",
+  "exEn": "The laptop is broken.",
+  "ex": [
+   {
+    "de": "Der Laptop ist kaputt.",
+    "en": "The laptop is broken.",
+    "tag": "Singular"
+   },
+   {
+    "de": "In der Schule haben alle Kinder Laptops.",
+    "en": "At school all the children have laptops.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich arbeite heute mit meinem Laptop.",
+    "en": "I'm working with my laptop today.",
+    "tag": "Dativ: mit meinem",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "webseite",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Webseite",
+  "extra": "die Webseiten",
+  "en": "the website",
+  "exDe": "Die Webseite ist auf Deutsch.",
+  "exEn": "The website is in German.",
+  "ex": [
+   {
+    "de": "Die Webseite ist auf Deutsch.",
+    "en": "The website is in German.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Ich lese viele Webseiten.",
+    "en": "I read a lot of websites.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Die Öffnungszeiten stehen auf der Webseite.",
+    "en": "The opening hours are on the website.",
+    "tag": "wo? Dativ: auf der",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "tastatur",
+  "lvl": "A2",
+  "art": "die",
+  "de": "Tastatur",
+  "extra": "die Tastaturen",
+  "en": "the keyboard",
+  "exDe": "Die Tastatur ist neu.",
+  "exEn": "The keyboard is new.",
+  "ex": [
+   {
+    "de": "Die Tastatur ist neu.",
+    "en": "The keyboard is new.",
+    "tag": "Singular"
+   },
+   {
+    "de": "Deutsche Tastaturen haben ä, ö und ü.",
+    "en": "German keyboards have ä, ö and ü.",
+    "tag": "Plural"
+   },
+   {
+    "de": "Ich lege die Tastatur auf den Tisch.",
+    "en": "I put the keyboard on the table.",
+    "tag": "wohin? Akkusativ: auf den",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "telefonieren",
+  "lvl": "A1",
+  "art": "",
+  "de": "telefonieren",
+  "extra": "telefoniert, hat telefoniert",
+  "en": "to talk on the phone",
+  "exDe": "Ich telefoniere jeden Abend mit meiner Familie.",
+  "exEn": "I phone my family every evening.",
+  "ex": [
+   {
+    "de": "Ich telefoniere jeden Abend mit meiner Familie.",
+    "en": "I phone my family every evening.",
+    "tag": "Präsens · Dativ: mit meiner"
+   },
+   {
+    "de": "Wir haben lange telefoniert.",
+    "en": "We talked on the phone for a long time.",
+    "tag": "Perfekt: hat telefoniert (ohne ge-)"
+   },
+   {
+    "de": "Mit wem telefonierst du?",
+    "en": "Who are you talking to on the phone?",
+    "tag": "Frage: mit wem?",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "schicken",
+  "lvl": "A1",
+  "art": "",
+  "de": "schicken",
+  "extra": "schickt, hat geschickt",
+  "en": "to send",
+  "exDe": "Ich schicke dir die Adresse.",
+  "exEn": "I'll send you the address.",
+  "ex": [
+   {
+    "de": "Ich schicke dir die Adresse.",
+    "en": "I'll send you the address.",
+    "tag": "Präsens · Dativ + Akkusativ"
+   },
+   {
+    "de": "Er hat mir ein Foto geschickt.",
+    "en": "He sent me a photo.",
+    "tag": "Perfekt: hat geschickt"
+   },
+   {
+    "de": "Kannst du mir eine E-Mail schicken?",
+    "en": "Can you send me an email?",
+    "tag": "Modalverb + Infinitiv am Ende",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "aufladen",
+  "lvl": "A2",
+  "art": "",
+  "de": "aufladen",
+  "extra": "lädt auf, hat aufgeladen",
+  "en": "to charge (a battery)",
+  "exDe": "Ich muss mein Handy aufladen.",
+  "exEn": "I have to charge my phone.",
+  "ex": [
+   {
+    "de": "Ich muss mein Handy aufladen.",
+    "en": "I have to charge my phone.",
+    "tag": "Modalverb + Infinitiv am Ende"
+   },
+   {
+    "de": "Hast du den Laptop aufgeladen?",
+    "en": "Have you charged the laptop?",
+    "tag": "Perfekt: hat aufgeladen"
+   },
+   {
+    "de": "Er lädt sein Handy im Büro auf.",
+    "en": "He charges his phone at the office.",
+    "tag": "trennbar: lädt … auf",
+    "voice": "eva"
+   }
+  ],
+  "irr": true
+ },
+ {
+  "id": "antworten",
+  "lvl": "A1",
+  "art": "",
+  "de": "antworten",
+  "extra": "antwortet, hat geantwortet",
+  "en": "to answer, to reply",
+  "exDe": "Bitte antworten Sie schnell.",
+  "exEn": "Please reply quickly.",
+  "ex": [
+   {
+    "de": "Bitte antworten Sie schnell.",
+    "en": "Please reply quickly.",
+    "tag": "Imperativ (Sie)"
+   },
+   {
+    "de": "Sie hat noch nicht geantwortet.",
+    "en": "She hasn't replied yet.",
+    "tag": "Perfekt: hat geantwortet"
+   },
+   {
+    "de": "Ich antworte auf deine Nachricht.",
+    "en": "I'm replying to your message.",
+    "tag": "antworten auf + Akkusativ",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "langsam",
+  "lvl": "A1",
+  "art": "",
+  "de": "langsam",
+  "extra": "langsamer",
+  "en": "slow",
+  "exDe": "Bitte sprechen Sie langsam.",
+  "exEn": "Please speak slowly.",
+  "ex": [
+   {
+    "de": "Bitte sprechen Sie langsam.",
+    "en": "Please speak slowly.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Das Internet ist heute langsamer als gestern.",
+    "en": "The internet is slower today than yesterday.",
+    "tag": "Komparativ: langsamer als"
+   },
+   {
+    "de": "Ich habe einen langsamen Computer.",
+    "en": "I have a slow computer.",
+    "tag": "vor dem Nomen: einen langsamen",
+    "voice": "eva"
+   }
+  ]
+ },
+ {
+  "id": "kaputt",
+  "lvl": "A1",
+  "art": "",
+  "de": "kaputt",
+  "extra": "",
+  "en": "broken",
+  "exDe": "Mein Handy ist kaputt.",
+  "exEn": "My phone is broken.",
+  "ex": [
+   {
+    "de": "Mein Handy ist kaputt.",
+    "en": "My phone is broken.",
+    "tag": "Grundform"
+   },
+   {
+    "de": "Der Drucker im Büro ist schon wieder kaputt.",
+    "en": "The office printer is broken again.",
+    "tag": "andere Verwendung: schon wieder"
+   },
+   {
+    "de": "Ich bringe das kaputte Ladegerät zurück.",
+    "en": "I'm taking the broken charger back.",
+    "tag": "vor dem Nomen: das kaputte",
+    "voice": "eva"
+   }
+  ]
  }
 ]
